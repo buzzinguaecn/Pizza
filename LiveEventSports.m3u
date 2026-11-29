@@ -54,15 +54,15 @@
 
 
 #EXTINF:-1 tvg-id="1090557249_ENG" tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Kerala Blasters FC - 29 Nov 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796003031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f0398ecba39ec6b366b8b350c950c726135811a6f1e6ba54aa7dd295533ff5d3
+https://sonydaime.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0
 
 
 #EXTINF:-1 tvg-id="1090557249_HIN" tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Kerala Blasters FC - 29 Nov 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="1090557249_MAL" tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [MAL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Kerala Blasters FC - 29 Nov 2026 [MAL]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="4250019" tvg-name="Swansea City A.f.c. Vs Cardiff City" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250019_52993_SWA_CAR_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Swansea City A.f.c. 🆚 Cardiff City
@@ -145,20 +145,20 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC TNT SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC SKY SPORTS PL - AQ
@@ -169,11 +169,19 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC FUBO SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC PlayZ TV Live
 https://live-pull.aisports.mobi/moviebox/device01/playlist.m3u8?sign=8af4efb0817b847f6b52f936e9aa783d&t=1795950500
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC SD STREAM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6532.png" group-title="SAWARID سواريد - Football", Everton 🆚 Liverpool FC PLAYZ TV HD
 https://www.rtmpcdn.com/live/migu1.m3u8
 
 
@@ -317,35 +325,23 @@ http://193.47.62.41/hls/RR111A.m3u8
 
 
 #EXTINF:-1 tvg-id="1090557266_ENG" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka A 🆚 Pakistan A - Final - 29 Nov 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="1090557266_HIN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka A 🆚 Pakistan A - Final - 29 Nov 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="1090557266_TAM" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka A 🆚 Pakistan A - Final - 29 Nov 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="1090557266_TEL" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka A 🆚 Pakistan A - Final - 29 Nov 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="1090557266_KAN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka A 🆚 Pakistan A - Final - 29 Nov 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795996317~acl=/*~id=10812344421711908695401647148096~hmac=7c970ac7c7d74c3a9a2f0a7abf00ac8df2b6a07a8c2798a7d47fa860c19a7861
-
-
-#EXTINF:-1 tvg-id="tapmad-20137" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948133591020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 England - 4th T20I - England Tour of Australia 2026 - Server 1
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20137" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948133591020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 England - 4th T20I - England Tour of Australia 2026 - Server 2
-https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20543" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17959022411020x576.jpg" group-title="SAWARID سواريد - Cricket", Player Auction - Show - Melbourne Super League Premiers 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795998134~acl=/*~id=31396817528665885007238434172769~hmac=12cdc89554a8fb85065d26533b523f36a3f3ecec99e143d7875edc4d6e9d8524
 
 
 #EXTINF:-1 tvg-id="B0HQP2FZQN" tvg-name="England tour of Australia 2026 - 4th T20I - Australia vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d15b766-dd8d-489e-a00b-c9501ff25c0b/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", England tour of Australia 2026 - 4th T20I - Australia 🆚 England
@@ -676,10 +672,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1
 
 
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Sailing 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-id="1090557244_ENG" tvg-name="Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Sailing",Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796003030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b7dc1e101fb16628a7d787da07a2d28e030a92c86c9ae1939d2d08170c29bce
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="SAWARID سواريد - Sailing", SailGP 🆚 SailGP - SONYLIV PPV AQ
