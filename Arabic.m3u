@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 07:58:54AM - 30-11-2026
-# Total Channels: 353
+# Update Time: 08:42:15PM - 30-11-2026
+# Total Channels: 354
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -222,6 +222,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="Arabic",MBC Masr USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" group-title="Arabic",Moj TV
+https://mojhls.wns.live/hls/stream.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="Arabic",MTV Lebanon
