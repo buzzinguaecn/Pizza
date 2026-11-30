@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 02:27:57AM - 30-11-2026
-# Total Channels: 223
+# Update Time: 07:58:55AM - 30-11-2026
+# Total Channels: 224
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -632,6 +632,10 @@ https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="Argentina",PowerHD
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="Argentina",Primired [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6f8EYC2.jpeg" group-title="Argentina",Quantica TV
