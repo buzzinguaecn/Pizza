@@ -5,9 +5,10 @@
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ryfY90D7/image.jpg" group-title="Pakistan", Hum TV
-https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
-https://ml-pull-dvc-myco.io:2096/HUM_ENTERTAINMENT/index.m3u8
-http://45.148.145.57/PAK_HUMTVG/index.m3u8
+https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8
+#https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
+#https://ml-pull-dvc-myco.io:2096/HUM_ENTERTAINMENT/index.m3u8
+#http://45.148.145.57/PAK_HUMTVG/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ryfY90D7/image.jpg" group-title="Pakistan", Hum Mena
@@ -21,10 +22,12 @@ https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJQyN99z/image.jpg" group-title="Pakistan", Hum Masala
- https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
+https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8
+#https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/y8W5xwHc/image.jpg" group-title="Pakistan", Hum Sitaray 
-http://38.101.217.46/HumSitaray/index.m3u8
+https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8
+#http://38.101.217.46/HumSitaray/index.m3u8
 
 
 
