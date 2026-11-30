@@ -25,7 +25,7 @@ http://41.205.93.154/ZEE-TV/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=65c3633157574361b191059e46e72968:78450b11381340c297d96c13183d3744
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetvhd/default/index.mpd
-
+https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 
 
 
@@ -99,6 +99,9 @@ http://198.195.239.50:8095/colorsBangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NFNCHHjQ/image.jpg" group-title="SAWARID سواريد - Zee5", Colors Bangla Cinema
 http://198.195.239.50:8095/colorsBanglaChinema/index.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XYPLGpRs/Star-Plus-Logo.png" group-title="SAWARID سواريد - Zee5", Star Plus
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13zpPtdH/depositphotos-11267379-stock-illustration-black-and-white-icons-of.jpg" group-title="SAWARID سواريد - Zee5", Sony Entertainment
 https://drk6xq0vhn.gpcdn.net/live/sony_ent_sd_abr/index.m3u8
