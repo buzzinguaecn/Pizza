@@ -174,34 +174,6 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Huesca%20Vs%20Girona%20FC.jpg" group-title="SAWARID سواريد - Football", Huesca 🆚 Girona FC - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Huesca%20Vs%20Girona%20FC.jpg" group-title="SAWARID سواريد - Football", Huesca 🆚 Girona FC - HD STREAM
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Huesca%20Vs%20Girona%20FC.jpg" group-title="SAWARID سواريد - Football", Huesca 🆚 Girona FC - SD STREAM
-http://193.47.62.50/hls/oyyyqqqA.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SD%20Ponferradina%20Vs%20FC%20Andorra.jpg" group-title="SAWARID سواريد - Football", SD Ponferradina 🆚 FC Andorra - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SD%20Ponferradina%20Vs%20FC%20Andorra.jpg" group-title="SAWARID سواريد - Football", SD Ponferradina 🆚 FC Andorra - SM IPTV LIVE
-https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Albacete%20Balompi%C3%A9%20Vs%20UD%20Las%20Palmas.jpg" group-title="SAWARID سواريد - Football", Albacete Balompié 🆚 UD Las Palmas - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Albacete%20Balompi%C3%A9%20Vs%20UD%20Las%20Palmas.jpg" group-title="SAWARID سواريد - Football", Albacete Balompié 🆚 UD Las Palmas - SM IPTV Live
-https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Bayern%20M%C3%BCnchen%20Vs%20Hertha%20BSC.jpg" group-title="SAWARID سواريد - Football", FC Bayern München 🆚 Hertha BSC - DSPORTS2 ARG+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
@@ -401,14 +373,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20Vs%20Ipswich%20Town.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Ipswich Town - SETANTA SPORTS RU AQ
-https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20Vs%20Ipswich%20Town.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Ipswich Town - STAN SPORTS AQ (AUS)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=844a5141ab7636a6b91ba19b6d790fe6:ca5b8457584c6d459592b741001f7e74
 https://awslive.stan.video/out/v1/live/live-8553964B/CENCxHD/timeline.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20Vs%20Ipswich%20Town.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Ipswich Town - STAN SPORTS 4K (AUS)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e95fd54b69f330bb8b6413b158613ad:b7100583bef75dc1a6604a0200aeb163
+https://fastlylive.stan.video/out/v1/live/live-8606970B/CENCxHD/timeline.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20Vs%20Ipswich%20Town.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Ipswich Town - HD SERVER
@@ -519,6 +493,21 @@ http://193.47.62.44/hls/HYYYAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Reading%20Vs%20Doncaster%20Rovers.jpg" group-title="SAWARID سواريد - Football", Reading 🆚 Doncaster Rovers - SD STREAM
 http://193.47.62.50/hls/HYYYAAQQQQQAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MEXICO%20W%20Vs%20CANADA%20W.jpg" group-title="SAWARID سواريد - Football", MEXICO W 🆚 CANADA W - TSN1 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MEXICO%20W%20Vs%20CANADA%20W.jpg" group-title="SAWARID سواريد - Football", MEXICO W 🆚 CANADA W - CBS SPORTS FHD
+#EXTVLCOPT:http-referrer=https://amazon.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
