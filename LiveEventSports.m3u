@@ -53,55 +53,31 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20459" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956864751020x576.jpg" group-title="SAWARID سواريد - Football", Buriram United (THA) 🆚 Kyoto Sanga F.C. (JPN) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6877.png" group-title="SAWARID سواريد - Football", Greece U17 🆚 Ecuador U17 TSN SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="tapmad-20454" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956861551020x576.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim FC (MAS) 🆚 Daejeon Hana Citizen FC (KOR) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6877.png" group-title="SAWARID سواريد - Football", Greece U17 🆚 Ecuador U17 D Sports ES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="tapmad-20449" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956857341020x576.jpg" group-title="SAWARID سواريد - Football", Beijing FC (CHN) 🆚 Ratchaburi FC (THA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6878.png" group-title="SAWARID سواريد - Football", Egypt U17 🆚 Colombia U17 D Sports ES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4248771" tvg-name="Johor Darul Ta'zim Vs Daejeon Hana Citizen Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248771_53053_JDT_DAC_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Johor Darul Ta'zim 🆚 Daejeon Hana Citizen Fc
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4248771_english_hls_5bae6b25d533491_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4248772" tvg-name="Beijing Guoan Vs Ratchaburi" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248772_53053_BEI_RAT_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Beijing Guoan 🆚 Ratchaburi
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4248773" tvg-name="Buriram United Vs Kyoto Sanga" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248773_53053_BU_KYS_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Buriram United 🆚 Kyoto Sanga
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4248773_english_hls_c84a78e38095848_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9273.png" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6869.png" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9274.png" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9317.png" group-title="SAWARID سواريد - Football", Australia U17 🆚 Senegal U17 HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/9318.png" group-title="SAWARID سواريد - Football", Mali U17 🆚 Dominican Republic U17 HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/8116.png" group-title="SAWARID سواريد - Football", South Korea U17 🆚 Japan U17 HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/8117.png" group-title="SAWARID سواريد - Football", Serbia U17 🆚 China U17 FOX SPORTS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6879.png" group-title="SAWARID سواريد - Football", France U17 🆚 Uganda U17 FOX SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -109,35 +85,7 @@ https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tanzania%20W%20Vs%20Kenya%20W.jpg" group-title="SAWARID سواريد - Football", Tanzania W 🆚 Kenya W - Link 1
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/G555A.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - SERVER+ HD
-https://www.rtmpcdn.com/live/067bedc3-5789-4557-af74-fdc191870f66.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - TAPMAD - AQ
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - FANCODE [IND]
-https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC - SERVER+ HD
-https://www.rtmpcdn.com/live/98f42424-bf15-4ac0-8055-1d51100c0196.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6880.png" group-title="SAWARID سواريد - Football", Venezuela U17 🆚 Algeria U17 HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
 
 
@@ -145,40 +93,72 @@ https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC - FANCODE [IND]
 https://in-mc-vod.fancode.com/mumbai/4248773_english_hls_c84a78e38095848_1ta-di_h264/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - SERVER+ HD
-https://www.rtmpcdn.com/live/0c0c0650-6124-4edd-bf4f-c00033183206.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg" group-title="SAWARID سواريد - Football", Buriram United 🆚 Kyoto Sanga FC - SD STREAM
+http://193.47.62.55/hls/G555AAA.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - TAPMAD - AQ
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - LOW SERVER
+http://193.47.62.55/hls/G555AAAA.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Daejeon Hana Citizen - FANCODE [IND]
 https://in-mc-vod.fancode.com/mumbai/4248771_english_hls_5bae6b25d533491_1ta-di_h264/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mali%20U17%20Vs%20Dominican%20Republic%20U17.jpg" group-title="SAWARID سواريد - Football", Mali U17 🆚 Dominican Republic U17 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20U17%20Vs%20Senegal%20U17.jpg" group-title="SAWARID سواريد - Football", Australia U17 🆚 Senegal U17 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Beijing Guoan 🆚 Ratchaburi - SD STREAM
+http://193.47.62.55/hls/G555AA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20U17%20Vs%20Senegal%20U17.jpg" group-title="SAWARID سواريد - Football", Australia U17 🆚 Senegal U17 - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Korea%20U17%20Vs%20Japan%20U17.jpg" group-title="SAWARID سواريد - Football", South Korea U17 🆚 Japan U17 - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20U17%20Vs%20Senegal%20U17.jpg" group-title="SAWARID سواريد - Football", Australia U17 🆚 Senegal U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mali%20U17%20Vs%20Dominican%20Republic%20U17.jpg" group-title="SAWARID سواريد - Football", Mali U17 🆚 Dominican Republic U17 - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mali%20U17%20Vs%20Dominican%20Republic%20U17.jpg" group-title="SAWARID سواريد - Football", Mali U17 🆚 Dominican Republic U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Korea%20U17%20Vs%20Japan%20U17.jpg" group-title="SAWARID سواريد - Football", South Korea U17 🆚 Japan U17 - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Korea%20U17%20Vs%20Japan%20U17.jpg" group-title="SAWARID سواريد - Football", South Korea U17 🆚 Japan U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQQQ.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20China%20U17.jpg" group-title="SAWARID سواريد - Football", Serbia U17 🆚 China U17 - FOX2 SPORTS FHD
@@ -200,11 +180,58 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Greece%20U17%20Vs%20Ecuador%20U17.jpg" group-title="SAWARID سواريد - Football", Greece U17 🆚 Ecuador U17 - HD QUALITY
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Greece%20U17%20Vs%20Ecuador%20U17.jpg" group-title="SAWARID سواريد - Football", Greece U17 🆚 Ecuador U17 - D Sports ES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Greece%20U17%20Vs%20Ecuador%20U17.jpg" group-title="SAWARID سواريد - Football", Greece U17 🆚 Ecuador U17 - SD STREAM
+http://193.47.62.55/hls/G555AAAAQQ.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Egypt%20U17%20Vs%20Colombia%20U17.jpg" group-title="SAWARID سواريد - Football", Egypt U17 🆚 Colombia U17 - DSPORTS + FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Egypt%20U17%20Vs%20Colombia%20U17.jpg" group-title="SAWARID سواريد - Football", Egypt U17 🆚 Colombia U17 - HD QUALITY
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Egypt%20U17%20Vs%20Colombia%20U17.jpg" group-title="SAWARID سواريد - Football", Egypt U17 🆚 Colombia U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Isparta%2032%20Spor%20Vs%20Alanyaspor.jpg" group-title="SAWARID سواريد - Football", Isparta 32 Spor 🆚 Alanyaspor - SERVER TV+ HD
+https://file.genoads.com/ch1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Venezuela%20U17%20Vs%20Algeria%20U17.jpg" group-title="SAWARID سواريد - Football", Venezuela U17 🆚 Algeria U17 - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Venezuela%20U17%20Vs%20Algeria%20U17.jpg" group-title="SAWARID سواريد - Football", Venezuela U17 🆚 Algeria U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQQQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/France%20U17%20Vs%20Uganda%20U17.jpg" group-title="SAWARID سواريد - Football", France U17 🆚 Uganda U17 - FOX2 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/France%20U17%20Vs%20Uganda%20U17.jpg" group-title="SAWARID سواريد - Football", France U17 🆚 Uganda U17 - LOW SERVER
+http://193.47.62.55/hls/G555AAAAQQQQ.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
@@ -227,7 +254,7 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HS4T5G6J" tvg-name="International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", International League T20 2026 - 14th Match - Sharjah Warriorz 🆚 Gulf Giants
@@ -235,7 +262,7 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vupx
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251062" tvg-name="Gulf Giants Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Gulf Giants 🆚 Sharjah Warriorz
@@ -323,6 +350,12 @@ https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8
 https://in-mc-vod.fancode.com/mumbai/4250652_english_hls_f13b811eed34290_1ta-di_h264/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="SAWARID سواريد - Cricket", ILT20 🆚 ILT20 - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="SAWARID سواريد - Cricket", ILT20 🆚 ILT20 - TNT2UK SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -335,6 +368,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="SAWARID سواريد - Cricket", ILT20 🆚 ILT20 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="SAWARID سواريد - Cricket", ILT20 🆚 ILT20 - UNITE8 HIN HD
@@ -350,8 +389,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="SAWARID سواريد - Cricket", ILT T20 🆚 ILT T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="SAWARID سواريد - Cricket", ILT T20 🆚 ILT T20 - TNT SPORTS - AQ
@@ -381,7 +420,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="SAWARID سواريد - Cricket", ILT T20 🆚 ILT T20 - FANCODE [IND]
-https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8
+https://in-mc-vod.fancode.com/mumbai/4251062_english_hls_776aa455da16757_1ta-di_h264/index.m3u8
 
 
 # 🆕 SAWARID سواريد - Cricket 👉 Updateded Done ✅✅✅✅✅✅
@@ -687,7 +726,7 @@ http://193.47.62.41/hls/SASASAAQQ.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HSCC2BMP" tvg-name="MotoGP-Valencia Grand Prix" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.0c6d168f-fd12-4f64-8a0b-9497c1ed4d68/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",MotoGP-Valencia Grand Prix
@@ -706,7 +745,7 @@ https://ABKZUBBAAAAAAAAMOGDEPYWZHI54A.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhA
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="B0HS4T5G6J" tvg-name="International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", International League T20 2026 - 14th Match - Sharjah Warriorz 🆚 Gulf Giants
+#EXTINF:-1 tvg-id="B0HS4T5G6J" tvg-name="International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", International League T20 2026 - 14th Match - Sharjah Warriorz 🆚 Gulf Giants
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -719,7 +758,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
