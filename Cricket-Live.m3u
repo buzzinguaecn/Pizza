@@ -54,12 +54,20 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-id="tapmad-20138" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948135961020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 England - 5th T20I - England Tour of Australia 2026 - Server 1
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20138" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17948135961020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 England - 5th T20I - England Tour of Australia 2026 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8
+
+
 #EXTINF:-1 tvg-id="B0HP3ZTL65" tvg-name="England tour of Australia 2026 - 5th T20I - Australia vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f4982f4f-76ce-4952-adcc-8c2205fef6d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", England tour of Australia 2026 - 5th T20I - Australia 🆚 England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7406af7fe51021717bae22c10485fbce:6685621bfad84ad9e333d06e5162b7d9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/goovrrv9l7/out/v1/f6d1ec0d4f9a4e348b031ffeaaf76346/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/goovrrv9l7/out/v1/f6d1ec0d4f9a4e348b031ffeaaf76346/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250647" tvg-name="Australia Vs England" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/wevb.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Australia 🆚 England
