@@ -66,12 +66,19 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250742_english_hls_d56f2bef0597263_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13086.png" group-title="SAWARID سواريد - Football", AD Ceuta 🆚 Cádiz HD STREAM
-https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=a29972f747a22ba58ae36f210f4da3bf&wsABSTime=1796274816
+#EXTINF:-1 tvg-id="4250743" tvg-name="Eintracht Frankfurt Vs Borussia Dortmund" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Eintracht Frankfurt 🆚 Borussia Dortmund
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250743_english_hls_25915dcf5576733_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13087.png" group-title="SAWARID سواريد - Football", Club Portugalete 🆚 Deportivo de A Coruña HD STREAM
-https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0ed59325bdea393fc0b73e48bf4f3de3&wsABSTime=1796277514
+#EXTINF:-1 tvg-id="4247788" tvg-name="Fc Barcelona Vs Atletico De Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247788_53004_BAR_ATM_FC-App.png" group-title="SAWARID سواريد - Football", [DRM] ENG | Fc Barcelona 🆚 Atletico De Madrid
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"PSL_B6jxAIWC8QRRKKnClA","kid":"vUKFQ49rPn-CUTZjA1_WZA","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247788_english_101383/ad-drm-h264/master.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6916.png" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Real Madrid beIN SPORTS - AQ
@@ -110,10 +117,6 @@ https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
 https://a.korax90.co/my/111/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13088.png" group-title="SAWARID سواريد - Football", UE Sant Andreu 🆚 Eibar HD STREAM
-https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=2cc0c75e312c2cc387a987abc9ca7110&wsABSTime=1796277591
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13089.png" group-title="SAWARID سواريد - Football", Almería 🆚 Granada HD STREAM
 https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=743caf6425b2f9f553b92d9a28d0fb00&wsABSTime=1796280246
 
@@ -138,12 +141,28 @@ https://live1.quickscoreboardz.com/live/channel17/playlist.m3u8?wsSecret=18ef4da
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6920.png" group-title="SAWARID سواريد - Football", Hull City 🆚 Nottingham Forest FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6921.png" group-title="SAWARID سواريد - Football", Liverpool FC 🆚 Sunderland SKY SPORT PL - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6922.png" group-title="SAWARID سواريد - Football", Manchester City 🆚 Leeds United FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13095.png" group-title="SAWARID سواريد - Football", Dundee FC 🆚 Celtic PREMIER SPORTS - AQ
@@ -192,6 +211,50 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6923.png" group-title="SAWARID سواريد - Football", Como 🆚 Cremonese D Sports ES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6923.png" group-title="SAWARID سواريد - Football", Como 🆚 Cremonese CBS SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6923.png" group-title="SAWARID سواريد - Football", Como 🆚 Cremonese Sport CZ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/6923.png" group-title="SAWARID سواريد - Football", Como 🆚 Cremonese ITALIA1 SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13107.png" group-title="SAWARID سواريد - Football", Newcastle United 🆚 Manchester United SKY SPORT PL - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/13107.png" group-title="SAWARID سواريد - Football", Newcastle United 🆚 Manchester United SKY SPORTS PL HD
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bayer%2004%20Leverkusen%20Vs%20RB%20Leipzig.jpg" group-title="SAWARID سواريد - Football", Bayer 04 Leverkusen 🆚 RB Leipzig - DAZN SPORTS FHD
