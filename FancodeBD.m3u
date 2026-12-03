@@ -1,17 +1,14 @@
 #EXTM3U
-# 🆕 FANCODE PROXY - Updated: 2026-12-03 02:30:17 🟡
+# 🆕 FANCODE PROXY - Updated: 2026-12-03 09:27:10 🟡
 
 
-#EXTINF:-1 tvg-id="4250743" tvg-name="Eintracht Frankfurt Vs Borussia Dortmund" tvg-logo="https://images.fancode.com/aig/match/v1796241883767/4250743_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Eintracht Frankfurt Vs Borussia Dortmund
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250743_english_hls_25915dcf5576733_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa850260_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-id="4247788" tvg-name="Fc Barcelona Vs Atletico De Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247788_53004_BAR_ATM_FC-App.png" group-title="Football",[DRM] ENG | Fc Barcelona Vs Atletico De Madrid
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"PSL_B6jxAIWC8QRRKKnClA","kid":"vUKFQ49rPn-CUTZjA1_WZA","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247788_english_101383/ad-drm-h264/master.mpd
+#EXTINF:-1 tvg-id="4249678" tvg-name="Victoria Vs Queensland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | Victoria Vs Queensland
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6898281_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868249655_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
