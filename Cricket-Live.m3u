@@ -63,11 +63,15 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250428" tvg-name="Perth Scorchers Women Vs Brisbane Heat Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WBBL_Mini_Play.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Perth Scorchers Women 🆚 Brisbane Heat Women
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Ias Invincibles 🆚 Muscat Thunderers
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg" group-title="SAWARID سواريد - Cricket", BBL Women's 🆚 BBL Women's - WILLOW FHD
