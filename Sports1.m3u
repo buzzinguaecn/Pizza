@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 05:04:22PM - 03-12-2026
-# Total Channels: 519
+# Update Time: 12:22:18PM - 04-12-2026
+# Total Channels: 523
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -798,11 +798,23 @@ https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX
-https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
+http://186.33.57.100:8000/play/a1t9/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central
 http://181.78.106.127:5000/play/a009/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central ElSalvador
+http://186.33.57.100:8000/play/a2po/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central Guatemala
+http://186.33.57.100:8000/play/a2on/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central Nicaragua
+http://186.33.57.100:8000/play/a2r5/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Sports1",Fox Deportes
@@ -1126,6 +1138,10 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Zt3iE86.png" group-title="Sports1",Movistar Deportes
 http://195.178.110.110/movistar/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="Sports1",Mpira TV
+https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Sports1",MRTV Sports [Not 24/7]
