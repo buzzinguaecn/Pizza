@@ -54,16 +54,8 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20672" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963654001020x576.jpg" group-title="SAWARID سواريد - Football", Al-Ahli 🆚 Al-Faisaly - MATCHDAY 14 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-
 #EXTINF:-1 tvg-id="tapmad-20673" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963654621020x576.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Qadsiah - MATCHDAY 14 - Saudi Pro League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
-
-
-#EXTINF:-1 tvg-id="4250979" tvg-name="Al Ahli Saudi Fc Vs Al Faisaly Saudi" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250979_53025_AAS_ALF_FC-App_1795077050601.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Ahli Saudi Fc 🆚 Al Faisaly Saudi
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250979_english_hls_21cc946f7f68574_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-id="4250980" tvg-name="Al Nassr Fc Vs Al Qadsiah Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250980_53025_ANF_ALQ_FC-App_1795077051553.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Nassr Fc 🆚 Al Qadsiah Fc
@@ -84,24 +76,6 @@ http://193.47.62.41/hls/httt.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9
 https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="SAWARID سواريد - Football", Serbia U17 🆚 France U17 - TSN5 SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="SAWARID سواريد - Football", Serbia U17 🆚 France U17 - FOX2 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="SAWARID سواريد - Football", Serbia U17 🆚 France U17 - ARABIC HD
-#EXTVLCOPT:http-referrer=https://p.korax90.co/origin=https://p.korax90.co
-https://ppromaxsimo.publicvm.com/my/555/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ahli%20Vs%20Al%20Faisaly.jpg" group-title="SAWARID سواريد - Football", Al-Ahli 🆚 Al Faisaly - FOX DEPORTES FHD
