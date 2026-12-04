@@ -55,11 +55,11 @@
 
 
 #EXTINF:-1 tvg-id="1090557883_ENG" tvg-name="Odisha FC vs Bengaluru FC - 4 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Bengaluru FC - 4 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796431312~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=69c3e2f798db556cd2a3a67a67e2b2df4cb43a82e2583c2e20b1b238b5c5d5f8
+https://sonydaime.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796433219~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=460ece8c488fcabe83b24ad8fc028a8d9b4d5bfb6bf9f13b39c84b5d6174a95c
 
 
 #EXTINF:-1 tvg-id="1090557883_HIN" tvg-name="Odisha FC vs Bengaluru FC - 4 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Bengaluru FC - 4 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796426389~acl=/*~id=80597762358179390650574816517318~hmac=33b27c25db4dc3a967c6b2a156f23985f108334c03ccb8aee6abda2985bf53b3
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796427604~acl=/*~id=65476616633144684006192479298766~hmac=c695526ec63ba6b3b45d033098d956e9014f1a8baea3168fa1c7d6374e8784ac
 
 
 #EXTINF:-1 tvg-id="tapmad-20376" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963643541020x576.jpg" group-title="SAWARID سواريد - Football", Mohammedan SC Ltd 🆚 Bangladesh Police FC - Round 7 - Bangladesh Football League 2026/27
@@ -96,12 +96,32 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Myanmar%20Vs%20Hong%20Kong.jpg" group-title="SAWARID سواريد - Football", Myanmar 🆚 Hong Kong - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/crrrAAAA.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TRA%20United%20SC%20Vs%20Polisi%20Tanzania%20FC.jpg" group-title="SAWARID سواريد - Football", TRA United SC 🆚 Polisi Tanzania FC - SERVER TV+ HD
 https://file.genoads.com/ch1.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/T%C3%BCrkiye%20Vs%20Cameroon.jpg" group-title="SAWARID سواريد - Football", Türkiye 🆚 Cameroon - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/JJ777.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Odisha%20FC%20Vs%20Bengaluru%20FC.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Bengaluru FC - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/JJ777AA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/China%20Vs%20Malawi.jpg" group-title="SAWARID سواريد - Football", China 🆚 Malawi - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/JJ777AAA.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
