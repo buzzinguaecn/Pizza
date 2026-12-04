@@ -54,16 +54,24 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20673" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963654621020x576.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Qadsiah - MATCHDAY 14 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
-
-
 #EXTINF:-1 tvg-id="tapmad-20967" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963877811020x576.jpg" group-title="SAWARID سواريد - Football", Wimborne Town 🆚 Bradford City - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 
+#EXTINF:-1 tvg-id="tapmad-20652" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961100921020x576.jpg" group-title="SAWARID سواريد - Football", Toulouse 🆚 PSG - MATCHDAY 13 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20749" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963669441020x576.jpg" group-title="SAWARID سواريد - Football", Alaves 🆚 Espanyol - MATCHDAY 15 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+
+
 #EXTINF:-1 tvg-id="4250980" tvg-name="Al Nassr Fc Vs Al Qadsiah Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250980_53025_ANF_ALQ_FC-App_1795077051553.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Nassr Fc 🆚 Al Qadsiah Fc
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250980_english_hls_032367d14525747_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4250020" tvg-name="Sheffield United F.c. Vs West Ham United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250020_52993_SHF_WHU_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Sheffield United F.c. 🆚 West Ham United
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250020_english_hls_0930e4667f8908_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20%C3%81vila%20CF%20Vs%20Getafe.jpg" group-title="SAWARID سواريد - Football", Real Ávila CF 🆚 Getafe - SHAHID AR AQ
@@ -80,66 +88,6 @@ http://193.47.62.41/hls/httt.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9
 https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wieczysta%20Krak%C3%B3w%20Vs%20MKS%20Korona%20Kielce.jpg" group-title="SAWARID سواريد - Football", Wieczysta Kraków 🆚 MKS Korona Kielce - SERVER TV+ HD
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Galatasaray%20Vs%20%C3%87aykur%20Rizespor.jpg" group-title="SAWARID سواريد - Football", Galatasaray 🆚 Çaykur Rizespor - BeIN SPORTS3 -- FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Galatasaray%20Vs%20%C3%87aykur%20Rizespor.jpg" group-title="SAWARID سواريد - Football", Galatasaray 🆚 Çaykur Rizespor - beIN ESPNAOL FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Galatasaray%20Vs%20%C3%87aykur%20Rizespor.jpg" group-title="SAWARID سواريد - Football", Galatasaray 🆚 Çaykur Rizespor - ARABIC HD
-#EXTVLCOPT:http-referrer=https://p.korax90.co/origin=https://p.korax90.co
-https://ppromaxsimo.publicvm.com/my/111/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Marumo%20Gallants%20FC%20Vs%20Chippa%20United.jpg" group-title="SAWARID سواريد - Football", Marumo Gallants FC 🆚 Chippa United - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arminia%20Bielefeld%20Vs%20SG%20Dynamo%20Dresden.jpg" group-title="SAWARID سواريد - Football", Arminia Bielefeld 🆚 SG Dynamo Dresden - BeIN2 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arminia%20Bielefeld%20Vs%20SG%20Dynamo%20Dresden.jpg" group-title="SAWARID سواريد - Football", Arminia Bielefeld 🆚 SG Dynamo Dresden - NOVA2 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Energie%20Cottbus%20Vs%20VfL%20Osnabr%C3%BCck.jpg" group-title="SAWARID سواريد - Football", Energie Cottbus 🆚 VfL Osnabrück - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20Vs%20Al-Qadsiah.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al-Qadsiah - FOX DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20Vs%20Al-Qadsiah.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al-Qadsiah - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20Vs%20Al-Qadsiah.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al-Qadsiah - ARABIC HD
-#EXTVLCOPT:http-referrer=https://p.korax90.co/origin=https://p.korax90.co
-https://ppromaxsimo.publicvm.com/my/444/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MC%20Alger%20Vs%20Zamalek%20SC.jpg" group-title="SAWARID سواريد - Football", MC Alger 🆚 Zamalek SC - ARABIC HD
@@ -300,6 +248,31 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dx
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sporting%20CP%20Vs%20CS%20Mar%C3%ADtimo.jpg" group-title="SAWARID سواريد - Football", Sporting CP 🆚 CS Marítimo - DSPORTS2 ARG+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sporting%20CP%20Vs%20CS%20Mar%C3%ADtimo.jpg" group-title="SAWARID سواريد - Football", Sporting CP 🆚 CS Marítimo - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sporting%20CP%20Vs%20CS%20Mar%C3%ADtimo.jpg" group-title="SAWARID سواريد - Football", Sporting CP 🆚 CS Marítimo - HD QUALITY
+#EXTVLCOPT:http-referrer=https://p.korax90.co/origin=https://p.korax90.co
+https://ppromaxsimo.publicvm.com/my/777/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Germany%20Vs%20Peru.jpg" group-title="SAWARID سواريد - Football", Germany 🆚 Peru - SERVER TV+ HD
+https://file.genoads.com/ch1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Argentina%20Vs%20Uruguay.jpg" group-title="SAWARID سواريد - Football", Argentina 🆚 Uruguay - SERVER TV+ HD
+https://file.genoads.com/ch1.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
