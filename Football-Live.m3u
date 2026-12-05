@@ -54,24 +54,8 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="1090557961_ENG" tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Inter Kashi 🆚 Mohun Bagan Super Giant - 5 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796533937~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f315b46f24a8a19ee22005c3887188955f30391ceeee6f9c88048fe35e307533
-
-
-#EXTINF:-1 tvg-id="1090557961_HIN" tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Inter Kashi 🆚 Mohun Bagan Super Giant - 5 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796528842~acl=/*~id=79385223288947510510096878945913~hmac=deceb511a1fc44c1172bdb6df8ac3b234d1ddf8361ecff04d6a3c2c8ed3452d2
-
-
-#EXTINF:-1 tvg-id="1090557961_BEN" tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Inter Kashi 🆚 Mohun Bagan Super Giant - 5 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796528842~acl=/*~id=79385223288947510510096878945913~hmac=deceb511a1fc44c1172bdb6df8ac3b234d1ddf8361ecff04d6a3c2c8ed3452d2
-
-
-#EXTINF:-1 tvg-id="tapmad-20746" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963670601020x576.jpg" group-title="SAWARID سواريد - Football", Racing Santander 🆚 Deportivo - MATCHDAY 15 - LaLiga 2026/27 - Server 1
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20746" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963670601020x576.jpg" group-title="SAWARID سواريد - Football", Racing Santander 🆚 Deportivo - MATCHDAY 15 - LaLiga 2026/27 - Server 2
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="live_2120304_ENG" tvg-name="Inter Kashi vs Mohun Bagan Super Giant [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Inter Kashi 🆚 Mohun Bagan Super Giant [ENG]
+https://sonydaime.akamaized.net/hls/live/2120304/Footlive0512/ENG/master.m3u8?hdnea=exp=1796537630~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b09885f2f03b96eb49be2da4828a7f21d3833dfdc21469642d14b946cc1f79b2
 
 
 #EXTINF:-1 tvg-id="tapmad-20743" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg" group-title="SAWARID سواريد - Football", Rayo Vallecano 🆚 Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 1
@@ -80,6 +64,14 @@ https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15f
 
 #EXTINF:-1 tvg-id="tapmad-20743" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg" group-title="SAWARID سواريد - Football", Rayo Vallecano 🆚 Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 2
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20653" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg" group-title="SAWARID سواريد - Football", LOSC 🆚 Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20653" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg" group-title="SAWARID سواريد - Football", LOSC 🆚 Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
 #EXTINF:-1 tvg-id="4250022" tvg-name="Stoke City F.c. Vs Queens Park Rangers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250022_52993_STK_QPR_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Stoke City F.c. 🆚 Queens Park Rangers F.c.
@@ -101,46 +93,6 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/o
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251169_english_hls_b940c1291175817_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14505.png" group-title="SAWARID سواريد - Football", Monza 🆚 Como PARAMOUNT+ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=68c9d08c4ade9de629d13f765778c894:339b52980d071ffc033e2ed1c664a17d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jwst3yl5gd/out/v1/f2b1d7559e564c2bbe593ba4450c504b/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14505.png" group-title="SAWARID سواريد - Football", Monza 🆚 Como FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14505.png" group-title="SAWARID سواريد - Football", Monza 🆚 Como beIN ENGLISH - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14505.png" group-title="SAWARID سواريد - Football", Monza 🆚 Como DAZN ITALIA - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c5c048f00c2967b7d2bdc12ef0441993:8ae5201f07f9a6c83571fc32d674cc8a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sktbyrcfub/out/v1/5a7cb1e2686f48ca9968377bf3edac98/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14505.png" group-title="SAWARID سواريد - Football", Monza 🆚 Como SPORT 1 CZ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14509.png" group-title="SAWARID سواريد - Football", RB Leipzig 🆚 1. FSV Mainz 05 PEACOCK - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -156,18 +108,6 @@ https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tear
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14512.png" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Hazem CRICFy LIVE
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milford%20FC%20Vs%20Kaizer%20Chiefs.jpg" group-title="SAWARID سواريد - Football", Milford FC 🆚 Kaizer Chiefs - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.55/hls/HH6666AA.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lamontville%20Golden%20Arrows%20Vs%20Kruger%20United.jpg" group-title="SAWARID سواريد - Football", Lamontville Golden Arrows 🆚 Kruger United - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/G000QQQQQQ.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/KS%20Cracovia%20Vs%20Widzew%20%C5%81%C3%B3d%C5%BA.jpg" group-title="SAWARID سواريد - Football", KS Cracovia 🆚 Widzew Łódź - SERVER TV+ HD
@@ -405,6 +345,44 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Motor%20Lublin%20Vs%20Lech%20Pozna%C5%84.jpg" group-title="SAWARID سواريد - Football", Motor Lublin 🆚 Lech Poznań - SERVER TV+ HD
 https://file.genoads.com/ch1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Akhmat%20Grozny%20Vs%20Lokomotiv%20Moscow.jpg" group-title="SAWARID سواريد - Football", Akhmat Grozny 🆚 Lokomotiv Moscow - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Frosinone%20Vs%20Inter.jpg" group-title="SAWARID سواريد - Football", Frosinone 🆚 Inter - BEIN3 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Frosinone%20Vs%20Inter.jpg" group-title="SAWARID سواريد - Football", Frosinone 🆚 Inter - SPORT1 CZ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Hurricanes%20Vs%20Wake%20Forest%20Demon%20Deacons.jpg" group-title="SAWARID سواريد - Football", Miami Hurricanes 🆚 Wake Forest Demon Deacons - TSN3 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Bulls%20Vs%20Toledo%20Rockets.jpg" group-title="SAWARID سواريد - Football", Buffalo Bulls 🆚 Toledo Rockets - TSN1 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sweden%20W%20Vs%20Scotland%20W.jpg" group-title="SAWARID سواريد - Football", Sweden W 🆚 Scotland W - NOVA2 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
