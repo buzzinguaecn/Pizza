@@ -54,24 +54,16 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20381" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963686321020x576.jpg" group-title="SAWARID سواريد - Football", Fortis FC Ltd. 🆚 Dhaka Wanderers Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="1090557926_ENG" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mumbai City FC - 5 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2094588/Footlive0512/ENG/master.m3u8?hdnea=exp=1796517749~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7cba194c59af95cefa33034e6e8d5f72adbe00de31873a8c4c6024c413a3b71e
 
 
-#EXTINF:-1 tvg-id="tapmad-20380" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685641020x576.jpg" group-title="SAWARID سواريد - Football", Rahamatgonj MFS 🆚 City Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="1090557926_HIN" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mumbai City FC - 5 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796511853~acl=/*~id=81849235308691420803323249147267~hmac=6f3c9b279c60a365adf66a63cc331657fc637d6b34de127285085362175cb566
 
 
-#EXTINF:-1 tvg-id="tapmad-20379" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685011020x576.jpg" group-title="SAWARID سواريد - Football", PWD Sports Club 🆚 Fakirerpool Young Mens Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20378" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963684351020x576.jpg" group-title="SAWARID سواريد - Football", Abahani Ltd. Dhaka 🆚 Bashundhara Kings - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20377" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963683391020x576.jpg" group-title="SAWARID سواريد - Football", Brothers Union Ltd 🆚 Arambagh Krira Shangha - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="4249866" tvg-name="Western Sydney Wanderers Vs Perth Glory" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249866_53101_SYW_PG_fc-Web_1792223292198.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Western Sydney Wanderers 🆚 Perth Glory
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249866_english_hls_ce07c4c93a74585_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Western%20Sydney%20Wanderers%20Vs%20Perth%20Glory.jpg" group-title="SAWARID سواريد - Football", Western Sydney Wanderers 🆚 Perth Glory - TNT1UK SPORTS FHD
@@ -82,7 +74,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20Vs%20Gaziantep%20FK.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Gaziantep FK - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/H000AAAA.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅

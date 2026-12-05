@@ -53,24 +53,16 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20381" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963686321020x576.jpg" group-title="SAWARID سواريد - Football", Fortis FC Ltd. 🆚 Dhaka Wanderers Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="1090557926_ENG" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mumbai City FC - 5 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2094588/Footlive0512/ENG/master.m3u8?hdnea=exp=1796517749~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7cba194c59af95cefa33034e6e8d5f72adbe00de31873a8c4c6024c413a3b71e
 
 
-#EXTINF:-1 tvg-id="tapmad-20380" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685641020x576.jpg" group-title="SAWARID سواريد - Football", Rahamatgonj MFS 🆚 City Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="1090557926_HIN" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mumbai City FC - 5 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796511853~acl=/*~id=81849235308691420803323249147267~hmac=6f3c9b279c60a365adf66a63cc331657fc637d6b34de127285085362175cb566
 
 
-#EXTINF:-1 tvg-id="tapmad-20379" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685011020x576.jpg" group-title="SAWARID سواريد - Football", PWD Sports Club 🆚 Fakirerpool Young Mens Club - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20378" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963684351020x576.jpg" group-title="SAWARID سواريد - Football", Abahani Ltd. Dhaka 🆚 Bashundhara Kings - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-
-
-#EXTINF:-1 tvg-id="tapmad-20377" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963683391020x576.jpg" group-title="SAWARID سواريد - Football", Brothers Union Ltd 🆚 Arambagh Krira Shangha - Round 7 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="4249866" tvg-name="Western Sydney Wanderers Vs Perth Glory" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249866_53101_SYW_PG_fc-Web_1792223292198.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Western Sydney Wanderers 🆚 Perth Glory
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249866_english_hls_ce07c4c93a74585_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Western%20Sydney%20Wanderers%20Vs%20Perth%20Glory.jpg" group-title="SAWARID سواريد - Football", Western Sydney Wanderers 🆚 Perth Glory - TNT1UK SPORTS FHD
@@ -81,7 +73,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20Vs%20Gaziantep%20FK.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Gaziantep FK - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/H000AAAA.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
@@ -106,19 +100,15 @@ https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250429" tvg-name="Perth Scorchers Women Vs Sydney Sixers Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WBBL_1796304689833.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Perth Scorchers Women 🆚 Sydney Sixers Women
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250429_english_hls_bb65b3e9688148_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-id="4251092" tvg-name="Ias Invincibles Vs Mustafa Fragrance House Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251092_53163_IAI_MFR_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Ias Invincibles 🆚 Mustafa Fragrance House Strikers
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251092_english_hls_75bc793f759572_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4251320" tvg-name="Nepal A Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251320_53177_NEP-A_THA_fc-app.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Nepal A 🆚 Thailand
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251320_english_hls_9e95a5483080687_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250921" tvg-name="Oca Strikers Women Vs Sohar Smashers Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Oca Strikers Women 🆚 Sohar Smashers Women
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250921_english_hls_9689696ed016358_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg" group-title="SAWARID سواريد - Cricket", BBL Women's 🆚 BBL Women's - WILLOW FHD
@@ -191,11 +181,31 @@ http://103.16.24.4:8083/4.m3u8
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
 
 
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Formula 1 🟢🟢🟢🟢🟢🟢
+
+
+#EXTINF:-1 tvg-id="139529" tvg-name="Practice 3" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="SAWARID سواريد - Formula 1",[DRM] ENG | Practice 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"1aZPslEiUoJwPiDHsaSojw","kid":"6NFb_HHVSY6mxQ2VokjZfQ","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/mumbai/139529_english_dash_16018_1drmta-di_h264/index.mpd
+
+
+# 🆕 SAWARID سواريد - Formula 1 👉 Updateded Done ✅✅✅✅✅✅
+
+
+# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+
+
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Golf 🟢🟢🟢🟢🟢🟢
 
 
 #EXTINF:-1 tvg-id="1090557919_ENG" tvg-name="Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="SAWARID سواريد - Golf",Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796516002~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3e9d1cadf6b512f4603b78fbc0c76330f94f316657f4068490434d695b2c9907
+https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796517749~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7cba194c59af95cefa33034e6e8d5f72adbe00de31873a8c4c6024c413a3b71e
 
 
 # 🆕 SAWARID سواريد - Golf 👉 Updateded Done ✅✅✅✅✅✅
@@ -263,7 +273,7 @@ https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Formula%201%20Vs%20Formula%201.jpg" group-title="SAWARID سواريد - Motorsports", Formula 1 🆚 Formula 1 - SPORTSCASTFHD
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/70d0fe1b-c089-445f-ac42-367d8ea817ea/master.m3u8
 
 
 # 🆕 SAWARID سواريد - Motorsports 👉 Updateded Done ✅✅✅✅✅✅
@@ -413,6 +423,25 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BIATHLON%20Vs%20BIATHLON.jpg" group-title="SAWARID سواريد - Other", BIATHLON 🆚 BIATHLON - TNT2UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="SAWARID سواريد - Other", Horse Racing 🆚 Horse Racing - FOX2 SPORTS FHD.
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Horse%20Racing%20Vs%20Horse%20Racing.jpg" group-title="SAWARID سواريد - Other", Horse Racing 🆚 Horse Racing - FOX1 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
+
+
 # 🆕 SAWARID سواريد - Other 👉 Updateded Done ✅✅✅✅✅✅
 
 
@@ -422,12 +451,20 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Prime Video Sports 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-id="B0HTDYF7R2" tvg-name="Day 3" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.55c21ef3-fd22-446c-aac1-79aebc85c49b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",Day 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+
 #EXTINF:-1 tvg-id="B0HHDKGYB3" tvg-name="LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 1" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8bedd2de-9bb1-4e11-9ddd-7358dd2ec40f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HTP4WGML" tvg-name="Womens Big Bash League 2026 - Final - Sydney Sixers Women vs Perth Scorchers Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1921f270-cd9c-469c-a447-c2463d1e2e28/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", Womens Big Bash League 2026 - Final - Sydney Sixers Women 🆚 Perth Scorchers Women
