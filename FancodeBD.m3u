@@ -1,20 +1,5 @@
 #EXTM3U
-# 🆕 FANCODE PROXY - Updated: 2026-12-06 01:05:33 🟡
-
-
-#EXTINF:-1 tvg-id="4251067" tvg-name="Abu Dhabi Knight Riders Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Abu Dhabi Knight Riders Vs Gulf Giants
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4247712" tvg-name="Villarreal Cf Vs Real Sociedad" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247712_53004_VIL_RS_FC-App.png" group-title="Football",[DRM] ENG | Villarreal Cf Vs Real Sociedad
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"8h9uORlYQP2nncJ5QfYWpw","kid":"sHTVUUH9PgiRdsiXB4wKLQ","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247712_english_853235/ad-drm-h264/master.mpd
+# 🆕 FANCODE PROXY - Updated: 2026-12-06 01:58:34 🟡
 
 
 #EXTINF:-1 tvg-id="4251154" tvg-name="Day 3   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 3   World Feed
