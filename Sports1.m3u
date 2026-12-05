@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 11:02:27PM - 04-12-2026
-# Total Channels: 523
+# Update Time: 08:04:57AM - 05-12-2026
+# Total Channels: 525
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -262,10 +262,6 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?o
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EOXnU15.png" group-title="Sports1",Canal+ Sport
-http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304" group-title="Sports1",Canal+ Sport SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
 
@@ -350,10 +346,6 @@ http://50.7.120.34:8080/DAZN1/index.m3u8
 http://45.142.104.86/stream/15/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Sports1",DAZN 3 Portugal
-http://23.237.104.106:8080/DAZN_3/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" group-title="Sports1",DAZN Combat
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 
@@ -422,6 +414,10 @@ http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 http://38.187.7.252:8000/play/a03d/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports1",DSports Uruguay Premium
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ymxmyyG.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Dynamo Kyiv TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/396/index.m3u8
@@ -445,6 +441,10 @@ http://92.114.85.87:8002/play/a00g/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SEKXaAW.png" group-title="Sports1",Eleven Sports 4
 http://92.114.85.87:8002/play/a00h/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports1",Entel Gol+
+http://186.33.57.100:8000/play/a2il/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ixSj4H7.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Equalympic
@@ -815,6 +815,10 @@ http://186.33.57.100:8000/play/a2on/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central Nicaragua
 http://186.33.57.100:8000/play/a2r5/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",FOX Central Pamana
+http://186.33.57.100:8000/play/a2oo/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Sports1",Fox Deportes
@@ -1653,7 +1657,7 @@ https://r2.amml.in/sony-ten-3-hd/live.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9SD40uH.png" group-title="Sports1",SOS Kanal Plus
-https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pbk8c4x.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports1",Spiler 1
@@ -1818,6 +1822,10 @@ https://live-3.otcnet.ru/sportivny/index.m3u8
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="Sports1",Sports Television [Not 24/7]
+https://live.koryocdn.org/sports/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="Sports1",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 
@@ -1933,7 +1941,7 @@ https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports1",Tigo Sports (Bolivia)
-https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8
+http://186.33.57.100:8000/play/a27r/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports1",Tigo Sports (Honduras)
