@@ -55,15 +55,43 @@
 
 
 #EXTINF:-1 tvg-id="1090558309_ENG" tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Churchill Brothers FC - 6 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120303/footlive0612/ENG/master.m3u8?hdnea=exp=1796606031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1cf601353c7ca5fbc038de1c689dd3707e2402b955d3cb265030d02476bf0726
+https://sonydaime.akamaized.net/hls/live/2120303/footlive0612/ENG/master.m3u8?hdnea=exp=1796609627~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2a75613734a61bdebcf9bcd85a4095d04c6b4f1d7d1c10b81ea334cc38a27a83
 
 
 #EXTINF:-1 tvg-id="1090558309_HIN" tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Churchill Brothers FC - 6 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796599104~acl=/*~id=17615158521272619613746957598928~hmac=0055306191b2a31902e804bf5c031772a0030c807f0705884a128523dfed8ff5
+https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796602746~acl=/*~id=68772904359992844023438996902658~hmac=95edb71b7d8226ccdf027a655de7e86b22bf7af77e0d61619325702f47248441
 
 
 #EXTINF:-1 tvg-id="1090558309_MAL" tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [MAL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Churchill Brothers FC - 6 Dec 2026 [MAL]
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796599104~acl=/*~id=17615158521272619613746957598928~hmac=0055306191b2a31902e804bf5c031772a0030c807f0705884a128523dfed8ff5
+https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796602746~acl=/*~id=68772904359992844023438996902658~hmac=95edb71b7d8226ccdf027a655de7e86b22bf7af77e0d61619325702f47248441
+
+
+#EXTINF:-1 tvg-id="4250023" tvg-name="Burnley Vs Preston North End F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Burnley 🆚 Preston North End F.c.
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino DAZN SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=118da6b28302b24615bbadf868bc6228:9ddc76b13b9c29e0a9448d825de957f0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino PARAMOUNT+ - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7509fbf865626eeed468f02b005c5fc9:94e23931fb0a76aa8cc26f835ae9ddba
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino beIN ENGLISH - AQ
@@ -74,6 +102,14 @@ https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino DAZN ITALIA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9d3a11e0dc1c1f0ae63b96146afd75fb:04437097902ce6f1460f6338d39e5968
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino SPORT 1 CZ - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -82,12 +118,28 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14558.png" group-title="SAWARID سواريد - Football", Genoa 🆚 Torino ESPN SPORTS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14559.png" group-title="SAWARID سواريد - Football", Burnley 🆚 Preston North End beIN ENGLISH - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14560.png" group-title="SAWARID سواريد - Football", Darmstadt 98 🆚 Eintracht Braunschweig CRICFy LIVE
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14561.png" group-title="SAWARID سواريد - Football", FC St. Pauli 🆚 1. FC Heidenheim CRICFy LIVE
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_14562.png" group-title="SAWARID سواريد - Football", VfL Wolfsburg 🆚 1. FC Magdeburg SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
