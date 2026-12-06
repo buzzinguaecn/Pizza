@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 07:45:07AM - 06-12-2026
-# Total Channels: 357
+# Update Time: 05:50:43PM - 06-12-2026
+# Total Channels: 360
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -122,6 +122,14 @@ https://stream.cisk.tech/drpal/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UMmbyHv.png" group-title="Arabic",Dubai TV International
 http://185.9.2.18/chid_139/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Arabic",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="Arabic",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="Arabic",El Watania 1 (1080i)
@@ -870,6 +878,10 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.elyssatv.com/logo.png" group-title="Arabic",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="Arabic",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="Arabic",France 24 Arabic
