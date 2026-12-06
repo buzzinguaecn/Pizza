@@ -1,5 +1,5 @@
 #EXTM3U
-# 🆕 FANCODE PROXY - Updated: 2026-12-06 18:24:42 🟡
+# 🆕 FANCODE PROXY - Updated: 2026-12-06 18:58:07 🟡
 
 
 #EXTINF:-1 tvg-id="4251068" tvg-name="Sharjah Warriorz Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Sharjah Warriorz Vs Mi Emirates
@@ -12,6 +12,17 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4250023" tvg-name="Burnley Vs Preston North End F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Burnley Vs Preston North End F.c.
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4247717" tvg-name="Ca Osasuna Vs Elche Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-App.png" group-title="Football",[DRM] ENG | Ca Osasuna Vs Elche Cf
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"MsjcB-XeVnEKfFtpL7phjQ","kid":"PwsSE5p_NmO640KZ4WFtWQ","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247717_english_277816/ad-drm-h264/master.mpd
 
 
 #EXTINF:-1 tvg-id="139531" tvg-name="Race" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Formula 1",[DRM] ENG | Race
