@@ -62,16 +62,28 @@
 https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4251068" tvg-name="Mi Emirates Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Mi Emirates 🆚 Sharjah Warriorz
+#EXTINF:-1 tvg-id="4251068" tvg-name="Sharjah Warriorz Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Sharjah Warriorz 🆚 Mi Emirates
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4251093" tvg-name="Muscat Thunderers Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Muscat Thunderers 🆚 Yalla Shabab Giants
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251093_english_hls_0d7257c7fa32817_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_14511.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=28c7bd8a394e13d0d6754eaf9b181fd7:ba9bbb4e5a234bb5a81ade1e35984cf5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4jcovi7lxe/out/v1/4b0a4aedcfcb433588fd5aa7dad0a1ac/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_14511.png" group-title="SAWARID سواريد - Cricket", International League T20 TNT SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_14511.png" group-title="SAWARID سواريد - Cricket", International League T20 FANCODE - AQ
@@ -86,8 +98,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=28c7bd8a394e13d0d6754eaf9b181fd7:ba9bbb4e5a234bb5a81ade1e35984cf5
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4jcovi7lxe/out/v1/4b0a4aedcfcb433588fd5aa7dad0a1ac/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_14511.png" group-title="SAWARID سواريد - Cricket", International League T20 TEN SPORTS HD
