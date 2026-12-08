@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 08:49:07PM - 07-12-2026
-# Total Channels: 529
+# Update Time: 08:52:57AM - 08-12-2026
+# Total Channels: 515
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -160,6 +160,18 @@ http://92.118.39.47:8081/bein1fr/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports1",beIN Sports 1 Turk
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="Sports1",beIN Sports English 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" group-title="Sports1",beIN Sports English 2
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7bxQaJI.png" group-title="Sports1",beIN Sports English 3
+http://27.124.71.27/beIN_Sports_3/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="Sports1",beIN Sports USA
@@ -378,24 +390,12 @@ http://158.172.155.130:8000/play/a09y/index.m3u8
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports1",Digi Sport 1 (576i)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Sports1",Digi Sport 2 (576i)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports1",Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports1",Digi Sport 4 (576i)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm
-
-
-#EXTINF:-1 tvg-logo="https://i.logos-download.com/114030/29915-s5120-904df224e4c030fefcc45adda448b6e8.png/DiviSport_Logo_2023-s5120.png" group-title="Sports1",DiviSport
-http://stream.mcquack.net/457/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="Sports1",Dong Nai TV 2
@@ -420,11 +420,6 @@ http://186.33.57.100:8000/play/a2o3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="Sports1",DT Play
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ymxmyyG.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Dynamo Kyiv TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/396/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Sports1",El Canal del Futbol
@@ -453,11 +448,6 @@ http://92.114.85.87:8002/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports1",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ixSj4H7.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Equalympic
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/485/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports1",Equidia
@@ -570,6 +560,10 @@ https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Sports1",Esport3 Originals [Not 24/7]
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png" group-title="Sports1",European Racing Channel
+http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports1",Eurosport 1
@@ -716,10 +710,6 @@ http://46.32.176.50/extremesport/index.m3u8
 https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VmaYUcq.png" group-title="Sports1",Fast Sports 1
-http://s7.merlive.am/Fastsports/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Sports1",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
@@ -783,6 +773,10 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports1",FightBox Poland (576i)
 http://92.114.85.87:8003/play/a00b/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports1",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Sports1",FITE 24/7
@@ -909,11 +903,6 @@ https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0eZa0qh.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Go3 Sport 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/416/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" group-title="Sports1",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 
@@ -1028,7 +1017,7 @@ http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" group-title="Sports1",LRT Plius
-http://stream.mcquack.net/353/index.m3u8
+https://stream-live.lrt.lt/plius/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TQ4uJZk.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Sports1",M4 Sport
@@ -1048,12 +1037,8 @@ http://ares.mnet.mk/hls/mnet-sport.m3u8
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Maincast_%28HD_Logo%29_2024.png" group-title="Sports1",Maincast Cybersport
-http://stream.mcquack.net/487/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Maincast_%28HD_Logo%29_2024.png" group-title="Sports1",Maincast Sport
-http://stream.mcquack.net/490/index.m3u8
+srt://87.245.216.208:5001
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Sports1",Marquee Sports Network
@@ -1069,7 +1054,7 @@ http://31.148.48.15/Match_Arena_HD/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DogOkA4.png" group-title="Sports1",Match! Boets
-http://stream.mcquack.net/112/index.m3u8
+http://31.148.48.15/Match_Boec/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5XWpF19.png" group-title="Sports1",Match! Igra
@@ -1214,10 +1199,6 @@ https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 
 #EXTINF:-1 tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/8986.png" group-title="Sports1",Okko Futbol
 http://178.124.179.122:8080/Setanta1/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/kQq5DMU.png" group-title="Sports1",Okko Prajm Sport
-http://stream.mcquack.net/493/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wPQVVtj.png" group-title="Sports1",Olympic Channel
@@ -1446,7 +1427,7 @@ http://103.250.28.74:8000/play/a019/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Sports1",QazSport
-http://stream.mcquack.net/72/index.m3u8
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Sports1",RACER International
@@ -1468,7 +1449,7 @@ https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u
 
 
 #EXTINF:-1 tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Sports1",Radio TV Serie A
-https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index.m3u8
+https://tinyurl.com/RadioTVSerieA
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="Sports1",Rally TV
@@ -1540,32 +1521,12 @@ http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zlJK7ca.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Setanta Sports 1 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/234/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ouHunnK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Setanta Sports 2 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/235/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="Sports1",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://scontent.flwo7-1.fna.fbcdn.net/v/t39.30808-6/364716463_853281776306116_3365262792418742642_n.jpg?stp=dst-webp_p843x403_q70&_nc_cat=109&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=cdryMbRE2MwQ7kNvwFeyihF&_nc_oc=Adqncj9xKrtg2aNKgZmuX6LGZlSfpAmh_HQEEkBciEg1tXwQqFuMtohNjM8-Z8hU_Ho&_nc_zt=23&_nc_ht=scontent.flwo7-1.fna&_nc_gid=nGCZSHk6GKFYzjwKY-aGWw&_nc_ss=7b289&oh=00_AQFswjCYfEBKcXRO2DpTL1Dz7arAN-82K47gi8qtwljzrw&oe=6A862750" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports1",Setanta Sports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/313/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="Sports1",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/gHAP4p0.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Setanta Sports+ Ukraine
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/390/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zX4RxvG.png" group-title="Sports1",Shandong TV Sports Channel
@@ -1696,16 +1657,6 @@ http://88.212.7.14/live/sport1_hun/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Zjb8awW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Sport 1 (Ukraine)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/391/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aBY7QK4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Sport 1 Baltic
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/461/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UxflVoU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports1",Sport2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
@@ -1722,26 +1673,6 @@ http://88.212.7.14/live/sport2_hun/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png" group-title="Sports1",Sport 2 (Slovakia)
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vk0j1mY.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Sport 2 (Ukraine)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/392/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qkvavfH.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Sport 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/393/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xW6oGIx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports1",Sport 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/394/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Sport5UA.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports1",Sport 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/212/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="Sports1",Sport (Kyrgyzstan) [Not 24/7]
