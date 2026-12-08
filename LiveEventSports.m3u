@@ -54,7 +54,19 @@
 
 
 #EXTINF:-1 tvg-id="1090558051_ENG" tvg-name="Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bayern Munich 🆚 SK Slavia Praha - 8 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c
+https://sonydaime.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796796712~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=64c93ed1aec918b80635634d478a4b2e0b0168eae1b50bcf14c3d297e606deac
+
+
+#EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="SAWARID سواريد - Football", Al Shorta (IRQ) 🆚 East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20587" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg" group-title="SAWARID سواريد - Football", Al Hussein (JOR) 🆚 Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20504" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg" group-title="SAWARID سواريد - Football", Al Gharafa SC (QAT) 🆚 Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
 
 #EXTINF:-1 tvg-id="4248766" tvg-name="Al Gharafa Vs Al Nassr Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Gharafa-vs-Al-Nassr-Old-card.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Gharafa 🆚 Al Nassr Fc
@@ -67,6 +79,20 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4249040" tvg-name="Al Shorta Vs East Bengal Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249040_53057_SHR_EBFC_fc-web_1789025066153.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Shorta 🆚 East Bengal Fc
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249040_english_hls_7ecf1aefdf84750_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hussein%20Irbid%20Vs%20Al%20Seeb%20SC.jpg" group-title="SAWARID سواريد - Football", Al-Hussein Irbid 🆚 Al Seeb SC - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Gharafa 🆚 Al-Nassr - HD QUICKLY
+https://hdl4.hzzdkj.cn/live/30205969.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Gharafa 🆚 Al-Nassr - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Bayern%20M%C3%BCnchen%20U19%20Vs%20Slavia%20Praha%20U19.jpg" group-title="SAWARID سواريد - Football", FC Bayern München U19 🆚 Slavia Praha U19 - SERVER TV+ HD
@@ -90,22 +116,16 @@ https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hussein%20Irbid%20Vs%20Al%20Seeb%20SC.jpg" group-title="SAWARID سواريد - Football", Al-Hussein Irbid 🆚 Al Seeb SC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Gharafa%20Vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Gharafa 🆚 Al-Nassr - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shorta%20Vs%20East%20Bengal%20FC.jpg" group-title="SAWARID سواريد - Football", Al-Shorta 🆚 East Bengal FC - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ascoli%20Vs%20Juve%20Stabia.jpg" group-title="SAWARID سواريد - Football", Ascoli 🆚 Juve Stabia - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/NCCCAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/F%C3%BAtbol%20Club%20Barcelona%20Vs%20RCD%20Espanyol%20de%20Barcelona.jpg" group-title="SAWARID سواريد - Football", Fútbol Club Barcelona 🆚 RCD Espanyol de Barcelona - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.41/hls/NCCCAAAAQA.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
@@ -122,7 +142,7 @@ https://file.genoads.com/ch1.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251071" tvg-name="Dubai Capitals Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Dubai Capitals 🆚 Sharjah Warriorz
@@ -231,6 +251,21 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
 
 
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Basketball 🟢🟢🟢🟢🟢🟢
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SK%20Slavia%20Praha%20Vs%20Surne%20Bilbao%20Basket.jpg" group-title="SAWARID سواريد - Basketball", SK Slavia Praha 🆚 Surne Bilbao Basket - NOVA1 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+
+# 🆕 SAWARID سواريد - Basketball 👉 Updateded Done ✅✅✅✅✅✅
+
+
+# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+
+
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Boxing 🟢🟢🟢🟢🟢🟢
 
 
@@ -322,7 +357,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
