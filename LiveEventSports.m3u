@@ -50,19 +50,104 @@
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
 
 
-# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="1090558422_ENG" tvg-name="Kerala Blasters FC vs Sporting Club Delhi - 10 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Sporting Club Delhi - 10 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61
 
 
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", New Zealand tour of Australia 2026-27 - 1st Test - Australia 🆚 New Zealand
+#EXTINF:-1 tvg-id="1090558422_HIN" tvg-name="Kerala Blasters FC vs Sporting Club Delhi - 10 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Sporting Club Delhi - 10 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796949928~acl=/*~id=05294421665992488508812174174090~hmac=a7353f39ab09f23af72e59a159ae4a0bda1ffe080e3b1617f03dea25b0f780e7
+
+
+#EXTINF:-1 tvg-id="1090558422_MAL" tvg-name="Kerala Blasters FC vs Sporting Club Delhi - 10 Dec 2026 [MAL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters FC 🆚 Sporting Club Delhi - 10 Dec 2026 [MAL]
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796949928~acl=/*~id=05294421665992488508812174174090~hmac=a7353f39ab09f23af72e59a159ae4a0bda1ffe080e3b1617f03dea25b0f780e7
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="SAWARID سواريد - Football", Kerala Blasters 🆚 Sporting Delhi SONYLIV PPV - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="SAWARID سواريد - Football", Kerala Blasters 🆚 Sporting Delhi SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="SAWARID سواريد - Football", Kerala Blasters 🆚 Sporting Delhi SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15196.png" group-title="SAWARID سواريد - Football", Kerala Blasters 🆚 Sporting Delhi SONYLIV Tam - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15497.png" group-title="SAWARID سواريد - Football", Abha 🆚 Al-Riyadh HD STREAM
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_15197.png" group-title="SAWARID سواريد - Football", Công An Hà Nội 🆚 Preah Khan Reach Svay Rieng FC FK YU sPIGtzXXX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd
+#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%B4ng%20An%20H%C3%A0%20N%E1%BB%99i%20Vs%20Preah%20Khan%20Reach%20Svay%20Rieng%20FC.jpg" group-title="SAWARID سواريد - Football", Công An Hà Nội 🆚 Preah Khan Reach Svay Rieng FC - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/GOOOAAAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Abha%20Vs%20Al-Riyadh.jpg" group-title="SAWARID سواريد - Football", Abha 🆚 Al-Riyadh - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/GOOOAAAAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Shan%20United.jpg" group-title="SAWARID سواريد - Football", Johor Darul Ta'zim 🆚 Shan United - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/GOOOAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lion%20City%20Sailors%20Vs%20Persib%20Bandung.jpg" group-title="SAWARID سواريد - Football", Lion City Sailors 🆚 Persib Bandung - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/GOOOA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kerala%20Blasters%20Vs%20Sporting%20Delhi.jpg" group-title="SAWARID سواريد - Football", Kerala Blasters 🆚 Sporting Delhi - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.55/hls/GOOOAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Spain%20U17%20Vs%20Senegal%20U17.jpg" group-title="SAWARID سواريد - Football", Spain U17 🆚 Senegal U17 - TSN3 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Spain%20U17%20Vs%20Senegal%20U17.jpg" group-title="SAWARID سواريد - Football", Spain U17 🆚 Senegal U17 - FOX2 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+
+# 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
+
+
+# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+
+
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
 
 
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/6/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", India Women tour of South Africa 2026 - One-off Test - South Africa Women 🆚 India Women
@@ -70,11 +155,15 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/preu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4251560" tvg-name="Mumbai Xtreme Vs Bengaluru Thunders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Mumbai Xtreme 🆚 Bengaluru Thunders
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251560_english_hls_b11dfe9c8744470_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251095" tvg-name="Royal Oman Stallions Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251095_53163_ROS_MUT_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Royal Oman Stallions 🆚 Muscat Thunderers
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251095_english_hls_9869d60d4424827_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4251561" tvg-name="Up Challengers Vs Chennai Kings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Up Challengers 🆚 Chennai Kings
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251561_english_hls_19340b6daf52488_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW - AQ
@@ -235,7 +324,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251339_english_hls_3c0c0ea82183662_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-id="4251340" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="SAWARID سواريد - Badminton",ENG | Court 2
+#EXTINF:-1 tvg-id="4251340" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-lakshya-sen-Web_1796902356391.png" tvg-language="English" group-title="SAWARID سواريد - Badminton",ENG | Court 2
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251340_english_hls_e0b106dd2765779_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
@@ -249,7 +338,7 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 
 #EXTINF:-1 tvg-id="1090558418_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg" group-title="SAWARID سواريد - Golf",AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796946232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=83489909b9899694bcedb1b348e064f429f921957a9db14fb3886273221afc69
+https://sonydaime.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61
 
 
 # 🆕 SAWARID سواريد - Golf 👉 Updateded Done ✅✅✅✅✅✅
@@ -284,6 +373,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Other 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Water%20SPORTS%20Vs%20Water%20SPORTS.jpg" group-title="SAWARID سواريد - Other", Water SPORTS 🆚 Water SPORTS - Link 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DARTS%20PDC%20Vs%20DARTS%20PDC.jpg" group-title="SAWARID سواريد - Other", DARTS PDC 🆚 DARTS PDC - NOVA2 SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
@@ -300,6 +396,41 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/
 https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BIATHLON%20Vs%20BIATHLON.jpg" group-title="SAWARID سواريد - Other", BIATHLON 🆚 BIATHLON - TNT4UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg" group-title="SAWARID سواريد - Other", Snooker 🆚 Snooker - TNT3UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg" group-title="SAWARID سواريد - Other", Snooker 🆚 Snooker - TNT1UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg" group-title="SAWARID سواريد - Other", TENNIS | EVENTO 🆚 TENNIS | EVENTO - TSN1 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg" group-title="SAWARID سواريد - Other", TENNIS | EVENTO 🆚 TENNIS | EVENTO - TSN4 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+
 # 🆕 SAWARID سواريد - Other 👉 Updateded Done ✅✅✅✅✅✅
 
 
@@ -309,20 +440,12 @@ https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Prime Video Sports 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", New Zealand tour of Australia 2026-27 - 1st Test - Australia 🆚 New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-
-
 #EXTINF:-1 tvg-id="B0HRZ5RKVM" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.439f7504-68f1-4ae7-a07d-aac92a5735ee/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",South Africa vs. India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", India Women tour of South Africa 2026 - One-off Test - South Africa Women 🆚 India Women
@@ -330,7 +453,15 @@ https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepx
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
+
+
+#EXTINF:-1 tvg-id="B0HVHJHRQW" tvg-name="The Morning Drive - December 10, 2026" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.421fad14-5008-4902-bc03-909caf52742a/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",The Morning Drive - December 10, 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HT5MRZGF" tvg-name="Polish Billiards Championships" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8ec39441-fa13-4791-aeb1-8b48fa4e0382/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="SAWARID سواريد - Prime Video Sports",Polish Billiards Championships
@@ -338,7 +469,20 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
+
+
+# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+
+
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Tennis 🟢🟢🟢🟢🟢🟢
+
+
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Tennis",ENG | World Feed
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+# 🆕 SAWARID سواريد - Tennis 👉 Updateded Done ✅✅✅✅✅✅
