@@ -55,7 +55,7 @@
 
 
 #EXTINF:-1 tvg-id="1090558728_ENG" tvg-name="1st T20I - 10 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796796222472479_NZ-W_vs_BAN-W_1st-T20I_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket",1st T20I - 10 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796926343~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=43f19273e32c2cb74a8cfb3cc56908018f4153f3b7786154e3b40330e5eca975
+https://sonydaime.akamaized.net/hls/live/2120308/criclive1012/ENG/master.m3u8?hdnea=exp=1796930027~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=57f777bcaa717a9285a0052bb7bee3e2644fe0e4801d457e55c45755f6f9145a
 
 
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
@@ -67,7 +67,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Australia 🆚 New Zealand
@@ -82,60 +82,60 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251185_english_hls_c93a1a96f614032_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="SAWARID سواريد - Cricket", New Zealand Women 🆚 Bangladesh Women - HD QUALITY
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914741~acl=/*~id=93769389734682261545305009573979~hmac=27f12ef22c73cc3cc70fe130348bc7ecb2f0c52bc95e8b7b4bf3811655d972f3
+#EXTINF:-1 tvg-id="4251559" tvg-name="Mumbai Xtreme Vs Up Challengers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Mumbai Xtreme 🆚 Up Challengers
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251559_english_hls_2ce3a0e7f997879_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="SAWARID سواريد - Cricket", New Zealand Women 🆚 Bangladesh Women - SonyLiv (Asia)
-#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1012/ENG/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - WILLOW FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - TNT1UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TNT SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - FANCODE FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand FANCODE AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - WILLOW ALT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW SPORTS AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - EUROSPORT FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - TNT2UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211644996_2ta-di_h264/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15194.png" group-title="SAWARID سواريد - Cricket", New Zealand Women 🆚 Bangladesh Women TNT SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - FANCODE1 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15194.png" group-title="SAWARID سواريد - Cricket", New Zealand Women 🆚 Bangladesh Women SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796918384~acl=/*~id=63773014811600786925701511919050~hmac=4071eb0130e8b890f0155d5ba18c24f24bd4b5c781bc38423e6449e08ae39a43
 
 
 # 🆕 SAWARID سواريد - Cricket 👉 Updateded Done ✅✅✅✅✅✅
