@@ -55,7 +55,7 @@
 
 
 #EXTINF:-1 tvg-id="1090559030_ENG" tvg-name="India vs Indonesia - 11 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Indonesia - 11 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797030845~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=be69c65672a8cdc574dee368fe138143d5d8198cd14dd76f4cd770d5961a1987
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797032629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=86a8cb01c3014fecc901cc4b65eba6f1717c5b94c3fb27630de7a455ce2f5421
 
 
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
@@ -75,7 +75,7 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HT8ZJQ29" tvg-name="ACC Women's U19 Asia Cup 2026 - 2nd Match - India Women U19 vs Indonesia Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.498c63ed-9b80-43f0-83a5-d343f6d29b27/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 2nd Match - India Women U19 🆚 Indonesia Women U19
@@ -83,7 +83,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251328" tvg-name="Bhutan Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Bhutan 🆚 Thailand
@@ -92,102 +92,6 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4251564" tvg-name="Bengaluru Thunders Vs Bihar Yoddhas" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Bengaluru Thunders 🆚 Bihar Yoddhas
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251564_english_hls_1fdae0d88650182_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TNT SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand FANCODE AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW SPORTS AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15192.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15201.png" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15201.png" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797006911~acl=/*~id=62561982688672338689666554727429~hmac=de3294567032f1df8e2d6fbe337a34cfcc3a32f493f441046d054bbe9fd6b635
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15201.png" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 WILLOW- ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15201.png" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 WILLOW S2 - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women SKY CRICKET AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women WILLOW S2 - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women SS SPORTS 1 - [IND]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_15195.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women A SPORTS - AQ
-https://live.msnetworks.net/a-sports/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - WILLOW FHD
