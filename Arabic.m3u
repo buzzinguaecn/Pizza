@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 08:10:20AM - 11-12-2026
-# Total Channels: 360
+# Update Time: 01:37:16AM - 12-12-2026
+# Total Channels: 362
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -852,6 +852,10 @@ https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aMxID9Q.png" group-title="Arabic",Alzarga TV
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yHZXPcn.png" group-title="Arabic",Anwar TV2
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
 
@@ -874,6 +878,10 @@ https://ghaasiflu.online/Dijlah/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Arabic",DW Arabic
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="Arabic",Echorouk News
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://tv.elyssatv.com/logo.png" group-title="Arabic",Elyssa TV
