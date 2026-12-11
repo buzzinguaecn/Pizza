@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 08:10:21AM - 11-12-2026
-# Total Channels: 228
+# Update Time: 01:37:16AM - 12-12-2026
+# Total Channels: 230
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -62,6 +62,10 @@ https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="France",RTL9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="France",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QxHt9NC.png" group-title="France",TF1
@@ -569,7 +573,7 @@ https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="France",TV Alsace
-http://194.163.157.137:8080/hls/radioalsace.m3u8
+https://tvs.kasumay.international:8080/hls/radioalsace.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png" group-title="France",TV Monaco
@@ -577,7 +581,7 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 
 
 #EXTINF:-1 tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png" group-title="France",TV Mulhouse
-http://194.163.157.137:8080/hls/radiomulhouse.m3u8
+https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NzuKt1R.png" group-title="France",ViaOccitanie [Not 24/7]
@@ -630,6 +634,10 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="France",like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="France",L'Equipe
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="France",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="France",Trace Sport Stars
