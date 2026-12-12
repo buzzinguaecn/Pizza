@@ -1,128 +1,85 @@
 #EXTM3U
 
-# FIFA CHANNELS (TOP)
-
-#EXTINF:-1 group-title="FIFA World Cup" tvg-logo="https://i.postimg.cc/kgqp1hLG/Fifa2026.jpg", T Sports
-http://172.19.17.202:8090/hls/tsportshd.m3u8
-http://172.19.17.202:8090/hls/tntsports1hd.m3u8
-
-
-#EXTINF:-1 group-title="FIFA World Cup" tvg-logo="https://i.postimg.cc/kgqp1hLG/Fifa2026.jpg", BTV
-http://172.19.17.202:8090/hls/BTVNationalHD.m3u8
-
-#EXTINF:-1 group-title="FIFA World Cup" tvg-logo="https://i.postimg.cc/kgqp1hLG/Fifa2026.jpg", SOMOY TV
-http://172.19.17.202:8090/hls/somoytv.m3u8
-
-#EXTINF:-1 tvg-logo="images/TSports.jpg" group-title="Only Orbit Wifi User",FIFA-1
-#http://172.19.17.202:8090/hls/tsportshd3rd.m3u8
-
-#EXTINF:-1 tvg-logo="images/BTV.png" group-title="Only Orbit Wifi User",FIFA-2
-#http://172.19.17.202:8090/hls/BTVNationalHD.m3u8
-
-#EXTINF:-1 tvg-logo="images/somoytv.jpg" group-title="Only Orbit Wifi User",FIFA-3
-#http://172.19.17.202:8090/hls/somoytv.m3u8
-
-#EXTINF:-1 tvg-logo="images/ptvsports.png" group-title="Only Orbit Wifi User",FIFA-4
-#http://172.19.17.202:8090/hls/ptvsportshd.m3u8
-
-#EXTINF:-1 tvg-logo="images/TSports.jpg" group-title="Only Orbit Wifi User",FIFA-5
-#http://172.19.17.202:8090/hls/tsportshd.m3u8
-
-#EXTINF:-1 tvg-logo="images/unite8.png" group-title="Only Orbit Wifi User",FIFA-6
-#http://172.19.17.202:8090/hls/tntsports1hd.m3u8
-
-
-
-
-
-
-
-# SPORTS CHANNELS
-#EXTINF:-1 tvg-logo="images/TSports.jpg" group-title="Only Orbit Wifi User",T SPORTS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/TSports.jpg" group-title="BD ORBIT WIFI USERS",T SPORTS
 http://172.19.17.202:8090/hls/tsportshd.m3u8
 
-#EXTINF:-1 tvg-logo="images/somoytv.jpg" group-title="Only Orbit Wifi User",SOMOY TV
-http://172.19.17.202:8090/hls/somoytv.m3u8
-
-#EXTINF:-1 tvg-logo="images/BTV.png" group-title="Only Orbit Wifi User",BTV
-http://172.19.17.202:8090/hls/BTVNationalHD.m3u8
-
-#EXTINF:-1 tvg-logo="images/ptvsports.png" group-title="Only Orbit Wifi User",PTV SPORTS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/ptvsports.png" group-title="BD ORBIT WIFI USERS",PTV SPORTS
 http://172.19.17.202:8090/hls/ptvsportshd.m3u8
 
-#EXTINF:-1 tvg-logo="images/asportse.png" group-title="Only Orbit Wifi User",A SPORTS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/asportse.png" group-title="BD ORBIT WIFI USERS",A SPORTS
 http://172.19.17.202:8090/hls/ASportsHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/starsportsselect1.png" group-title="Only Orbit Wifi User",STAR SPORTS SELECT
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/starsportsselect1.png" group-title="BD ORBIT WIFI USERS",STAR SPORTS SELECT
 http://172.19.17.202:8090/hls/StarSportsSelect1HD.m3u8
 
-#EXTINF:-1 tvg-logo="images/starsportsselect2hd.png" group-title="Only Orbit Wifi User",STAR SPORTS SELECT 2
-http://172.19.17.202:8090/hls/StarSportsSelect2HD.m3u8
-
-#EXTINF:-1 tvg-logo="images/starsports2.png" group-title="Only Orbit Wifi User",STAR SPORTS 2
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/starsports2.png" group-title="BD ORBIT WIFI USERS",STAR SPORTS 2
 http://172.19.17.202:8090/hls/StarSports2HD.m3u8
 
-#EXTINF:-1 tvg-logo="images/starsports1.png" group-title="Only Orbit Wifi User",STAR SPORTS 1
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/starsports1.png" group-title="BD ORBIT WIFI USERS",STAR SPORTS 1
 http://172.19.17.202:8090/hls/SonyTen5HD.m3u8
 
-#EXTINF:-1 tvg-logo="images/sonysports3.png" group-title="Only Orbit Wifi User",SONY SPORTS 3
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sonysports3.png" group-title="BD ORBIT WIFI USERS",SONY SPORTS 3
 http://172.19.17.202:8090/hls/SonyTen2hd.m3u8
 
-#EXTINF:-1 tvg-logo="images/sonysports5.png" group-title="Only Orbit Wifi User",SONY SPORTS 5
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sonysports5.png" group-title="BD ORBIT WIFI USERS",SONY SPORTS 5
 http://172.19.17.202:8090/hls/SonyTen3hd.m3u8
 
-#EXTINF:-1 tvg-logo="images/bein1.png" group-title="Only Orbit Wifi User",BEIN SPORTS1ENG
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/bein1.png" group-title="BD ORBIT WIFI USERS",BEIN SPORTS1ENG
 http://172.19.17.202:8090/hls/BeinSports1ENG.m3u8
 
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/somoytv.jpg" group-title="BD ORBIT WIFI USERS",SOMOY TV
+http://172.19.17.202:8090/hls/somoytv.m3u8
 
-# OTHER CHANNELS
-#EXTINF:-1 tvg-logo="images/jalshamovies.png" group-title="Only Orbit Wifi User",JALSHA MOVIES
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/BTV.png" group-title="BD ORBIT WIFI USERS",BTV
+http://172.19.17.202:8090/hls/BTVNationalHD.m3u8
+
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/jalshamovies.png" group-title="BD ORBIT WIFI USERS",JALSHA MOVIES
 http://172.19.17.202:8090/hls/JalshaMoviesHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/sonyaath.png" group-title="Only Orbit Wifi User",SONY AATH
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sonyaath.png" group-title="BD ORBIT WIFI USERS",SONY AATH
 http://172.19.17.202:8090/hls/SonyAtth.m3u8
 
-#EXTINF:-1 tvg-logo="images/starjalsha.png" group-title="Only Orbit Wifi User",STAR JALSHA
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/starjalsha.png" group-title="BD ORBIT WIFI USERS",STAR JALSHA
 http://172.19.17.202:8090/hls/StarJalshaHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/sony.png" group-title="Only Orbit Wifi User",SONY HD
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sony.png" group-title="BD ORBIT WIFI USERS",SONY HD
 http://172.19.17.202:8090/hls/SonyHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/colors.png" group-title="Only Orbit Wifi User",COLORS HD
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/colors.png" group-title="BD ORBIT WIFI USERS",COLORS HD
 http://172.19.17.202:8090/hls/ColorsHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/sonymax.png" group-title="Only Orbit Wifi User",SONY MAX
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sonymax.png" group-title="BD ORBIT WIFI USERS",SONY MAX
 http://172.19.17.202:8090/hls/sonymaxhd.m3u8
 
-#EXTINF:-1 tvg-logo="images/starplus.png" group-title="Only Orbit Wifi User",STAR PLUS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/starplus.png" group-title="BD ORBIT WIFI USERS",STAR PLUS
 http://172.19.17.202:8090/hls/StarPlusHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/aljazeranews.png" group-title="Only Orbit Wifi User",ALJAZEERA NEWS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/aljazeranews.png" group-title="BD ORBIT WIFI USERS",ALJAZEERA NEWS
 http://172.19.17.202:8090/hls/ALjazeeraNews.m3u8
 
-#EXTINF:-1 tvg-logo="images/bbcworldnews.png" group-title="Only Orbit Wifi User",BBC WORLD
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/bbcworldnews.png" group-title="BD ORBIT WIFI USERS",BBC WORLD
 http://172.19.17.202:8090/hls/bbc_world.m3u8
 
-#EXTINF:-1 tvg-logo="images/sangeetbangla.png" group-title="Only Orbit Wifi User",SANGEET BANGLA
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/sangeetbangla.png" group-title="BD ORBIT WIFI USERS",SANGEET BANGLA
 http://172.19.17.202:8090/hls/SangeetBangla.m3u8
 
-#EXTINF:-1 tvg-logo="images/9xm.png" group-title="Only Orbit Wifi User",9XM
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/9xm.png" group-title="BD ORBIT WIFI USERS",9XM
 http://172.19.17.202:8090/hls/9xm.m3u8
 
-#EXTINF:-1 tvg-logo="images/discoveryhd.png" group-title="Only Orbit Wifi User",DISCOVERY KIDS
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/discoveryhd.png" group-title="BD ORBIT WIFI USERS",DISCOVERY KIDS
 http://172.19.17.202:8090/hls/DiscoveryKids.m3u8
 
-#EXTINF:-1 tvg-logo="images/cnhd.png" group-title="Only Orbit Wifi User",CARTOON NETWORK
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/cnhd.png" group-title="BD ORBIT WIFI USERS",CARTOON NETWORK
 http://172.19.17.202:8090/hls/CartoonNetworkHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/andpic.png" group-title="Only Orbit Wifi User",AND PICTURE
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/andpic.png" group-title="BD ORBIT WIFI USERS",AND PICTURE
 http://172.19.17.202:8090/hls/AndPictureHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/star-movies-hd.jpg" group-title="Only Orbit Wifi User",STAR MOVIES HD
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/star-movies-hd.jpg" group-title="BD ORBIT WIFI USERS",STAR MOVIES HD
 http://172.19.17.202:8090/hls/StarMoviesHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/discoveryhd.png" group-title="Only Orbit Wifi User",DISCOVERY
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/discoveryhd.png" group-title="BD ORBIT WIFI USERS",DISCOVERY
 http://172.19.17.202:8090/hls/DiscoveryHD.m3u8
 
-#EXTINF:-1 tvg-logo="images/natgeo.png" group-title="Only Orbit Wifi User",NAT GEO
+#EXTINF:-1 tvg-logo="http://172.19.17.28/images/natgeo.png" group-title="BD ORBIT WIFI USERS",NAT GEO
 http://172.19.17.202:8090/hls/NatGeoWild.m3u8
