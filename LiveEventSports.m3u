@@ -72,38 +72,6 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19868.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Aston Villa FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6c8a1e5cbc1751ed3b1993224b091873:539079ab24dce3c343f8ca995682ba15
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19868.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Aston Villa HD SERVER
-https://hdl4.hzzdkj.cn/live/82872931.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19869.png" group-title="SAWARID سواريد - Football", TSG Hoffenheim 🆚 FC Bayern München DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fcb04d60ee5384765819ebb2e070ffee:810f9117cf189a89343532b568c38350
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19869.png" group-title="SAWARID سواريد - Football", TSG Hoffenheim 🆚 FC Bayern München DAZN DE - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7946f402e6828c7731ef09b089035dda:c11af5729ed62fb4f393009a75e3d16c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19869.png" group-title="SAWARID سواريد - Football", TSG Hoffenheim 🆚 FC Bayern München HD SERVER
-https://hdl4.hzzdkj.cn/live/95148614.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina PARAMOUNT+ - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -190,6 +158,30 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen DAZN SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9206c69f6ccbb1b1d6938057a8d79988:576e26a82c2db2deef5f30c5372ca0e3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy9l01qxbx/out/v1/9e80b3ba16d64d3e866cf4d83761747d/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen beIN ENGLISH - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen DAZN DE - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d90a57910a58a8145a379e8befd4d5f2:ddb9601bb6c30523d0c3e21a3e5e8005
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvrycrv6t5/out/v1/5961fba121c24df2bb2494a23dd76523/cenc.mpd
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
@@ -207,7 +199,7 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5168c9519a44428dbd51aca50428b313:909bdfb01cc8fcfb8074928d8698417a
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/olrjmwugkv/out/v1/01e090395ad6439883104fb6a20b7004/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/olrjmwugkv/out/v1/01e090395ad6439883104fb6a20b7004/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HMJHK3GY" tvg-name="Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2c4a044c-2e90-46c1-a776-42f083d19c2b/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa 🆚 Bangladesh
@@ -215,51 +207,11 @@ https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/olrjmwugkv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c7aff210baa06dd6d09ddc23179b2dd:f9a6307900db24e9583c24668b5c263e
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1/d1e027c65e4f46179657be9ca1b4f226/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1/d1e027c65e4f46179657be9ca1b4f226/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250657" tvg-name="Bangladesh Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Bangladesh 🆚 South Africa
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250657_english_hls_d1a5bacb8162085_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4251077" tvg-name="Desert Vipers Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Desert Vipers 🆚 Gulf Giants
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251077_english_hls_81bf4de81243290_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 ZEE ZEST - IN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735
-https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 UNITE8 SPORTS - IN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19866.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 Bangladesh WILLOW - AQ
@@ -303,10 +255,6 @@ https://live.msnetworks.net/a-sports/master.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Golf 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="4250895" tvg-name="Day 3   Featured Groups" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="SAWARID سواريد - Golf",ENG | Day 3   Featured Groups
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250895_english_hls_c5c7f51e2925461_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
 #EXTINF:-1 tvg-id="4250894" tvg-name="Day 3   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="SAWARID سواريد - Golf",ENG | Day 3   World Feed
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
@@ -325,7 +273,7 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HMJHK3GY" tvg-name="Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa vs Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2c4a044c-2e90-46c1-a776-42f083d19c2b/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", Bangladesh tour of South Africa 2026 - 3rd T20I - South Africa 🆚 Bangladesh
@@ -333,7 +281,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c7aff210baa06dd6d09ddc23179b2dd:f9a6307900db24e9583c24668b5c263e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1/d1e027c65e4f46179657be9ca1b4f226/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1/d1e027c65e4f46179657be9ca1b4f226/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HS7XS3TM" tvg-name="International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.0fe3e571-5419-4eae-9f13-72b513f75827/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", International League T20 2026 - 29th Match - Desert Vipers 🆚 Gulf Giants
@@ -341,7 +289,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5168c9519a44428dbd51aca50428b313:909bdfb01cc8fcfb8074928d8698417a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wsxclh2t4h/out/v1/5c462c52142b4adabda4b071b5b850a1/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wsxclh2t4h/out/v1/5c462c52142b4adabda4b071b5b850a1/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HS8HMDZ1" tvg-name="Bowling" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",Bowling
@@ -353,16 +301,3 @@ https://a91live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZj
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
-
-
-# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
-
-
-# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Tennis 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-id="4251160" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Tennis",ENG | World Feed
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251160_english_hls_cc9c64a9d96393_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-# 🆕 SAWARID سواريد - Tennis 👉 Updateded Done ✅✅✅✅✅✅
