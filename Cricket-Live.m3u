@@ -55,11 +55,15 @@
 
 
 #EXTINF:-1 tvg-id="1090559196_ENG" tvg-name="Indonesia vs Thailand - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Indonesia 🆚 Thailand - 13 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797179102~acl=/*~id=91435071740715775799518501915513~hmac=d7b939e8bc9be925bec9a3e673de2264cd9da6eda11056b1d78bbb524cbcfd70
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797196361~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5638e2a8787d766f2c15d8cbce7c9572c250a878218fdfb17deffafc4fbeb8d4
 
 
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20862" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967132361020x576.jpg" group-title="SAWARID سواريد - Cricket", Westside Falcons 🆚 Victorian Royals - Group Stage - Melbourne Super League Premiers 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
 
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", New Zealand tour of Australia 2026-27 - 1st Test - Australia 🆚 New Zealand
@@ -67,7 +71,15 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c4c61b737c8be0da7b55a614ffb3ebc:beacccaf58a9f2c0c988c954edd35943
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vnzyzyjwng/out/v1/55f86c2467214d08aa278291395a8c62/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnzyzyjwng/out/v1/55f86c2467214d08aa278291395a8c62/cenc.mpd
+
+
+#EXTINF:-1 tvg-id="B0HQCWCGQW" tvg-name="ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 🆚 Thailand Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Australia 🆚 New Zealand
@@ -84,50 +96,6 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4251330" tvg-name="Maldives Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_MDV_THA_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Maldives 🆚 Thailand
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251330_english_hls_23d5db61d878684_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TNT SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand FANCODE - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW - ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19839.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - WILLOW - AQ
@@ -164,6 +132,32 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - WILLOW- ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - SonyLiv
+https://sonymtmnew-akamaized.pages.dev/hls/live/2094589/criclive1312/ENG/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - TEN CRICKET HD
+https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
 
 
 # 🆕 SAWARID سواريد - Cricket 👉 Updateded Done ✅✅✅✅✅✅
