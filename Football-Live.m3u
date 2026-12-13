@@ -54,12 +54,16 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20668" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968185291020x576.jpg" group-title="SAWARID سواريد - Football", Rennes 🆚 Monaco - MATCHDAY 14 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-
-
 #EXTINF:-1 tvg-id="tapmad-20760" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969857691020x576.jpg" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20669" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968187871020x576.jpg" group-title="SAWARID سواريد - Football", OL 🆚 Marseille - MATCHDAY 14 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+
+#EXTINF:-1 tvg-id="tapmad-20753" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969858391020x576.jpg" group-title="SAWARID سواريد - Football", Real Madrid 🆚 Osasuna - MATCHDAY 16 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 
 
 #EXTINF:-1 tvg-id="4247724" tvg-name="Real Sociedad Vs Getafe Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-App.png" group-title="SAWARID سواريد - Football", [DRM] ENG | Real Sociedad 🆚 Getafe Cf
@@ -73,117 +77,87 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-id="4247725" tvg-name="Real Madrid Vs Ca Osasuna" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247725_53004_RM_OSN_FC-App.png" group-title="SAWARID سواريد - Football", [DRM] ENG | Real Madrid 🆚 Ca Osasuna
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ba3640e9bea193fad02e98a41f1abb96:647e74d7ff27dd32cbdd7137fab909cd
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i4zesbscc5/out/v1/9ae7e05539e74feda496e2f05c2da8a6/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"t5QUji-71_dWXAmEOrT5qA","kid":"Co1sGm-9QY6z5W-kF-Lm3g","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/index.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a47e15f81d070b9c732a9c6135da3905:4c517d832f086e5308a752d6fd775fa2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omzvjrbzbg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina beIN ENGLISH - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina DAZN ITALIA - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eac82d108a3a79ff615ea0347b86ee49:9358088f1dba5ee46ec7d17ee3730bf5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3m7lkgyliu/out/v1/53a20d6275324d869e8668433e57dbe8/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19870.png" group-title="SAWARID سواريد - Football", Parma 🆚 Fiorentina SPORT1 CZ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19871.png" group-title="SAWARID سواريد - Football", Córdoba 🆚 CD Castellón CRICFy LIVE
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%B3rdoba%20Vs%20CD%20Castell%C3%B3n.jpg" group-title="SAWARID سواريد - Football", Córdoba 🆚 CD Castellón - CRICFy LIVE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19872.png" group-title="SAWARID سواريد - Football", Mallorca 🆚 Burgos Club de Fútbol CRICFy LIVE
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mallorca%20Vs%20Burgos%20Club%20de%20F%C3%BAtbol.jpg" group-title="SAWARID سواريد - Football", Mallorca 🆚 Burgos Club de Fútbol - CRICFy LIVE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19873.png" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20Sociedad%20Vs%20Getafe.jpg" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=df0280f95b2a9b3437c4348b26003a86:fb6dbb16c3f8c3944bea69183c53cbbb
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hngfvu9st4/out/v1/c56c2e5aba5e4c0daa29880da8c57063/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19873.png" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe PREMIER SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20Sociedad%20Vs%20Getafe.jpg" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19873.png" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe D SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20Sociedad%20Vs%20Getafe.jpg" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe - D SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19873.png" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe ESPN DEPORTES - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20Sociedad%20Vs%20Getafe.jpg" group-title="SAWARID سواريد - Football", Real Sociedad 🆚 Getafe - ESPN DEPORTES - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Detroit%20Lions%20Vs%20Tennessee%20Titans.jpg" group-title="SAWARID سواريد - Football", Detroit Lions 🆚 Tennessee Titans - SKY SPORT DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6143636ed31683e00c86c4e1db64fcbf:bf6b251177b6b056366150d2ee8e40ad
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SV%20Werder%20Bremen%20Vs%20Bayer%2004%20Leverkusen.jpg" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9206c69f6ccbb1b1d6938057a8d79988:576e26a82c2db2deef5f30c5372ca0e3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy9l01qxbx/out/v1/9e80b3ba16d64d3e866cf4d83761747d/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen beIN ENGLISH - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SV%20Werder%20Bremen%20Vs%20Bayer%2004%20Leverkusen.jpg" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen - beIN ENGLISH - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19883.png" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen DAZN DE - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SV%20Werder%20Bremen%20Vs%20Bayer%2004%20Leverkusen.jpg" group-title="SAWARID سواريد - Football", SV Werder Bremen 🆚 Bayer 04 Leverkusen - DAZN DE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d90a57910a58a8145a379e8befd4d5f2:ddb9601bb6c30523d0c3e21a3e5e8005
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvrycrv6t5/out/v1/5961fba121c24df2bb2494a23dd76523/cenc.mpd
-#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AFC%20Ajax%20Vs%20SC%20Cambuur.jpg" group-title="SAWARID سواريد - Football", AFC Ajax 🆚 SC Cambuur - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20Vs%20Manchester%20United.jpg" group-title="SAWARID سواريد - Football", Crystal Palace 🆚 Manchester United - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
