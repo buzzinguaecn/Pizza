@@ -55,7 +55,7 @@
 
 
 #EXTINF:-1 tvg-id="1090559214_ENG" tvg-name="India vs Pakistan - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Pakistan - 13 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797208958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=009ae6ad89a7bec1f8202a019a5521c991b730e5b9fbee31973579fb61d8d3ac
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70
 
 
 #EXTINF:-1 tvg-id="tapmad-20715" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968851281020x576.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - 1st ODI - Sri Lanka Tour of India 2026
@@ -67,7 +67,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0H571YTPS" tvg-name="ACC Women's U19 Asia Cup 2026 - 6th Match - India Women U19 vs Pakistan Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.14498fdc-69eb-4b68-85c6-84a901393e53/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 6th Match - India Women U19 🆚 Pakistan Women U19
@@ -75,15 +75,15 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=deb1d71ed614d261758c847d0a65b560:6a691f10560a67abf8bd96f0a9ec6d15
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/m152en5mpx/out/v1/10556e939aa44e1281387d7fded9c877/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4251331" tvg-name="Bahrain Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Bahrain 🆚 Nepal A
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251331_english_hls_c169d4677f32219_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4251572" tvg-name="Up Challengers Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Up Challengers 🆚 Mumbai Xtreme
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251572_english_hls_42fadeab2f58465_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="B0HRX85VB1" tvg-name="International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.469d337b-fe5d-4a97-a5e4-4d6e883b386e/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", International League T20 2026 - 28th Match - Dubai Capitals 🆚 Mi Emirates
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60b45f97d097c4e57650b63dccaf67c1:5ec7f20ddaca538938bfd441ba4dfa3d
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/b59gky6acv/out/v1/3000d27128ca4596a2c51423416b217b/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251076" tvg-name="Mi Emirates Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-APP.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Mi Emirates 🆚 Dubai Capitals
@@ -92,6 +92,104 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4251101" tvg-name="Ias Invincibles Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Ias Invincibles 🆚 Royal Oman Stallions
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251101_english_hls_3357fabd3358626_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4251573" tvg-name="Bengaluru Thunders Vs Delhi Legends" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Bengaluru Thunders 🆚 Delhi Legends
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251573_english_hls_d3e640252d90980_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba1aa5b1269c8917f23e4bd6686f93ec:292335548370995d4a0644cbf0b8511b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka WILLOW - ALT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba1aa5b1269c8917f23e4bd6686f93ec:292335548370995d4a0644cbf0b8511b
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka TNT SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka DD SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e13ae85417414468842cf8de441822af:978d6d696c8b097bc86e7b92b9e43c96
+https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka HOTSTAR HIN - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka HOTSTAR ENG - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka START SPORTS - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19842.png" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka FANCODE - IN
+https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - ALT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=870bf7b72cd31d6999a048e47e24c3a9:2024e0ba79b49c22a435221e735f3020
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/se2hvexco9/out/v1/05c532d3a7f745c1a9af567ef0021ea9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 ZEE ZEST - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19843.png" group-title="SAWARID سواريد - Cricket", International League T20 UNITE8 SPORTS - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - WILLOW - AQ
