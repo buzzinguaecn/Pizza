@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 10:10:25AM - 13-12-2026
-# Total Channels: 53
+# Update Time: 05:51:32AM - 14-12-2026
+# Total Channels: 57
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -219,4 +219,20 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 
 #EXTINF:-1 group-title="Arab-Emirates" ,Fatafeat
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+
+
+#EXTINF:-1 group-title="Arab-Emirates" ,MBC+ Variety
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+
+
+#EXTINF:-1 group-title="Arab-Emirates" ,MBC+ Power
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+
+
+#EXTINF:-1 group-title="Arab-Emirates" ,Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+
+
+#EXTINF:-1 group-title="Arab-Emirates" ,Nick Jr. Arabia
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 
