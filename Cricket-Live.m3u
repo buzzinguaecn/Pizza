@@ -54,20 +54,16 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="1090559289_ENG" tvg-name="Sri Lanka vs UAE - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030982/1796989686460392_AWCU19_14Dec_Sri_Lanka_vs_UAE_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Sri Lanka 🆚 UAE - 14 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797284567~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9c206b12ad41be1d9a9497c5c45d65693eebad581caa2c1e6ee37432ec7e211c
+#EXTINF:-1 tvg-id="1090559299_ENG" tvg-name="Bangladesh vs Nepal - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", Bangladesh 🆚 Nepal - 14 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797293537~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9a2af60e7427ddcae0cb9a7aad7d04a48093cf6827eafbed4b7a41ceb78faf89
 
 
-#EXTINF:-1 tvg-id="tapmad-20894" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972248551020x576.jpg" group-title="SAWARID سواريد - Cricket", AMUCC 🆚 Westside Falcons - Group Stage - Melbourne Super League Premiers 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-
-
-#EXTINF:-1 tvg-id="B0HSK65YXM" tvg-name="ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6c2ef112-ccde-497b-9135-3ea094908495/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 7th Match - Sri Lanka Women U19 🆚 United Arab Emirates Women U19
+#EXTINF:-1 tvg-id="B0HNY8XSQF" tvg-name="ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 vs Nepal Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3c31ba74-2202-4fca-a6d6-23c4f9babee1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 8th Match - Bangladesh Women U19 🆚 Nepal Women U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=885f78660110060c866e1e6eb8e431ba:f8857fe9780d80973d5a06ec816bf10a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jcjmdnkrqe/out/v1/688e67968dc249d9a492e7cbbd7aa6e5/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251190" tvg-name="Jersey Vs Namibia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251190_53172_JSY_NAM_FC-App.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Jersey 🆚 Namibia
@@ -82,42 +78,10 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19840.png" group-title="SAWARID سواريد - Cricket", Women's U19 Asia Cup WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19840.png" group-title="SAWARID سواريد - Cricket", Women's U19 Asia Cup STARZPLAY - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19840.png" group-title="SAWARID سواريد - Cricket", Women's U19 Asia Cup WILLOW- ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19840.png" group-title="SAWARID سواريد - Cricket", Women's U19 Asia Cup SonyLiv
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/criclive1412/ENG/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_19840.png" group-title="SAWARID سواريد - Cricket", Women's U19 Asia Cup TEN CRICKET HD
-https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - STARZPLAY - AQ
@@ -128,12 +92,12 @@ https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/in
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - WILLOW- ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - SonyLiv
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/criclive1412/ENG/master.m3u8
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1412/ENG/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SAWARID سواريد - Cricket", Asia Cup 🆚 Asia Cup - TEN CRICKET HD
