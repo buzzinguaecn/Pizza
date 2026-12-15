@@ -55,11 +55,23 @@
 
 
 #EXTINF:-1 tvg-id="1090559312_ENG" tvg-name="3rd T20I - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket",3rd T20I - 14 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797358428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8ee0baabe3183da6b3e47b6bea7e4100e81e3fa8c52b91907a93ed350660a2a7
+https://sonydaime.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c
+
+
+#EXTINF:-1 tvg-id="1090559343_ENG" tvg-name="India vs Thailand - 15 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Thailand - 15 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797362030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7242c9c290978a7a330ea9903f02e32a5f1b8f6615e4315ffa0c162d74e1da3c
 
 
 #EXTINF:-1 tvg-id="tapmad-20878" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968071931020x576.jpg" group-title="SAWARID سواريد - Cricket", Westside Falcons 🆚 Melbourne Wolves - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+
+
+#EXTINF:-1 tvg-id="B0HTFTNB6B" tvg-name="ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.94c7c7d2-acbd-4a77-902e-f0c27e313f80/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 🆚 Thailand Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
+https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4249535" tvg-name="Act Meteors Vs New South Wales Breakers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Act Meteors 🆚 New South Wales Breakers
