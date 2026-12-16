@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 02:49:51AM - 15-12-2026
-# Total Channels: 395
+# Update Time: 11:13:51AM - 16-12-2026
+# Total Channels: 415
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -1100,6 +1100,14 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="Arabic",Cinema 1
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="Arabic",Cinema 2
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" group-title="Arabic",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 
@@ -1140,6 +1148,10 @@ https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Arabic",Star Movies Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5FrE3Nv.png" group-title="Arabic",Al Alamiya 2
 http://82.212.74.98:8000/live/7815.m3u8
 
@@ -1166,6 +1178,54 @@ https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Arabic",Al Iraqia Sport
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="Arabic",Alkass Eight
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Arabic",Alkass Five
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="Arabic",Alkass Four
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="Arabic",Alkass Nine
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/10mmlha.png" group-title="Arabic",Alkass One
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Arabic",Alkass Seven
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Arabic",Alkass SHOOF 2
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="Arabic",Alkass SHOOF
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Arabic",Alkass Six
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="Arabic",Alkass Ten
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="Arabic",Alkass Three
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="Arabic",Alkass Two
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Arabic",Arryadia
@@ -1260,6 +1320,14 @@ https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Arabic",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Arabic",National Geographic Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NVOeM3P.png" group-title="Arabic",Al Madina
 https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 
@@ -1274,6 +1342,10 @@ https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="Arabic",Al Saudiya Alaan
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="Arabic",Al Yawm
+http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JyWjfIB.png" group-title="Arabic",Al-Naeem TV
@@ -1472,6 +1544,10 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
 http://149.100.11.252:8000/play/a056/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Arabic",Cartoonito MENA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="Arabic",JeemTV
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 
@@ -1486,6 +1562,10 @@ https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="Arabic",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="Arabic",Fann
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Arabic",Fujairah TV
