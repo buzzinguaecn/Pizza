@@ -55,11 +55,24 @@
 
 
 #EXTINF:-1 tvg-id="1090559515_ENG" tvg-name="Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Sporting Club Delhi - 16 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797484437~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9c6a0f4e9c23975ba4fe905015e46fc9cf86804817d3c25de2b4c394918a2818
+https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797486122~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10a8af52a02b733d788394422c0903ce4e1c8405f1fd6e3884018179c6e2b0e8
 
 
 #EXTINF:-1 tvg-id="1090559515_HIN" tvg-name="Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Sporting Club Delhi - 16 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797477778~acl=/*~id=11535590654326209946864127637652~hmac=3a821b6733656c4fb39637ead67556c5d21f9ad95740d3d7152a0cc429ecc49a
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797479600~acl=/*~id=22735888211088040585798725859731~hmac=4f57fe934c3589b22a98fa948a8e100b0de7bedc6acc1a3725bb0e211b7cf6c3
+
+
+#EXTINF:-1 tvg-id="tapmad-20680" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972311961020x576.jpg" group-title="SAWARID سواريد - Football", Al-Fayha 🆚 Al-Nassr - MATCHDAY 16 - Saudi Pro League 2026/27
+https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19922.png" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_19923.png" group-title="SAWARID سواريد - Football", Al-Shabab 🆚 Neom SC CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?
+#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood - HD SERVER
@@ -76,6 +89,24 @@ https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Fayha 🆚 Al-Nassr - Link 1
 https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Fayha 🆚 Al-Nassr - FOX SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Fayha 🆚 Al-Nassr - FOX DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="SAWARID سواريد - Football", Al-Fayha 🆚 Al-Nassr - SportDigital Fussball
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="SAWARID سواريد - Football", Al-Shabab 🆚 Neom - HD SERVER
