@@ -59,19 +59,27 @@ https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hd
 
 
 #EXTINF:-1 tvg-id="1090559515_HIN" tvg-name="Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Odisha FC 🆚 Sporting Club Delhi - 16 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797473532~acl=/*~id=72297051146085664480412714496314~hmac=974c4a57c9ed7a97296dcdc693f373fd0eca32774f671440660cbf95c05b0171
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475353~acl=/*~id=75869852547980125328238011311397~hmac=4a0f0428ec2b7dbdb66bbfb7353e2d829858cec6eb3c23b32f9838a2c7eb5878
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="SAWARID سواريد - Football", Al-Shabab 🆚 Neom - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood - SD SERVER
+http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Borneo%20vs%20Ratchaburi.jpg" group-title="SAWARID سواريد - Football", Borneo 🆚 Ratchaburi - SD SERVER
-http://193.47.62.41/hls/JRRRAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="SAWARID سواريد - Football", Al-Fateh 🆚 Al-Kholood - CRICFy LIVE
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="SAWARID سواريد - Football", Al-Shabab 🆚 Neom - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="SAWARID سواريد - Football", Al-Shabab 🆚 Neom - SD SERVER
+http://193.47.62.41/hls/HHVV.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gil%20Vicente%20vs%20Braga.jpg" group-title="SAWARID سواريد - Football", Gil Vicente 🆚 Braga - Link 1
@@ -79,23 +87,15 @@ https://no_link.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/footlive1612/ENG/master.m3u8
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/footlive1612/ENG/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120305/footlive1612/HIN/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (TAM)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive1612/TAM/master.m3u8
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1612/HIN/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
 http://193.47.62.41/hls/JRRRAAAAAQ.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - HD SERVER
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
