@@ -53,16 +53,8 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="1090559618_ENG" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [ENG]
+#EXTINF:-1 tvg-id="live_2120299_ENG" tvg-name="Bengaluru FC vs East Bengal FC [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC [ENG]
 https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797574434~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c7ba44f4ae9d4865b98cab01040c5dec3f50976eb30bc357cb19832cec3e8829
-
-
-#EXTINF:-1 tvg-id="1090559618_HIN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797567492~acl=/*~id=37938918609994207854281603315479~hmac=83e4f8754ddef2df66f3a731600d4b3c6b4119b42d84922b2598c6c48e9a7023
-
-
-#EXTINF:-1 tvg-id="1090559618_BEN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797567492~acl=/*~id=37938918609994207854281603315479~hmac=83e4f8754ddef2df66f3a731600d4b3c6b4119b42d84922b2598c6c48e9a7023
 
 
 #EXTINF:-1 tvg-id="tapmad-20681" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972312731020x576.jpg" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Ittihad - MATCHDAY 16 - Saudi Pro League 2026/27
@@ -77,8 +69,32 @@ https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250998_english_hls_49ca855bd262682_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
+#EXTINF:-1 tvg-id="4250999" tvg-name="Al Hilal Sfc Vs Abha Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-App_1795077050798.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Hilal Sfc 🆚 Abha Club
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3129.png" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Ittihad CRICFy LIVE
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha FOX DEPORTES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha FOX SOCCER+ HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
@@ -114,18 +130,6 @@ http://193.47.62.59/hls/VEEEQQQQAA.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
-http://193.47.62.59/hls/VEEEQQQQ.m3u8
-
-
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
 
 
@@ -135,32 +139,12 @@ http://193.47.62.59/hls/VEEEQQQQ.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England - 1st Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", England tour of South Africa 2026-27 - 1st Test - South Africa 🆚 England
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-
-
 #EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", International League T20 2026 - Eliminator - Mi Emirates 🆚 Dubai Capitals
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
-
-
-#EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | England 🆚 South Africa
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4251650" tvg-name="Jwala Kings Vs Bhagwanpur Heroes" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251650_53191_JWK_BHW_FC-App.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Jwala Kings 🆚 Bhagwanpur Heroes
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251650_english_hls_f68a559da058810_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251080" tvg-name="Dubai Capitals Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Dubai Capitals 🆚 Mi Emirates
@@ -173,38 +157,6 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 
 #EXTINF:-1 tvg-id="4251108" tvg-name="Muscat Thunderers Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251108_53163_MUT_ROS_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Muscat Thunderers 🆚 Royal Oman Stallions
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3117.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England WILLOW - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3117.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England WILLOW - ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3117.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England FANCODE - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3117.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3117.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3118.png" group-title="SAWARID سواريد - Cricket", International League T20 WILLOW - AQ
@@ -337,26 +289,6 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 http://193.47.62.44/hls/KKKKA.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="SAWARID سواريد - Cricket", ILT T20 🆚 ILT T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
@@ -403,19 +335,6 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
 
 
-# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Hockey 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-id="4251360" tvg-name="Germany Vs Netherlands" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="SAWARID سواريد - Hockey", ENG | Germany 🆚 Netherlands
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251360_english_hls_398038db038863_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-# 🆕 SAWARID سواريد - Hockey 👉 Updateded Done ✅✅✅✅✅✅
-
-
-# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
-
-
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Others 🟢🟢🟢🟢🟢🟢
 
 
@@ -449,7 +368,7 @@ http://193.47.62.59/hls/UUUU.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", International League T20 2026 - Eliminator - Mi Emirates 🆚 Dubai Capitals
@@ -457,15 +376,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
-
-
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", England tour of South Africa 2026-27 - 1st Test - South Africa 🆚 England
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅

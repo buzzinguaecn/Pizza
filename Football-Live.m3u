@@ -54,16 +54,8 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="1090559618_ENG" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [ENG]
+#EXTINF:-1 tvg-id="live_2120299_ENG" tvg-name="Bengaluru FC vs East Bengal FC [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC [ENG]
 https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797574434~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c7ba44f4ae9d4865b98cab01040c5dec3f50976eb30bc357cb19832cec3e8829
-
-
-#EXTINF:-1 tvg-id="1090559618_HIN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797567492~acl=/*~id=37938918609994207854281603315479~hmac=83e4f8754ddef2df66f3a731600d4b3c6b4119b42d84922b2598c6c48e9a7023
-
-
-#EXTINF:-1 tvg-id="1090559618_BEN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 East Bengal FC - 17 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797567492~acl=/*~id=37938918609994207854281603315479~hmac=83e4f8754ddef2df66f3a731600d4b3c6b4119b42d84922b2598c6c48e9a7023
 
 
 #EXTINF:-1 tvg-id="tapmad-20681" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972312731020x576.jpg" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Ittihad - MATCHDAY 16 - Saudi Pro League 2026/27
@@ -78,8 +70,32 @@ https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250998_english_hls_49ca855bd262682_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
+#EXTINF:-1 tvg-id="4250999" tvg-name="Al Hilal Sfc Vs Abha Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-App_1795077050798.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Hilal Sfc 🆚 Abha Club
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3129.png" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Ittihad CRICFy LIVE
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha FOX DEPORTES - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha FOX SOCCER+ HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3130.png" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha CRICFy LIVE
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
@@ -113,18 +129,6 @@ http://193.47.62.59/hls/VEEEQQQQAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Riyadh%20vs%20Al-Ittihad.jpg" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Ittihad - CRICFy LIVE
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
-http://193.47.62.59/hls/VEEEQQQQ.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
