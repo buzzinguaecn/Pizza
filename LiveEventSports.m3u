@@ -53,10 +53,6 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20682" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972313601020x576.jpg" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha - MATCHDAY 16 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-
-
 #EXTINF:-1 tvg-id="4250999" tvg-name="Al Hilal Sfc Vs Abha Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-App_1795077050798.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Hilal Sfc 🆚 Abha Club
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
@@ -78,26 +74,6 @@ https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hilal%20vs%20Abha.jpg" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha - FOX DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hilal%20vs%20Abha.jpg" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha - FOX SOCCER+ HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
-https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hilal%20vs%20Abha.jpg" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha - HD QUALITY
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hilal%20vs%20Abha.jpg" group-title="SAWARID سواريد - Football", Al-Hilal 🆚 Abha - CRICFy LIVE
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Andorra%20vs%20Tenerife.jpg" group-title="SAWARID سواريد - Football", Andorra 🆚 Tenerife - Link 1
 https://no_link.m3u8
 
@@ -108,6 +84,14 @@ https://no_link.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leiria%20vs%20Porto.jpg" group-title="SAWARID سواريد - Football", Leiria 🆚 Porto - Link 1
 https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%A1diz%20Vs%20Sporting%20Gij%C3%B3n.jpg" group-title="SAWARID سواريد - Football", Cádiz 🆚 Sporting Gijón - HD
+https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Andorra%20Vs%20CD%20Tenerife.jpg" group-title="SAWARID سواريد - Football", FC Andorra 🆚 CD Tenerife - HD
+https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
@@ -124,7 +108,7 @@ https://no_link.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251264" tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | West Indies Women 🆚 Pakistan Women
@@ -348,12 +332,12 @@ http://193.47.62.59/hls/UUUU.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Prime Video Sports 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="B0HQD59GW5" tvg-name="Unknown Match" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.26a13174-cbc2-422e-8faa-ad80fb0fe50f/1/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png" group-title="SAWARID سواريد - Prime Video Sports",Unknown Match
+#EXTINF:-1 tvg-id="B0HQD59GW5" tvg-name="Delaware vs. Stony Brook" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.26a13174-cbc2-422e-8faa-ad80fb0fe50f/1/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="SAWARID سواريد - Prime Video Sports",Delaware vs. Stony Brook
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", International League T20 2026 - Eliminator - Mi Emirates 🆚 Dubai Capitals
@@ -361,7 +345,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95o
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
