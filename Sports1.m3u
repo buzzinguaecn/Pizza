@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 11:32:30PM - 16-12-2026
-# Total Channels: 532
+# Update Time: 06:50:23AM - 17-12-2026
+# Total Channels: 536
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -314,6 +314,10 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports1",Big Ten Network
+http://23.237.104.106:8080/USA_BTN/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports1",Billiard TV
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 
@@ -552,6 +556,10 @@ http://186.33.57.100:8000/play/a2il/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports1",Equidia
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qGwFGQ4.png" group-title="Sports1",EQUtv
+https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports1",ESPN 2 HD
@@ -995,10 +1003,6 @@ http://45.228.234.9:8000/play/a06o/index.m3u8
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7FQxaII.png" group-title="Sports1",GEM Fit
-https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Sports1",Glory Kickboxing Poland
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
@@ -1081,6 +1085,22 @@ http://31.148.48.15/KHL_TV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Sports1",Kozoom TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Sports1",KSA Sports 1
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Sports1",KSA Sports 2
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Sports1",KSA Sports 3
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Sports1",KSA Sports 4
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="Sports1",KTV Sport
@@ -1463,10 +1483,6 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="Sports1",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.primaplay.ro/uploads/thumb/publisher/99e3b9471f4939aaa6acc29c2df971dc.png" group-title="Sports1",Prima PPV 3
-https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="Sports1",Prima Sport 1
@@ -2014,7 +2030,7 @@ https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Sports1",TRT Spor
-https://corestream.siteyaptim.live/trt-spor/index.m3u8
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Sports1",TRT Spor Yildiz
