@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 05:59:35AM - 19-12-2026
-# Total Channels: 449
+# Update Time: 02:12:11PM - 19-12-2026
+# Total Channels: 451
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -34,6 +34,10 @@ http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="Arabic",Afaq TV
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="Arabic",AIC TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="Arabic",Ajman TV
@@ -1450,6 +1454,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="Arabic",Al Yawm
 http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="Arabic",Al-Hawyah
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JyWjfIB.png" group-title="Arabic",Al-Naeem TV
