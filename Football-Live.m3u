@@ -54,36 +54,97 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20399" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975415571020x576.jpg" group-title="SAWARID سواريد - Football", City Club 🆚 Dhaka Wanderers Club - Round 9 - Bangladesh Football League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="4250029" tvg-name="Birmingham City F.c. Vs West Ham United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250029_52993_BIR_WHU_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Birmingham City F.c. 🆚 West Ham United
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-id="tapmad-20397" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975414571020x576.jpg" group-title="SAWARID سواريد - Football", Abahani Ltd. Dhaka 🆚 Mohammedan SC Ltd - Round 9 - Bangladesh Football League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3176.png" group-title="SAWARID سواريد - Football", FC St. Pauli 🆚 Hertha BSC SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4249877" tvg-name="Melbourne City Vs Melbourne Victory" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249877_53101_MLC_MLV_fc-Web_1792223293467.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Melbourne City 🆚 Melbourne Victory
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249877_english_hls_4faed0f2dd23877_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3177.png" group-title="SAWARID سواريد - Football", Karlsruher SC 🆚 SG Dynamo Dresden SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3178.png" group-title="SAWARID سواريد - Football", VfL Wolfsburg 🆚 Arminia Bielefeld SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd
+#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20London%20City.jpg" group-title="SAWARID سواريد - Football", Aston Villa 🆚 London City - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ba%C5%9Fak%C5%9Fehir%20vs%20Erzurumspor.jpg" group-title="SAWARID سواريد - Football", Başakşehir 🆚 Erzurumspor - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Birmingham%20vs%20West%20Ham.jpg" group-title="SAWARID سواريد - Football", Birmingham 🆚 West Ham - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brentford%20vs%20Newcastle.jpg" group-title="SAWARID سواريد - Football", Brentford 🆚 Newcastle - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brighton%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Brighton 🆚 Chelsea - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bristol%20City%20vs%20Cardiff.jpg" group-title="SAWARID سواريد - Football", Bristol City 🆚 Cardiff - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Karlsruhe%20vs%20Dresden.jpg" group-title="SAWARID سواريد - Football", Karlsruhe 🆚 Dresden - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20vs%20Ey%C3%BCpspor.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Eyüpspor - HD SERVER
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20vs%20Ey%C3%BCpspor.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Eyüpspor - SD SERVER
 http://193.47.62.41/hls/FIIIAAQA.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20City%20vs%20Melbourne%20Victory.jpg" group-title="SAWARID سواريد - Football", Melbourne City 🆚 Melbourne Victory - TNT SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Charlton.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Charlton - Link 1
+https://no_link.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20City%20vs%20Melbourne%20Victory.jpg" group-title="SAWARID سواريد - Football", Melbourne City 🆚 Melbourne Victory - SportDigital Fussball
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sabadell%20vs%20Las%20Palma.jpg" group-title="SAWARID سواريد - Football", Sabadell 🆚 Las Palma - Link 1
+https://no_link.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20City%20vs%20Melbourne%20Victory.jpg" group-title="SAWARID سواريد - Football", Melbourne City 🆚 Melbourne Victory - SD SERVER
-http://193.47.62.55/hls/55GGG.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sevilla%20vs%20Racing%20Club.jpg" group-title="SAWARID سواريد - Football", Sevilla 🆚 Racing Club - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/St.%20Pauli%20vs%20Hertha.jpg" group-title="SAWARID سواريد - Football", St. Pauli 🆚 Hertha - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Swansea%20vs%20Preston.jpg" group-title="SAWARID سواريد - Football", Swansea 🆚 Preston - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Watford%20vs%20Bolton.jpg" group-title="SAWARID سواريد - Football", Watford 🆚 Bolton - Link 1
+https://no_link.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wolfsburg%20vs%20Bielefeld.jpg" group-title="SAWARID سواريد - Football", Wolfsburg 🆚 Bielefeld - Link 1
+https://no_link.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
