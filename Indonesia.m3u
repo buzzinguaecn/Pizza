@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 05:59:36AM - 19-12-2026
-# Total Channels: 6214
+# Update Time: 02:12:12PM - 19-12-2026
+# Total Channels: 6216
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -12757,15 +12757,15 @@ http://extraott.com:900/live/3162523972/3791698850/13127.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png" group-title="Indonesia",06. RCTI 2
-https://rplus.inisemar.my.id/rcti.m3u8
+https://rctiplus.dopaminetv.my.id/rctiplus/rcti/redirect.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png" group-title="Indonesia",05. MNCTV 2
-https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_450000=9-mp4a_96000=1.m3u8
+https://rctiplus.dopaminetv.my.id/rctiplus/mnctv/redirect.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png" group-title="Indonesia",08. GTV 2
-https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+https://rctiplus.dopaminetv.my.id/rctiplus/gtv/redirect.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png" group-title="Indonesia",15. INEWS 2
@@ -14696,6 +14696,10 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=l
 https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z1M2Avx.png" group-title="Indonesia",GTV
+http://qtv.my.id/vision/index.m3u8?id=3
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1zcrM6F.png" group-title="Indonesia",IDX
 https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8
 
@@ -14713,7 +14717,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7AX2huE.png" group-title="Indonesia",MNCTV
-https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
+https://rplus.inisemar.my.id/mnctv.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TOKWJqi.png" group-title="Indonesia",Moji
@@ -14722,6 +14726,10 @@ https://op-group1-densxvisionhd-1.dens.tv/h/h207/02.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lZO4muM.png" group-title="Indonesia",Nusantara TV
 https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/n0pnMMg.png" group-title="Indonesia",RCTI
+https://rplus.inisemar.my.id/rcti.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d9/Riau_TV.png/revision/latest?cb=20181001034314" group-title="Indonesia",Riau TV
