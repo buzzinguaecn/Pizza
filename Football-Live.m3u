@@ -55,11 +55,11 @@
 
 
 #EXTINF:-1 tvg-id="1090559930_ENG" tvg-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Sporting Club Delhi 🆚 Churchill Brothers FC - 20 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797819137~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1304e3ded0be96818bd78bf0b809d6bfce238fb59b7193d2105fd285e7376422
+https://sonydaime.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797820998~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6e28f18843043093ee79dbc57f43e4bb423ce0700933ec8a7e15acc085fb523e
 
 
 #EXTINF:-1 tvg-id="1090559930_HIN" tvg-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Sporting Club Delhi 🆚 Churchill Brothers FC - 20 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797814013~acl=/*~id=45188635117047862583251492173312~hmac=e17d600acceb66fef29a6cb690013f1670e2a216d27f550253764b12142ff541
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797814620~acl=/*~id=58976712038359023212159011956807~hmac=90ecd27ba41486ad9fc2fab7d35295a255357b564b50aa7da6fa07c8ca6ce0bb
 
 
 #EXTINF:-1 tvg-id="4247731" tvg-name="Rayo Vallecano Vs Malaga" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247731_53004_RVL_MAG_FC-App.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Rayo Vallecano 🆚 Malaga
@@ -74,45 +74,8 @@ https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mum
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250786_english_hls_383bb03c1682187_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3226.png" group-title="SAWARID سواريد - Football", Fiorentina 🆚 Bologna DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fb54afce2687321a0cffce117f6875aa:0339cf127f1c641e8e443ce8a6166bc9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3226.png" group-title="SAWARID سواريد - Football", Fiorentina 🆚 Bologna PARAMOUNT+ - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6a51c0eb8d232c389e0d0203a6e824e:160845f30a0ec9a22783af4c29a23bd5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3226.png" group-title="SAWARID سواريد - Football", Fiorentina 🆚 Bologna FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3226.png" group-title="SAWARID سواريد - Football", Fiorentina 🆚 Bologna beIN ENGLISH - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3226.png" group-title="SAWARID سواريد - Football", Fiorentina 🆚 Bologna DAZN ITALIA - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=757f057521f8d57618901e9a0fc6b690:be84795f84f644fea42b8e73129c73b2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd
-#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
+#EXTINF:-1 tvg-id="4251621" tvg-name="Albacete Vs Rcd Mallorca" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Albacete 🆚 Rcd Mallorca
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aberdeen%20vs%20Celtic.jpg" group-title="SAWARID سواريد - Football", Aberdeen 🆚 Celtic - PARAMOUNT+ FHD
