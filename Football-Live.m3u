@@ -54,14 +54,28 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="4249879" tvg-name="Macarthur Vs Central Coast Mariners" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249879_53101_MAC_CCM_fc-Web_1792223292650.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Macarthur 🆚 Central Coast Mariners
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4249879_english_hls_42f029035054022_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="1090560172_ENG" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Mumbai City FC 🆚 Inter Kashi - 21 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901809~acl=/*~id=80756140381521974371804972533947~hmac=7603b8ca41940407dcc4d69c19ef35037a6937dc4caa7e64a7345b7112328d65
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Macarthur%20vs%20Central%20Coast.jpg" group-title="SAWARID سواريد - Football", Macarthur 🆚 Central Coast - TNT SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="1090560172_HIN" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Mumbai City FC 🆚 Inter Kashi - 21 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797901809~acl=/*~id=80756140381521974371804972533947~hmac=7603b8ca41940407dcc4d69c19ef35037a6937dc4caa7e64a7345b7112328d65
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (MAL)
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
+http://193.47.62.50/hls/YFFFAAAQQQA.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
