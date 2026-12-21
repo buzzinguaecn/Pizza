@@ -1,5 +1,5 @@
 #EXTM3U
-# Update Time: 11:53:42PM - 20-12-2026
+# Update Time: 06:00:11AM - 21-12-2026
 # Total Channels: 246
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
@@ -196,6 +196,10 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="France",Warner TV (France)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="France",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 
@@ -340,12 +344,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="France",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="France",Mezzo
-http://92.180.26.103/stream/62/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/H9ytKPN.png" group-title="France",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="France",Mezzo Live
-http://45.84.187.172:3001/udp/239.10.10.76:5000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="France",Mezzo
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2xDVwOh.png" group-title="France",NRJ Hits
@@ -900,7 +900,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="France",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="France",Syfy
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="France",like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="France",Syfy (France)
 http://99.27.51.147:8080/SYFY/index.m3u8
 
 
