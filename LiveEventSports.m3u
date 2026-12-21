@@ -54,11 +54,11 @@
 
 
 #EXTINF:-1 tvg-id="1090560172_ENG" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Mumbai City FC 🆚 Inter Kashi - 21 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797914634~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6948da13eccb1852b4cbd921f2b36ae3a11b02cec06be2b75bb54d775d0abea3
+https://sonydaime.akamaized.net/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797916421~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a27c6bb58364c31f7848153a74b1c1c34ef8e1cf9e3bc43beac617c6e999f895
 
 
 #EXTINF:-1 tvg-id="1090560172_HIN" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Mumbai City FC 🆚 Inter Kashi - 21 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797908496~acl=/*~id=92863193307562741407232063704793~hmac=486c0145248b8994dc0ee242d2417a57d2da9131cf1f4becd9ad28fc75ffa0dd
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797911538~acl=/*~id=45368649750653251806970976686064~hmac=2b1fa8f5d2c21d40f2fb54a05b81743a148e7fd391d5d1fe19a3bbc793fc598b
 
 
 #EXTINF:-1 tvg-id="tapmad-17099" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17921477081020x576.jpg" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Hilal - MATCHDAY 9 - Saudi Pro League 2026/27
@@ -67,23 +67,6 @@ https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc6
 
 #EXTINF:-1 tvg-id="4251002" tvg-name="Al Riyadh Sc Vs Al Hilal Sfc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-App_1795077050677.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Riyadh Sc 🆚 Al Hilal Sfc
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3271.png" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Hilal DAZN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3271.png" group-title="SAWARID سواريد - Football", Al-Riyadh 🆚 Al-Hilal FOX SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/East%20Bengal%20FC%20Vs%20NorthEast%20United%20FC.jpg" group-title="SAWARID سواريد - Football", East Bengal FC 🆚 NorthEast United FC - SERVER+ HD
