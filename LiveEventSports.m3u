@@ -54,11 +54,23 @@
 
 
 #EXTINF:-1 tvg-id="1090560295_ENG" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 Punjab FC - 22 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797990234~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=362b2a500dba448c261e66a04ac3776fdfd7a0554d8c805ace8f9b95842755c7
+https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
+
+
+#EXTINF:-1 tvg-id="1090560371_ENG" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
 
 
 #EXTINF:-1 tvg-id="1090560295_HIN" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 Punjab FC - 22 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797984785~acl=/*~id=44964766315497310043858565504131~hmac=09f4a33299890780c1e32a5e91293f695c3864adffda2b77b0c12cd6b0abac80
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797989025~acl=/*~id=44239422375444901005306026514692~hmac=33b775b55f7d6286075b62fa7963daad786cdbe584d892b8a5324f35efcb5d88
+
+
+#EXTINF:-1 tvg-id="1090560371_HIN" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797989025~acl=/*~id=44239422375444901005306026514692~hmac=33b775b55f7d6286075b62fa7963daad786cdbe584d892b8a5324f35efcb5d88
+
+
+#EXTINF:-1 tvg-id="1090560371_BEN" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [BEN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797989025~acl=/*~id=44239422375444901005306026514692~hmac=33b775b55f7d6286075b62fa7963daad786cdbe584d892b8a5324f35efcb5d88
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20Vs%20%C3%9Cmraniyespor.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Ümraniyespor - SportDigital FussBall
@@ -88,16 +100,12 @@ http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Cricket 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975646251020x576.jpg" group-title="SAWARID سواريد - Cricket", Sydney Sixers 🆚 Melbourne Renegades - Group Stage - Big Bash League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20718" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 
-#EXTINF:-1 tvg-id="B0HSW5QJZ8" tvg-name="Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.312b110d-ad90-472e-89ab-ab0f5b4ac872/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", Big Bash League 2026-27 - 9th Match - Sydney Sixers 🆚 Melbourne Renegades
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+#EXTINF:-1 tvg-id="tapmad-20718" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974554191020x576.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - 1st T20I - Sri Lanka Tour of India 2026 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 
 #EXTINF:-1 tvg-id="B0HTBBWWL1" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.603297bc-d8ae-4730-a543-c12089589c27/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket",South Africa Women vs. India Women
@@ -105,19 +113,45 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmva
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
 
 
-#EXTINF:-1 tvg-id="4251275" tvg-name="Melbourne Renegades Vs Sydney Sixers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-app_1797426126802.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Melbourne Renegades 🆚 Sydney Sixers
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251275_english_hls_ae21d76d1950388_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-#EXTINF:-1 tvg-id="4251659" tvg-name="Ganga Warriors Vs Jwala Kings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Mini_1797882309858.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Ganga Warriors 🆚 Jwala Kings
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251659_english_hls_cd676f46b735240_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="B0HTSJDMR1" tvg-name="Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b31cdef2-de25-4b1d-a3b8-3132ee0b148e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SAWARID سواريد - Cricket", Sri Lanka tour of India 2026 - 1st T20I - India 🆚 Sri Lanka
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="4251115" tvg-name="Majees Titans Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Majees Titans 🆚 Royal Oman Stallions
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251115_english_hls_70a1c5bc0b19775_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-id="4251660" tvg-name="Roorkee Striker Vs Bhagwanpur Heroes" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Roorkee Striker 🆚 Bhagwanpur Heroes
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251660_english_hls_2f881b69e112504_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3126.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women WILLOW - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3126.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women WILLOW - ALT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f233d44ee943b25a9762aa3c9b8c6192:db5295b6349bfb687cf2e56bc6859a7a
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cx5fvsiqgj/out/v1/48740b476227444f88924c8301670b5f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3126.png" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women HOTSTAR - IN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Vs%20BBL.jpg" group-title="SAWARID سواريد - Cricket", BBL 🆚 BBL - WILLOW FHD
@@ -164,6 +198,109 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - SERVER+ HD
 https://file.genoads.com/ch1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - TNT1UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg" group-title="SAWARID سواريد - Cricket", India 🆚 Sri Lanka - SERVER+ HD
+https://file.genoads.com/ch1.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - TAPMAD2 FHD
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - SD SERVER
+http://193.47.62.41/hls/OOOOAAAAAQA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - HOTSTAR ENG (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - HOTSTAR HIN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - HOTSTAR TAM (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - HOTSTAR TEL (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - HOTSTAR KAN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - FANCODE (IND)
+https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - STAR HIN (IND)
+https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - SS HIN FHD (IND)
+https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - STAR TAM (IND)
+https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - STAR TEL (IND)
+https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - WILLOW2 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="SAWARID سواريد - Cricket", IND 🆚 SL - WILLOW2 ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="SAWARID سواريد - Cricket", SA-W 🆚 IND-W - WILLOW FHD
@@ -241,6 +378,10 @@ http://193.47.62.41/hls/WWWWWAA.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Hockey 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-id="4251437" tvg-name="Spain Women Vs Belgium Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251437_53183_SPA-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Hockey", ENG | Spain Women 🆚 Belgium Women
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251437_english_hls_f46f3e892776201_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fribourg-Gott%C3%A9ron%20Vs%20SC%20Langnau%20Tigers.jpg" group-title="SAWARID سواريد - Hockey", Fribourg-Gottéron 🆚 SC Langnau Tigers - SPORT1 CZ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
@@ -248,19 +389,6 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Hockey 👉 Updateded Done ✅✅✅✅✅✅
-
-
-# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
-
-
-# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Live Events 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-id="4251758" tvg-name="Auction" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png" tvg-language="English" group-title="SAWARID سواريد - Live Events",ENG | Auction
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
-# 🆕 SAWARID سواريد - Live Events 👉 Updateded Done ✅✅✅✅✅✅
 
 
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
@@ -332,20 +460,12 @@ http://193.47.62.59/hls/UUUU.m3u8
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Prime Video Sports 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="B0HV3RVK4T" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5b9d4a37-fdc4-4a6e-85ab-2c5ad84531b2/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",South Africa vs. India
+#EXTINF:-1 tvg-id="B0HTSJDMR1" tvg-name="Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b31cdef2-de25-4b1d-a3b8-3132ee0b148e/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", Sri Lanka tour of India 2026 - 1st T20I - India 🆚 Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-
-#EXTINF:-1 tvg-id="B0HSW5QJZ8" tvg-name="Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.312b110d-ad90-472e-89ab-ab0f5b4ac872/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports", Big Bash League 2026-27 - 9th Match - Sydney Sixers 🆚 Melbourne Renegades
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
 
 
 #EXTINF:-1 tvg-id="B0HTBBWWL1" tvg-name="South Africa Women vs. India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.603297bc-d8ae-4730-a543-c12089589c27/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",South Africa Women vs. India Women
@@ -353,7 +473,15 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+
+
+#EXTINF:-1 tvg-id="B0HV3RVK4T" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5b9d4a37-fdc4-4a6e-85ab-2c5ad84531b2/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="SAWARID سواريد - Prime Video Sports",South Africa vs. India
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Prime Video Sports 👉 Updateded Done ✅✅✅✅✅✅
