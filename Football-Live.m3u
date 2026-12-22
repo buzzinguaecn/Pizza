@@ -54,16 +54,30 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="tapmad-20402" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979287341020x576.jpg" group-title="SAWARID سواريد - Football", Brothers Union Ltd 🆚 Fortis FC Ltd. - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="1090560295_ENG" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 Punjab FC - 22 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797986575~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15f9b598598dcd873dbd140f72b0c9f9489bc178def5f6f9e46b592d5bd387b5
 
 
-#EXTINF:-1 tvg-id="tapmad-20401" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979286241020x576.jpg" group-title="SAWARID سواريد - Football", Fakirerpool Young Mens Club Chattogram City FC - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="1090560295_HIN" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", Bengaluru FC 🆚 Punjab FC - 22 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797980540~acl=/*~id=02646932252360569106897562128624~hmac=a1c56fc122313cdf8c7534fc7b4ac593a2187c206746c4015911d753264121a0
 
 
-#EXTINF:-1 tvg-id="tapmad-20400" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979285191020x576.jpg" group-title="SAWARID سواريد - Football", Abahani Ltd. Dhaka 🆚 Rahamatgonj MFS - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Konyaspor%20Vs%20%C3%9Cmraniyespor.jpg" group-title="SAWARID سواريد - Football", Konyaspor 🆚 Ümraniyespor - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
+http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
