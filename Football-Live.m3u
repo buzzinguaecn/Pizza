@@ -54,24 +54,6 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-id="1090560371_ENG" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1798006360~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=24e80a129337156f35575518e8064c62007212a28caafac057b2c40aa5b7887e
-
-
-#EXTINF:-1 tvg-id="1090560371_HIN" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797999942~acl=/*~id=30957477731503789324598399825937~hmac=0382925ba102d1c9069dec65ea7f24855b7e7d71998af534cc74f6ed8e14ab31
-
-
-#EXTINF:-1 tvg-id="1090560371_BEN" tvg-name="FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="SAWARID سواريد - Football", FC Goa 🆚 Mohun Bagan Super Giant - 22 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797999942~acl=/*~id=30957477731503789324598399825937~hmac=0382925ba102d1c9069dec65ea7f24855b7e7d71998af534cc74f6ed8e14ab31
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kas%C4%B1mpa%C5%9Fa%20Vs%20Malatya%20Ye%C5%9Filyurt%20Belediyespor.jpg" group-title="SAWARID سواريد - Football", Kasımpaşa 🆚 Malatya Yeşilyurt Belediyespor - STREAM+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/FTTTAAAA.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adana%2001%20FK%20Vs%20Amedspor.jpg" group-title="SAWARID سواريد - Football", Adana 01 FK 🆚 Amedspor - SportDigital FussBall
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
@@ -96,20 +78,10 @@ http://193.47.62.55/hls/CRRRAA.m3u8
 http://193.47.62.41/hls/FTTTAAAA.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (ENG)
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (HIN)
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SonyLiv (BEN)
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="SAWARID سواريد - Football", ISL 🆚 ISL - SD SERVER
-http://193.47.62.41/hls/FTTTAAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fenerbah%C3%A7e%20Vs%20Erzincan%20Spor%20Kul%C3%BCb%C3%BC.jpg" group-title="SAWARID سواريد - Football", Fenerbahçe 🆚 Erzincan Spor Kulübü - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
