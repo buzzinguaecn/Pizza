@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 01:18:45AM - 25-12-2026
-# Total Channels: 471
+# Update Time: 03:47:32PM - 25-12-2026
+# Total Channels: 475
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -64,6 +64,14 @@ http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 http://185.9.2.18/chid_391/mono.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="Arabic",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" group-title="Arabic",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="Arabic",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
 
@@ -122,6 +130,10 @@ http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="Arabic",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="Arabic",Bahia TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t6Lmntr.png" group-title="Arabic",Bahrain International
@@ -336,10 +348,6 @@ https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WX80rty.png" group-title="Arabic",Roya TV (Jordan)
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9JSQglj.png" group-title="Arabic",SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
 
@@ -374,6 +382,10 @@ https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="Arabic",Telvza TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="Arabic",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="Arabic",Tunisna TV
@@ -1712,6 +1724,14 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="Arabic",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1d25a9Q.png" group-title="Arabic",Seraj TV (1080i)
+https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="Arabic",Asharq Discovery
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 
@@ -1878,10 +1898,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playli
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="Arabic",Thikrayat TV
 https://m3u8-byte.alwaysdata.net/live/3.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1d25a9Q.png" group-title="Arabic",Seraj TV (1080i)
-https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Arabic",Tele Maroc
