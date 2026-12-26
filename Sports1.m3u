@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 01:16:41AM - 26-12-2026
-# Total Channels: 547
+# Update Time: 06:44:52AM - 26-12-2026
+# Total Channels: 548
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -466,6 +466,10 @@ https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 http://45.171.64.30:6060/play/a00w/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="" group-title="Sports1",Club TV (Italy)
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Sports1",Colimdo TV
 https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 
@@ -568,7 +572,7 @@ http://186.33.57.100:8000/play/a2bk/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="Sports1",El-Heddaf TV
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports1",Equidia
@@ -1074,7 +1078,7 @@ http://45.4.1.201:8000/play/a1ai/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports1",L1 Max
-http://190.93.224.42/LIGA-1-MAX/index.m3u8
+http://186.33.57.100:8000/play/a2lc/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/t35zhM9.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports1",L'Equipe
@@ -1220,7 +1224,7 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Zt3iE86.png" group-title="Sports1",Movistar Deportes
-http://195.178.110.110/movistar/index.m3u8
+http://186.33.57.100:8000/play/a2m7/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="Sports1",Mpira TV
@@ -1284,7 +1288,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Sports1",NHL AntenaPlay [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports1",NHL Network
@@ -1304,7 +1308,7 @@ https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png" group-title="Sports1",ON Golf
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="Sports1",ON Sports HD
@@ -1921,7 +1925,7 @@ https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg1
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports1",Tigo Sports (Bolivia)
-http://186.33.57.100:8000/play/a27r/index.m3u8
+http://186.33.57.100:8000/play/a1az/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports1",Tigo Sports (Honduras)
@@ -2121,7 +2125,7 @@ https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="Sports1",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ARhIkvR.png" group-title="Sports1",Vinh Long TV 4
