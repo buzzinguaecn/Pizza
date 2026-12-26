@@ -58,6 +58,10 @@
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
+#EXTINF:-1 tvg-id="4251690" tvg-name="Fortune Vs Blue Star" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-App.jpg" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Fortune 🆚 Blue Star
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3224.png" group-title="SAWARID سواريد - Cricket", South Africa 🆚 England WILLOW - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -94,6 +98,10 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3320.png" group-title="SAWARID سواريد - Cricket", D3 T20 Trophy T SPORTS - LQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="SAWARID سواريد - Cricket", D3 Trophy T20 🆚 D3 Trophy T20 - T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
@@ -108,6 +116,36 @@ http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="SAWARID سواريد - Cricket", D3 Trophy T20 🆚 D3 Trophy T20 - FANCODE [IND]
 https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - SM IPTV Live
+https://playztv.pages.dev/sss/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - SKY CRICKET AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - A SPORTS - AQ
+https://live.msnetworks.net/a-sports/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="SAWARID سواريد - Cricket", South Africa Women 🆚 India Women - HOTSTAR -IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 
 
 # 🆕 SAWARID سواريد - Cricket 👉 Updateded Done ✅✅✅✅✅✅
