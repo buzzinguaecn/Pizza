@@ -58,23 +58,6 @@
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250031_english_hls_7ae129262d71415_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3291.png" group-title="SAWARID سواريد - Football", Aston Villa 🆚 Leeds United FUBO SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3292.png" group-title="SAWARID سواريد - Football", Bolton Wanderers 🆚 Burnley CRICFy LIVE
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3293.png" group-title="SAWARID سواريد - Football", Sheffield United 🆚 Middlesbrough CRICFy LIVE
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="SAWARID سواريد - Football", Aston Villa 🆚 Leeds United - FUBO SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
@@ -141,6 +124,62 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sheffield%20United%20vs%20Middlesbrough.jpg" group-title="SAWARID سواريد - Football", Sheffield United 🆚 Middlesbrough - LOW QUALITY
 http://193.47.62.41/hls/F111AAAAQQQQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardiff%20City%20vs%20Millwall.jpg" group-title="SAWARID سواريد - Football", Cardiff City 🆚 Millwall - SM IPTV Live
+http://193.47.62.59/hls/ORRR.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Queens%20Park%20Rangers%20vs%20Bristol%20City.jpg" group-title="SAWARID سواريد - Football", Queens Park Rangers 🆚 Bristol City - SM IPTV Live
+http://193.47.62.50/hls/OVVVA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/West%20Ham%20United%20vs%20Norwich%20City.jpg" group-title="SAWARID سواريد - Football", West Ham United 🆚 Norwich City - SM IPTV Live
+http://193.47.62.44/hls/QFFFAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lincoln%20City%20vs%20West%20Bromwich%20Albion.jpg" group-title="SAWARID سواريد - Football", Lincoln City 🆚 West Bromwich Albion - SM IPTV Live
+https://playztv.pages.dev/sss/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Charlton%20Athletic%20vs%20Southampton.jpg" group-title="SAWARID سواريد - Football", Charlton Athletic 🆚 Southampton - SM IPTV Live
+http://193.47.62.50/hls/OVVV.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Preston%20North%20End%20vs%20Derby%20County.jpg" group-title="SAWARID سواريد - Football", Preston North End 🆚 Derby County - SM IPTV Live
+http://193.47.62.59/hls/ORRRA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wolverhampton%20vs%20Swansea%20City.jpg" group-title="SAWARID سواريد - Football", Wolverhampton 🆚 Swansea City - SM IPTV Live
+http://193.47.62.59/hls/ORRRAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Blackburn%20Rovers%20vs%20Birmingham%20City.jpg" group-title="SAWARID سواريد - Football", Blackburn Rovers 🆚 Birmingham City - SM IPTV Live
+http://193.47.62.44/hls/QFFF.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Portsmouth%20vs%20Watford.jpg" group-title="SAWARID سواريد - Football", Portsmouth 🆚 Watford - SM IPTV Live
+http://193.47.62.44/hls/QFFFA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Stoke%20City%20vs%20Wrexham.jpg" group-title="SAWARID سواريد - Football", Stoke City 🆚 Wrexham - SM IPTV Live
+http://193.47.62.55/hls/WVVVA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Everton%20vs%20Sunderland.jpg" group-title="SAWARID سواريد - Football", Everton 🆚 Sunderland - SM IPTV Live
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558704_gqzm.m3u8?auth_key=1798297365-0-0-571d703857f72e28aaf97319db4ef34a&token=1862732b68ff984f&device=4&platform=rrty
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tottenham%20Hotspur%20vs%20Bournemouth.jpg" group-title="SAWARID سواريد - Football", Tottenham Hotspur 🆚 Bournemouth - SM IPTV Live
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487-0-0-6ffa9132cc0b2e3520beab25bf6716a4&token=3f55d82f954ff476&device=4&platform=rrty
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20Town%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Ipswich Town 🆚 Brentford - SM IPTV Live
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558714_gqzm.m3u8?auth_key=1798297487-0-0-a2abc67007d5aaf6bf93838df781b894&token=467fe22941f8c56a&device=4&platform=rrty
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Brighton%20%26%20Hove%20Albion.jpg" group-title="SAWARID سواريد - Football", Fulham 🆚 Brighton & Hove Albion - SM IPTV Live
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558826_gqzm.m3u8?auth_key=1798297487-0-0-29f42404682eaa088eecc67b930e3db1&token=c8bae2648bd7f349&device=4&platform=rrty
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
