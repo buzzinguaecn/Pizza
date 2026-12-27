@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 12:11:54AM - 27-12-2026
-# Total Channels: 548
+# Update Time: 06:18:39AM - 27-12-2026
+# Total Channels: 549
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -733,10 +733,6 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310" group-title="Sports1",Eurosport 1 Polska
-http://57.128.210.196:8080/264/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports1",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 
@@ -780,10 +776,6 @@ https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports1",Eurosport 2 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127" group-title="Sports1",Eurosport 2 Polska
-http://57.128.210.196:8080/263/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports1",Eurosport 4K Czechia
@@ -1720,6 +1712,10 @@ http://88.212.7.14/live/sport1_hun/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Zjb8awW.png" group-title="Sports1",Sport 1 (Ukraine)
+http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UxflVoU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports1",Sport2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
@@ -1959,7 +1955,7 @@ http://181.78.79.131:8000/play/a0q9
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports1",TNT Sports Premium HD
-https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://imgur.com/khj869k.png" group-title="Sports1",Tour Spot TV [Not 24/7]
@@ -2106,6 +2102,14 @@ http://dtv.vol.net.ua/UPL-TV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Sports1",USA Network
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xwdHxtk.png" group-title="Sports1",V Sport Extra
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8zupSOw.png" group-title="Sports1",V Sport Football
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wCw8Pmz.png" group-title="Sports1",V Sport Golf
