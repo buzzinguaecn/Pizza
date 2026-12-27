@@ -92,16 +92,12 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
-#EXTINF:-1 tvg-id="4250961" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="SAWARID سواريد - Cricket", ENG | Australia 🆚 New Zealand
-https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3116.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand WILLOW - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3116.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TNT SPORTS - AQ
@@ -124,8 +120,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/cricket_3116.png" group-title="SAWARID سواريد - Cricket", Australia 🆚 New Zealand TEN SPORTS HD
@@ -189,30 +185,6 @@ https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Basketball 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20vs%20Indiana%20Pacers.jpg" group-title="SAWARID سواريد - Basketball", Utah Jazz 🆚 Indiana Pacers - SPORTCAAT
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20vs%20Indiana%20Pacers.jpg" group-title="SAWARID سواريد - Basketball", Utah Jazz 🆚 Indiana Pacers - SM IPTV Live
-http://193.47.62.41/hls/CZZZAAQQAA.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brooklyn%20Nets%20vs%20New%20Orleans%20Pelicans.jpg" group-title="SAWARID سواريد - Basketball", Brooklyn Nets 🆚 New Orleans Pelicans - SM IPTV Live
-http://193.47.62.44/hls/VRVRVR.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brooklyn%20Nets%20vs%20New%20Orleans%20Pelicans.jpg" group-title="SAWARID سواريد - Basketball", Brooklyn Nets 🆚 New Orleans Pelicans - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Toronto%20Raptors.jpg" group-title="SAWARID سواريد - Basketball", Orlando Magic 🆚 Toronto Raptors - SM IPTV Live
-http://193.47.62.59/hls/VRVRVRAA.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Toronto%20Raptors.jpg" group-title="SAWARID سواريد - Basketball", Orlando Magic 🆚 Toronto Raptors - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg" group-title="SAWARID سواريد - Basketball", Chicago Bulls 🆚 Detroit Pistons - NBA BULLS AQ
 https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
 
@@ -253,6 +225,30 @@ http://193.47.62.44/hls/VRVRVRA.m3u8
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - NBA GRIZZLIES AQ
+https://digitalstream.nba.com/s/q/iq__2FtzfnPKvqSkFV66tfXHL4Qduhzf/rep/playout/default/hls-clear/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - NBA CLIPPERS AQ
+https://digitalstream.nba.com/s/q/iq__2YB6sT4ZLLj4hzWwCd7fEWJXj1Zg/rep/playout/default/hls-clear/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - HD SERVER
+https://chatgpt.hereisman.net/playlist/63466/load-playlist
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - SM IPTV Live
+http://193.47.62.59/hls/VRVRVRAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="SAWARID سواريد - Basketball", Los Angeles Clippers 🆚 Memphis Grizzlies - SD STREAM
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8
+
+
 # 🆕 SAWARID سواريد - Basketball 👉 Updateded Done ✅✅✅✅✅✅
 
 
@@ -262,133 +258,54 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c05
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Hockey 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Florida%20Panthers%20vs%20Tampa%20Bay%20Lightning.jpg" group-title="SAWARID سواريد - Hockey", Florida Panthers 🆚 Tampa Bay Lightning - PREMIER SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Florida%20Panthers%20vs%20Tampa%20Bay%20Lightning.jpg" group-title="SAWARID سواريد - Hockey", Florida Panthers 🆚 Tampa Bay Lightning - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Florida%20Panthers%20vs%20Tampa%20Bay%20Lightning.jpg" group-title="SAWARID سواريد - Hockey", Florida Panthers 🆚 Tampa Bay Lightning - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Florida%20Panthers%20vs%20Tampa%20Bay%20Lightning.jpg" group-title="SAWARID سواريد - Hockey", Florida Panthers 🆚 Tampa Bay Lightning - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Carolina%20Hurricanes%20vs%20Pittsburgh%20Penguins.jpg" group-title="SAWARID سواريد - Hockey", Carolina Hurricanes 🆚 Pittsburgh Penguins - HD SERVER
-https://chatgpt.hereisman.net/playlist/63449/load-playlist
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Carolina%20Hurricanes%20vs%20Pittsburgh%20Penguins.jpg" group-title="SAWARID سواريد - Hockey", Carolina Hurricanes 🆚 Pittsburgh Penguins - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nashville%20Predators%20vs%20Detroit%20Red%20Wings.jpg" group-title="SAWARID سواريد - Hockey", Nashville Predators 🆚 Detroit Red Wings - HD SERVER
-https://chatgpt.hereisman.net/playlist/63451/load-playlist
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nashville%20Predators%20vs%20Detroit%20Red%20Wings.jpg" group-title="SAWARID سواريد - Hockey", Nashville Predators 🆚 Detroit Red Wings - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg" group-title="SAWARID سواريد - Hockey", Minnesota Wild 🆚 Winnipeg Jets - SPORTSNET AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c26b8371485fea59e5dc664af6cec09:981917f15d021b849b0b37e0b601c55e
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/0ywm5zjcen/0ywm5zjcen/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg" group-title="SAWARID سواريد - Hockey", Minnesota Wild 🆚 Winnipeg Jets - HD SERVER
-https://chatgpt.hereisman.net/playlist/63446/load-playlist
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg" group-title="SAWARID سواريد - Hockey", Minnesota Wild 🆚 Winnipeg Jets - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg" group-title="SAWARID سواريد - Hockey", Montréal Canadiens 🆚 Toronto Maple Leafs - PREMIER SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg" group-title="SAWARID سواريد - Hockey", Montréal Canadiens 🆚 Toronto Maple Leafs - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg" group-title="SAWARID سواريد - Hockey", Montréal Canadiens 🆚 Toronto Maple Leafs - HD SERVER
-https://chatgpt.hereisman.net/playlist/63450/load-playlist
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg" group-title="SAWARID سواريد - Hockey", Montréal Canadiens 🆚 Toronto Maple Leafs - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Sabres%20vs%20New%20Jersey%20Devils.jpg" group-title="SAWARID سواريد - Hockey", Buffalo Sabres 🆚 New Jersey Devils - HD SERVER
-https://chatgpt.hereisman.net/playlist/63447/load-playlist
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Sabres%20vs%20New%20Jersey%20Devils.jpg" group-title="SAWARID سواريد - Hockey", Buffalo Sabres 🆚 New Jersey Devils - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Bruins%20vs%20New%20York%20Islanders.jpg" group-title="SAWARID سواريد - Hockey", Boston Bruins 🆚 New York Islanders - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Columbus%20Blue%20Jackets.jpg" group-title="SAWARID سواريد - Hockey", Washington Capitals 🆚 Columbus Blue Jackets - HD SERVER
+https://chatgpt.hereisman.net/playlist/63457/load-playlist
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Columbus%20Blue%20Jackets.jpg" group-title="SAWARID سواريد - Hockey", Washington Capitals 🆚 Columbus Blue Jackets - SM IPTV Live
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Kings%20vs%20Utah%20Mammoth.jpg" group-title="SAWARID سواريد - Hockey", Los Angeles Kings 🆚 Utah Mammoth - HD SERVER
+https://chatgpt.hereisman.net/playlist/63464/load-playlist
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Kings%20vs%20Utah%20Mammoth.jpg" group-title="SAWARID سواريد - Hockey", Los Angeles Kings 🆚 Utah Mammoth - SM IPTV Live
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg" group-title="SAWARID سواريد - Hockey", Calgary Flames 🆚 Vancouver Canucks - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg" group-title="SAWARID سواريد - Hockey", Calgary Flames 🆚 Vancouver Canucks - SPORTSNET AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg" group-title="SAWARID سواريد - Hockey", Calgary Flames 🆚 Vancouver Canucks - HD SERVER
+https://chatgpt.hereisman.net/playlist/63462/load-playlist
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg" group-title="SAWARID سواريد - Hockey", Calgary Flames 🆚 Vancouver Canucks - SM IPTV Live
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg" group-title="SAWARID سواريد - Hockey", San Jose Sharks 🆚 Vegas Golden Knights - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg" group-title="SAWARID سواريد - Hockey", San Jose Sharks 🆚 Vegas Golden Knights - HD SERVER
+https://chatgpt.hereisman.net/playlist/63463/load-playlist
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg" group-title="SAWARID سواريد - Hockey", San Jose Sharks 🆚 Vegas Golden Knights - SM IPTV Live
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8
+
+
 # 🆕 SAWARID سواريد - Hockey 👉 Updateded Done ✅✅✅✅✅✅
-
-
-# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
-
-
-# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Wwe 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - HBO MAX EN/ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ef3fbae11fbf2f1dec8609f5b80d68bd:6047f758c1eb74d16ef5be5c2cbd9784
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ckszo93wr/out/v1/276915e30a674f279fa23d2d051cac89/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - FOX SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - WWE LIVE FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - EUROSPORT - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - AEW TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/COLLISION%20vs%20COLLISION.jpg" group-title="SAWARID سواريد - Wwe", COLLISION 🆚 COLLISION - HD SERVER
-https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi
-
-
-# 🆕 SAWARID سواريد - Wwe 👉 Updateded Done ✅✅✅✅✅✅
