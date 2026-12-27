@@ -58,15 +58,35 @@
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3310.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea FUBO SPORTS - AQ
+#EXTINF:-1 tvg-id="4248716" tvg-name="Al Nassr Fc Vs Al Wasl F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248716_53053_ANF_AWS_fc-Web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Nassr Fc 🆚 Al Wasl F.c.
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4248716_english_hls_0f8df4353b76458_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3313.png" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl AFC TV - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ae7e23b73174d7390818035b78213033:d7d71cd734c0e9ac60a77f30950ced5c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/b76mmnb1hm/out/v1/5f400128218c4a179c2cf42df298d713/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3310.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea SKY SPORT PL - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3313.png" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl SPORTDIGITAL+ 1 - AQ
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3313.png" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3311.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/itjhs51zwz/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3311.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest SKY SPORT PL - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -74,89 +94,25 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3310.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea SKY SPORTS EPL
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - PARAMOUNT+ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=56e7286442ecb2278c152c1ecbbaf8e8:61bb7a953b8a8616dcd0d516a5bb01eb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - BEIN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - SPORTDIGITAL FUSSBALL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - SM IPTV Live
-http://193.47.62.59/hls/LTTTAAAAAAQQQ.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel9.flv
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - SD STREAM
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798375697-0-0-7d202be03f4b7fbd30a1db5d18c2b665&token=94fec84b75be40b8&device=4&platform=rrty
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - SKY SPORTS EPL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - SKY TOP EVENT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3311.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest SKY TOP EVENT - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - MYCO BD - AQ
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO8/hls/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3311.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest USA TV - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
+https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - USA NETWORK HD
-https://chatgpt.hereisman.net/playlist/63467/load-playlist-multi?
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - BeIN ARABIC HD
-https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383115-0-0-bdab582bfc3b7f0caa3df4f6d12d8f55&token=af844403f56888c2&device=4&platform=rrty
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20City%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Coventry City 🆚 Chelsea - LOW SERVER
-http://193.47.62.41/hls/PPPP.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cremonese%20vs%20Ascoli.jpg" group-title="SAWARID سواريد - Football", Cremonese 🆚 Ascoli - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel7.flv
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cremonese%20vs%20Ascoli.jpg" group-title="SAWARID سواريد - Football", Cremonese 🆚 Ascoli - SD STREAM
-http://193.47.62.44/hls/KVVVAA.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cremonese%20vs%20Ascoli.jpg" group-title="SAWARID سواريد - Football", Cremonese 🆚 Ascoli - HD SERVER
-https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798374832-0-0-1548c1809028d74f6f99c9072b0f022a
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3311.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest SKY SPORTS EPL
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
+#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/KRC%20Genk%20vs%20Lommel%20SK.jpg" group-title="SAWARID سواريد - Football", KRC Genk 🆚 Lommel SK - SD STREAM
@@ -169,8 +125,100 @@ http://193.47.62.44/hls/NGGGA.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - SM IPTV Live
-https://99.envivos85x.beer:443/disney2/mono.m3u8?token=2c0eeb845071c4f4d1c9e24ac3111bbd1d5469e2-10-1798393504-1798375504
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Santa%20Clara%20vs%20CF%20Estrela%20Amadora.jpg" group-title="SAWARID سواريد - Football", Santa Clara 🆚 CF Estrela Amadora - LOW QUALITY
+http://193.47.62.44/hls/JRRRAAAAQ.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - AFC TV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae7e23b73174d7390818035b78213033:d7d71cd734c0e9ac60a77f30950ced5c
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/b76mmnb1hm/out/v1/5f400128218c4a179c2cf42df298d713/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - SPORTDIGITAL+ 1 FHD
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - CANAL11 SPORTS HD
+https://chatgpt.hereisman.net/playlist/63461/load-playlist-multi?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - BeIN Arabic - AQ
+https://streams.thefoxhole.app/live/203759/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - BeIN Arabic HD
+https://ez.romera.site/coren/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - ARABIA HD
+https://27day.publicvm.com/hls/2/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - HD SERVER
+https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=296771534fa45cff233bb1b95d04cfa5&wsABSTime=1798428780
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al%20Wasl.jpg" group-title="SAWARID سواريد - Football", Al-Nassr 🆚 Al Wasl - SD STREAM
+http://193.47.62.44/hls/JNNNNA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cesena%20vs%20Pisa.jpg" group-title="SAWARID سواريد - Football", Cesena 🆚 Pisa - LAB IT AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=23f83b085d7818b8c694d0d6d2e03012:24007fe63eda8b13c7aa55b5a2868184
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cesena%20vs%20Pisa.jpg" group-title="SAWARID سواريد - Football", Cesena 🆚 Pisa - LOW QUALITY
+http://193.47.62.44/hls/JNNNNAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gucsct4dc/out/v1/59a70a7d623d49618c91bb0cf936cb69/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - USA TV FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
+https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - SKY SPORTS EPL
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - USA NETWORK HD
+https://chatgpt.hereisman.net/playlist/63483/load-playlist-multi?
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - BeIN Arabic - AQ
+https://streams.thefoxhole.app/live/198994/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manchester%20United%20vs%20Nottingham%20Forest.jpg" group-title="SAWARID سواريد - Football", Manchester United 🆚 Nottingham Forest - LOW QUALITY
+http://193.47.62.50/hls/PPPPC.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
