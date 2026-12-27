@@ -1153,6 +1153,7 @@ https://live20.bozztv.com/giatvplayout7/giatv-209869/tracks-v1a1/mono.ts.m3u8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist.m3u8
 http://198.195.239.50:8095/starJalsha/index.m3u8
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
+
 #http://198.195.239.50:8095/bdixbd.net_StarJalshaHD/video.m3u8
 #http://103.59.176.72:8083/live2/tracks-v1a1/mono.m3u8?token=123
 #https://playztv-apps.pages.dev/star-jalsha/index.m3u8
@@ -1173,25 +1174,24 @@ http://198.195.239.50:8095/jalshaMovies/index.m3u8
 http://103.165.93.31:8095/jalshaMovies/tracks-v1a1/mono.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8sgjYtH/resized-300x180-ffffff-12.jpg" group-title="Indian-Bangla", Zee Bangla
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeebangla/default/manifest.mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1df83e058b864da896c9288eef63b113:fc32f26239054b56aab48225305598fe
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-Bangla.png" group-title="Indian-Bangla", Zee Bangla
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 @alex_vault
+https://drk6xq0vhn.gpcdn.net/live/zee_bangla_720/index.m3u8
+https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
+#https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8 ✅
 
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8sgjYtH/resized-300x180-ffffff-12.jpg" group-title="Indian-Bangla", Zee Bangla HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-Bangla-HD.png" group-title="Indian-Bangla", Zee Bangla HD
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b375f51f82c54535927a1cb52f90608a:0b7b5624a50b73646b271208323d9a82
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist.m3u8
 http://198.195.239.50:8095/zeeBangla/index.m3u8
-#https://stream.ottplus.bd/live/zee_bangla_abr/live/zee_bangla_720/index.m3u8
-https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
+https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-#https://smart.bengaldigital.live/Zee-Bangla-Cinema/tracks-v1a1/mono.m3u8
-#https://tvsen3.aynaott.com/PNEb3v2q6GBk/index.m3u8
-#https://tvsen1.aynaott.com/PNEb3v2q6GBk/index.m3u8
-#https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
-#http://87.255.35.150:18238/
-#https://mflixott.com/tv/plusbox/live/ZeeBanglaHD/index.m3u8
-#http://203.18.159.115/ZEEBANGLAHD/tracks-v1a1/mono.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1df83e058b864da896c9288eef63b113:fc32f26239054b56aab48225305598fe
+#https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeebangla/default/manifest.mpd
 
 
 
@@ -1502,9 +1502,14 @@ http://103.151.60.162:2122/play/a0f5/index.m3u8?hls
 
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCG90C3G/image.jpg" group-title="Indian-Bangla", Zee 24 Ghanta
-https://live.dinesh29.com.np/stream/jiotvplus/zee24ghanta/master.m3u8
-https://tvsen6.aynaott.com/zee24/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-24-Ghonta.jpg" group-title="Indian-Bangla", Zee 24 Ghanta
+https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=867564e9176e4ea99cae463a46ef36c2:4c7c446cf422cc999d1d6e9812c1d0e4
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-24-Ghonta.jpg" group-title="Indian-Bangla", Zee 24 Ghanta
+https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9QGmzXFr/image.jpg" group-title="Indian-Bangla", ABP Ananda
 https://amg01448-samsungin-abpananda-samsungin-ad-pw.amagi.tv/playlist/amg01448-samsungin-abpananda-samsungin/playlist.m3u8
