@@ -2,7 +2,7 @@
 # 👉 All links included in this file have been collected from publicly available sources. If any content owner wishes to have their source removed, please feel free to contact us. We deeply respect your work and opinions, and we will promptly honor your request without any objection.
 # 👉 Please note that neither I nor our team own any of the TV channels listed here. All channels belong to their respective owners. We only collect and share freely available sources so that everyone can enjoy them easily. These streaming links are widely accessible across many platforms on the internet. Our intention is solely for entertainment purposes. 
 # 👉 If you find any of your content or source in our playlist and would like it to be removed, please feel free to contact us via inbox. We will take immediate action. 👈
-# https://github.com/alex4528y/m3u/blob/main/z5.m3u
+# https://github.com/alex4528y/m3u/blob/main/z5.m3u #https://github.com/Mrbotrx/BD-OTT-PLAYLIST/blob/main/india/India_vip.m3u
 
 
  
@@ -102,8 +102,15 @@ http://198.195.239.50:8095/colorsBangla/index.m3u8
 http://198.195.239.50:8095/colorsBanglaChinema/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XYPLGpRs/Star-Plus-Logo.png" group-title="SAWARID سواريد - Zee5", Star Plus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Star-Plus.png" group-title="SAWARID سواريد - Zee5", Star Plus
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Star-Maa.jpg" group-title="SAWARID سواريد - Zee5", Star Maa HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Star-Maa-Movies-HD.png" group-title="SAWARID سواريد - Zee5", Star Maa Movies HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13zpPtdH/depositphotos-11267379-stock-illustration-black-and-white-icons-of.jpg" group-title="SAWARID سواريد - Zee5", Sony Entertainment
 https://drk6xq0vhn.gpcdn.net/live/sony_ent_sd_abr/index.m3u8
@@ -180,14 +187,14 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinema/default/manifest.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-Cinema-HD.png" group-title="SAWARID سواريد - Zee5", Zee Cinema HD
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTVLCOPT:http-user-agent=Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"XUCpAyOPStmKu-0Yd9Tj0Q","kid":"9WvqrJ8SRhaHLHQcnOT6Tg"}],"type":"temporary"}
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd
 https://cdn.jsdelivr.net/gh/nurmd2006/empty@main/stream/by/your-abbu/nurmd2006/offline-channels/zeecinema.m3u8
 https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8
-https://stream.ottplus.live/live/zee_cinema_hd_abr/index.m3u8
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+
 
 
 
