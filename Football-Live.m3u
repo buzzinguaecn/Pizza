@@ -54,16 +54,6 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20United%20vs%20Central%20Coast%20Mariners.jpg" group-title="SAWARID سواريد - Football", Adelaide United 🆚 Central Coast Mariners - TNT SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20United%20vs%20Central%20Coast%20Mariners.jpg" group-title="SAWARID سواريد - Football", Adelaide United 🆚 Central Coast Mariners - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel6.flv
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="SAWARID سواريد - Football", Modena 🆚 Palermo - SERIE BKT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9
@@ -76,6 +66,12 @@ https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="SAWARID سواريد - Football", Modena 🆚 Palermo - SD STREAM
 http://193.47.62.44/hls/LTTTAAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - PARAMOUNT+ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=56e7286442ecb2278c152c1ecbbaf8e8:61bb7a953b8a8616dcd0d516a5bb01eb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="SAWARID سواريد - Football", Heart of Midlothian 🆚 Hibernian - BEIN SPORTS AQ
@@ -102,7 +98,11 @@ https://live1080.nyxelledgepipeline.com/live/channel9.flv
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798375697-0-0-7d202be03f4b7fbd30a1db5d18c2b665&token=94fec84b75be40b8&device=4&platform=rrty
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/RSC%20Anderlecht%20vs%20Sint-Truidense%20VV.jpg" group-title="SAWARID سواريد - Football", RSC Anderlecht 🆚 Sint-Truidense VV - SM IPTV Live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/RSC%20Anderlecht%20vs%20Sint-Truidense%20VV.jpg" group-title="SAWARID سواريد - Football", RSC Anderlecht 🆚 Sint-Truidense VV - HD STREAM
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4558978_gqzm.m3u8?auth_key=1798378078-0-0-47295b8ddfc5705a68249af68f5ca4f4&token=c6630e9e92a6fec9&device=4&platform=rrty
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/RSC%20Anderlecht%20vs%20Sint-Truidense%20VV.jpg" group-title="SAWARID سواريد - Football", RSC Anderlecht 🆚 Sint-Truidense VV - SD STREAM
 http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8
 
 
