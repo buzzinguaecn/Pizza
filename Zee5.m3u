@@ -13,8 +13,8 @@
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetv/default/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ed068cf84f0640ccbc7c0e395c0a272e:bb722190f2bb446391020411a7d0828b
-https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8
-https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
+#https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8
+#https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Zee-TV-HD.png" group-title="SAWARID سواريد - Zee5", Zee TV HD
@@ -721,6 +721,22 @@ https://fta.ektv.in/live/345/master.m3u8.
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-National-HD.png" group-title="SAWARID سواريد - Zee5", DD National HD
 https://fta.ektv.in/live/15/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Bangla.jpg" group-title="SAWARID سواريد - Zee5", DD Bangla
+https://cdn.pishow.tv/ott/live/37/master.m3u8
+https://fta.ektv.in/live/197/master.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Tripura.jpg" group-title="SAWARID سواريد - Zee5", DD Tripura
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Assam.png" group-title="SAWARID سواريد - Zee5", DD Assam
+https://fta.ektv.in/live/672/master.m3u8
+https://fta.ektv.in/live/672/672_1.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+https://proxy.worldstvmobile.com/stream-proxy?url=https%3A%2F%2Ffta.ektv.in%2Flive%2F672%2Fmaster.m3u8&sid=zt4nb51wa9my760eay&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F147.0.0.0+Safari%2F537.36
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/Polimer-TV.png" group-title="SAWARID سواريد - Zee5", Polimer TV
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
