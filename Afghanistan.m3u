@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 12:39:53AM - 28-12-2026
-# Total Channels: 26
+# Update Time: 06:49:08AM - 28-12-2026
+# Total Channels: 28
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -50,6 +50,14 @@ https://eslahtvhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cK2eWUZ.png" group-title="Afghanistan",Hewad TV [Not 24/7]
 http://51.210.199.58/hls/stream.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="Afghanistan",Imam Hussein TV 4
+http://ur.imamhossaintv.com/live/ih4.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Afghanistan",IMAMHUSSEINTV1
+http://fa.imamhossaintv.com/live/ih1.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="Afghanistan",Iman TV
