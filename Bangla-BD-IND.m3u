@@ -1571,9 +1571,23 @@ https://ythls.armelin.one/channel/UCAjBd-r8JWfnRjfhg23nqLQ.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PxTpzGVS/image.jpg" group-title="Indian-Bangla", Calcutta News
 https://akdnetwork.co.in/live/cnnew/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/9MfvCxxm/image.jpg" group-title="Indian-Bangla", DD Bangla
-https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/2e9e32a4-c4f7-49c3-96d6-c4e3660c7e3f/2.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Bangla.jpg" group-title="Indian-Bangla", DD Bangla
+https://cdn.pishow.tv/ott/live/37/master.m3u8
+https://fta.ektv.in/live/197/master.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Tripura.jpg" group-title="Indian-Bangla", DD Tripura
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LOGO/Indian/DD-Assam.png" group-title="Indian-Bangla", DD Assam
+https://fta.ektv.in/live/672/master.m3u8
+https://fta.ektv.in/live/672/672_1.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+https://proxy.worldstvmobile.com/stream-proxy?url=https%3A%2F%2Ffta.ektv.in%2Flive%2F672%2Fmaster.m3u8&sid=zt4nb51wa9my760eay&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F147.0.0.0+Safari%2F537.36
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26QwcKYX/image.jpg" group-title="Indian-Bangla", HRS 24 TV
@@ -1584,13 +1598,7 @@ https://server.livelegitpro.in/24hourstv/24hourstv/tracks-v1a1/mono.ts.m3u8
 https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cHGqt2TT/image.jpg" group-title="Indian-Bangla", DD Bangla
-https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/2e9e32a4-c4f7-49c3-96d6-c4e3660c7e3f/2.m3u8
 
-
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mk68CFBk/image.jpg" group-title="Indian-Bangla", DD Bangla DurDorshon
-https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/2e9e32a4-c4f7-49c3-96d6-c4e3660c7e3f/2.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/LsCTr1g7/image.jpg" group-title="Indian-Bangla", DD Tripura
