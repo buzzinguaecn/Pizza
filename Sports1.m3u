@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 06:02:36PM - 28-12-2026
-# Total Channels: 452
+# Update Time: 04:20:56AM - 29-12-2026
+# Total Channels: 458
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -42,6 +42,10 @@ https://30a-tv.com/feeds/vidaa/golf.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports1",A Spor SD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports1",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports1",ACC Digital Network
@@ -345,6 +349,22 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="Sports1",Diema Sport
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Sports1",Digi Sport 1 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Sports1",Digi Sport 2 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Sports1",Digi Sport 3 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports1",Digi Sport 4 (1080i)
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="Sports1",Dong Nai TV 2
@@ -651,7 +671,7 @@ http://205.237.104.26:8080/stream/356/index.m3u8
 http://194.213.121.1:4321/udp/228.0.0.229:1234
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Sports1",FITE 24/7
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4w95NZQ.png" group-title="Sports1",Fite
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 
 
@@ -1038,7 +1058,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Sports1",NHL AntenaPlay [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports1",NHL Network
@@ -1223,6 +1243,10 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
 #EXTINF:-1 tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Sports1",Prime (Syria)
 https://cdn.bestream.io/prime/prime.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports1",PTV Sports
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Sports1",QazSport
@@ -1591,7 +1615,7 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports1",Ten Sports Pakistan
-http://121.91.61.106:8000/play/a04h/index.m3u8
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" group-title="Sports1",Tennis Channel 2
