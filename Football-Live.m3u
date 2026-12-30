@@ -58,15 +58,100 @@
 https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Coventry 🆚 Brentford - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3354.png" group-title="SAWARID سواريد - Football", Coventry City 🆚 Brentford SKY SPORT PL - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3355.png" group-title="SAWARID سواريد - Football", Crystal Palace 🆚 Bournemouth FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6af7dc06a03cb7b57e5a6ad97a2b88e0:0a86b46d6b8a5cfbdec57f22bbd741b2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3356.png" group-title="SAWARID سواريد - Football", Fulham 🆚 Arsenal FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3357.png" group-title="SAWARID سواريد - Football", Manchester United 🆚 Sunderland FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3358.png" group-title="SAWARID سواريد - Football", Newcastle United 🆚 Nottingham Forest FUBO SPORTS - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e7e43bf9b8d08b84f9f4bd0e5fb1441:d0a649a7c6289044e747d0c93a22d774
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
+#🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="SAWARID سواريد - Football", Aston Villa 🆚 Liverpool - Link 1
 https://no.link
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Bournemouth.jpg" group-title="SAWARID سواريد - Football", Crystal Palace 🆚 Bournemouth - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Coventry 🆚 Brentford - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Coventry 🆚 Brentford - SKY SPORT PL FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Coventry 🆚 Brentford - HD SERVER
+https://chatgpt.hereisman.net/playlist/63693/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Coventry%20vs%20Brentford.jpg" group-title="SAWARID سواريد - Football", Coventry 🆚 Brentford - SD SERVER
+http://193.47.62.59/hls/GGGGAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Bournemouth.jpg" group-title="SAWARID سواريد - Football", Crystal Palace 🆚 Bournemouth - HD SERVER
+https://chatgpt.hereisman.net/playlist/63696/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Bournemouth.jpg" group-title="SAWARID سواريد - Football", Crystal Palace 🆚 Bournemouth - SD SERVER
+http://193.47.62.55/hls/GGGGAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="SAWARID سواريد - Football", Dundee Utd 🆚 Celtic - Link 1
 https://no.link
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Arsenal.jpg" group-title="SAWARID سواريد - Football", Fulham 🆚 Arsenal - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="SAWARID سواريد - Football", Estoril 🆚 Alverca - Link 1
+https://no.link
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Arsenal.jpg" group-title="SAWARID سواريد - Football", Fulham 🆚 Arsenal - SKY SPORTS HD
+https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Arsenal.jpg" group-title="SAWARID سواريد - Football", Fulham 🆚 Arsenal - HD SERVER
+https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Arsenal.jpg" group-title="SAWARID سواريد - Football", Fulham 🆚 Arsenal - SD SERVER
+http://193.47.62.44/hls/GGGGAAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="SAWARID سواريد - Football", Ipswich 🆚 Chelsea - Link 1
 https://no.link
 
 
@@ -74,7 +159,15 @@ https://no.link
 https://no.link
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20vs%20Forest.jpg" group-title="SAWARID سواريد - Football", Newcastle 🆚 Forest - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20vs%20Forest.jpg" group-title="SAWARID سواريد - Football", Newcastle 🆚 Forest - HD SERVER
+https://chatgpt.hereisman.net/playlist/63695/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20vs%20Forest.jpg" group-title="SAWARID سواريد - Football", Newcastle 🆚 Forest - SD SERVER
+http://193.47.62.44/hls/UUUUD.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="SAWARID سواريد - Football", Rangers 🆚 Dundee - Link 1
 https://no.link
 
 
@@ -82,6 +175,10 @@ https://no.link
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kentucky%20vs%20Penn%20State.jpg" group-title="SAWARID سواريد - Football", Kentucky 🆚 Penn State - Link 1
+https://no.link
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
