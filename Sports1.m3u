@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 02:03:36AM - 31-12-2026
-# Total Channels: 467
+# Update Time: 07:14:00AM - 31-12-2026
+# Total Channels: 468
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -224,6 +224,14 @@ https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports1",Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="Sports1",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports1",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports1",Canal+ Sport 2 SK
@@ -935,10 +943,6 @@ srt://87.245.216.208:5001
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Sports1",Marquee Sports Network
 https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006" group-title="Sports1",Match4
-http://141.94.193.53/Match4_HD/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/udTzwzu.png" group-title="Sports1",Match! Arena
@@ -1759,7 +1763,7 @@ http://cdn.tvmatic.net/fight.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YIreFti.png" group-title="Sports1",TVMsport+
-http://stream.smashmalta.com:25461/smash/public/29
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="Sports1",TVP Sport
