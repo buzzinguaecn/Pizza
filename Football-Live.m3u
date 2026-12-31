@@ -58,13 +58,25 @@
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 
+#EXTINF:-1 tvg-id="4251006" tvg-name="Al Ittihad Vs Al Taawoun Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251006_53025_ITT_ALTW_FC-App_1795077051483.png" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Al Ittihad 🆚 Al Taawoun Fc
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4251006_english_hls_e0cbd2ea1946156_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3372.png" group-title="SAWARID سواريد - Football", Al-Kholood 🆚 Al-Hazem CRICFy LIVE
 https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ittihad%20vs%20Al-Taawoun.jpg" group-title="SAWARID سواريد - Football", Al-Ittihad 🆚 Al-Taawoun - Link 1
-https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ittihad%20vs%20Al-Taawoun.jpg" group-title="SAWARID سواريد - Football", Al-Ittihad 🆚 Al-Taawoun - FOX DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ittihad%20vs%20Al-Taawoun.jpg" group-title="SAWARID سواريد - Football", Al-Ittihad 🆚 Al-Taawoun - FOX SOCCER+ HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Kholood%20vs%20Al-Hazem.jpg" group-title="SAWARID سواريد - Football", Al-Kholood 🆚 Al-Hazem - HD SERVER
