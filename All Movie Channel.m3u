@@ -175,7 +175,14 @@ http://103.135.253.32:8080/STAR-MOVIES-SEL/index.m3u8
 https://fastlive.cctvplus.com/out/v1/9c35eba860394f27bac55b416bebd465/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="" group-title="English",
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8z41Jz8/entch.png" group-title="English", ENT Channel
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8z41Jz8/entch.png" group-title="English", ENT Extreme
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8z41Jz8/entch.png" group-title="English", ENT Comedy
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="English",
