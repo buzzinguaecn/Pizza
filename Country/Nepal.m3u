@@ -3,8 +3,7 @@
 
 #EXTINF:-1 tvg-id="nettv-12" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2020-12-04-161618-5fca0ff692564-png" group-title="Nepal",  Nepal TV HD
 https://iptv.prax.to/nettv/ott_abr/ntvnepalhdabr.stream
-#EXTINF:-1 tvg-id="nettv-29" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/29-png" group-title="News",Euro News English
-https://iptv.prax.to/nettv/ott_abr/euronewsabr.stream
+
 #EXTINF:-1 tvg-id="nettv-41" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/41-png" group-title="Nepal",  Kantipur HD
 https://iptv.prax.to/nettv/ott_abr/kantipurhdabr.stream
 https://ott-nettv-01.nettv.com.np/ott_abr/kantipurhdabr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjIwOjE0IEFNJmhhc2hfdmFsdWU9b1JjOElmeU9DU0R4SXk2NktZTU4rZz09JnZhbGlkbWludXRlcz02MCZpZD1leUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpTVXpJMU5pSjkuZXlKbGVIQWlPakUzT1RnNE5qazVNVE1zSW5OMVluTmpjbWxpWlhKZmFXUWlPaUl4TWprek1USTNPQ0lzSW5OMFlpSTZJbWRsY21sMGFXMHpNemhBYVc1a2IzSnZiM1F1WTI5dExUUTVOakVpZlEuZW1Ia0FEUHJoQVhsdnF2VEpnWW1TdHI0OWIyT2RMV01YVmJwdmozRGQ0UQ==
@@ -12,6 +11,13 @@ https://ott-nettv-01.nettv.com.np/ott_abr/kantipurhdabr.stream/playlist.m3u8?wms
 #EXTINF:-1 tvg-id="KantipurMax.np" tvg-logo="https://i.ytimg.com/vi/64nyNNEYsPY/default.jpg" group-title="Nepal",  Kantipur Max
 https://ktvhdsg.ekantipur.com:8443/ktvmax2025_premium_xbkobxkwjh1/paid/playlist.m3u8
 https://ktvhdsg.ekantipur.com:8443/ktvmax_nepal_d827kky3dftm/free/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KantipurMax.np" tvg-logo="https://ott-resources-static.nettv.com.np/public/images/v1/channels/47-png" group-title="Nepal", Himalaya TV HD
+https://ott-nettv-01.nettv.com.np/ott_abr/kantipurhdabr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI5OjQwIEFNJmhhc2hfdmFsdWU9Yk9RaWdsYnlXWENGNlpmNkRlMlU4dz09JnZhbGlkbWludXRlcz02MCZpZD1leUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpTVXpJMU5pSjkuZXlKbGVIQWlPakUzT1RnNE5qazVNVE1zSW5OMVluTmpjbWxpWlhKZmFXUWlPaUl4TWprek1USTNPQ0lzSW5OMFlpSTZJbWRsY21sMGFXMHpNemhBYVc1a2IzSnZiM1F1WTI5dExUUTVOakVpZlEuZW1Ia0FEUHJoQVhsdnF2VEpnWW1TdHI0OWIyT2RMV01YVmJwdmozRGQ0UQ==
+
+
+
+
 #EXTINF:-1 tvg-id="nettv-42" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-02-03-123214-61fb7a72bd299-png" group-title="Nepal",  AP1 HD
 https://iptv.prax.to/nettv/ott_abr/ap1hdabr.stream
 #EXTINF:-1 tvg-id="nettv-43" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/43-png" group-title="Nepal",  NTV News HD
@@ -72,62 +78,97 @@ https://iptv.prax.to/nettv/ott_abr/tv5mondeabr.stream
 https://iptv.prax.to/nettv/ott_abr/arirangabr.stream
 #EXTINF:-1 tvg-id="nettv-212" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/212-png" group-title="International",NHK World HD
 https://iptv.prax.to/nettv/ott_abr/nhkworldabr.stream
+
+#EXTINF:-1 tvg-id="nettv-1006" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2024-01-14-120505-65a37d1522555-png" group-title="News",Sarokar TV
+https://iptv.prax.to/nettv/ottlivestream/SAROKARTV.stream
+
 #EXTINF:-1 tvg-id="nettv-221" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/221-png" group-title="News",News Asia HD
 https://iptv.prax.to/nettv/ott_abr/newsasiaabr.stream
-#EXTINF:-1 tvg-id="nettv-227" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/227-png" group-title="Spiritual",PeaceTv Urdu
-https://iptv.prax.to/nettv/ott_abr/peacetvabr.stream
-#EXTINF:-1 tvg-id="nettv-228" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/228-png" group-title="Nepal",  Nepal Mandal
-https://iptv.prax.to/nettv/ottlivestream/netNepalMandal1500.stream
-#EXTINF:-1 tvg-id="nettv-229" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/229-png" group-title="Entertainment",Fashion TV Asia HD
-https://iptv.prax.to/nettv/ott_abr/fashiontvabr.stream
+
+#EXTINF:-1 tvg-id="nettv-29" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/29-png" group-title="News",Euro News English
+https://iptv.prax.to/nettv/ott_abr/euronewsabr.stream
+
 #EXTINF:-1 tvg-id="nettv-230" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/230-png" group-title="News",France 24 English HD
 https://iptv.prax.to/nettv/ott_abr/france24abr.stream
-#EXTINF:-1 tvg-id="nettv-238" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/238-png" group-title="Spiritual",Bodhi TV HD
-https://iptv.prax.to/nettv/iptvlive_abr/bodhitvabr.stream
-#EXTINF:-1 tvg-id="nettv-239" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-02-08-125925-62021851184ef-png" group-title="Nepal",  Mega TV
-https://iptv.prax.to/nettv/ottlivestream/Megafallback.stream
-#EXTINF:-1 tvg-id="nettv-240" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/240-png" group-title="Spiritual",Madani Channel
-https://iptv.prax.to/nettv/ott_abr/madaniabr.stream
+
 #EXTINF:-1 tvg-id="nettv-241" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/241-png" group-title="News",TRT World HD
 https://iptv.prax.to/nettv/ott_abr/trtworldabr.stream
-#EXTINF:-1 tvg-id="nettv-245" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/245-png" group-title="Nepal",  YES TV
-https://iptv.prax.to/nettv/ottlivestream/yestv_high.stream
-#EXTINF:-1 tvg-id="nettv-246" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/246-png" group-title="Nepal",  Kastamandap Television
-https://iptv.prax.to/nettv/ottlivestream/Kasthmandap
-#EXTINF:-1 tvg-id="nettv-257" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/257-png" group-title="Nepal",  Arena TV HD
-https://iptv.prax.to/nettv/ottlivestream/arenatv.stream
-#EXTINF:-1 tvg-id="nettv-267" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-06-09-174459-62a1e0bfd8748-png" group-title="Nepal",  Prime HD
-https://iptv.prax.to/nettv/ott_abr/primetvabr.stream
-#EXTINF:-1 tvg-id="nettv-276" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-05-121810-606aaf2695875-png" group-title="Nepal",  Tv Today Janakpur
-https://iptv.prax.to/nettv/ottlivestream/netTvTodayJkpr.stream
-#EXTINF:-1 tvg-id="nettv-279" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/279-png" group-title="Nepal",  Walling TV
-https://iptv.prax.to/nettv/ottlivestream/netwallingtv.stream
-#EXTINF:-1 tvg-id="nettv-281" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-07-15-105137-62d0f5dd4d609-png" group-title="Nepal",  Namaste Khowpa
-https://iptv.prax.to/nettv/ottlivestream/namaste.stream
-#EXTINF:-1 tvg-id="nettv-282" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/282-png" group-title="International",ABC Australia 
-https://iptv.prax.to/nettv/iptvlive_abr/australiaabr.stream
-#EXTINF:-1 tvg-id="nettv-284" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-10-21-171441-61714f25a8908-png" group-title="International",KBS Korea
-https://iptv.prax.to/nettv/ott_abr/kbsworldabr.stream
-#EXTINF:-1 tvg-id="nettv-291" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/291-png" group-title="Nepal",  Janakpur TV HD
-https://iptv.prax.to/nettv/ottlivestream/netJanakpurtv.stream
-#EXTINF:-1 tvg-id="nettv-293" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/293-png" group-title="Spiritual",Angel TV HD
-https://iptv.prax.to/nettv/ottlivestream/netANGEL1500.stream
-#EXTINF:-1 tvg-id="nettv-294" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/294-png" group-title="Nepal",  Buddha  TV
-https://iptv.prax.to/nettv/ottlivestream/ch1.stream
-#EXTINF:-1 tvg-id="nettv-322" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-01-02-214312-61d1cb943f5a7-png" group-title="Nepal",  Paryawaran TV
-https://iptv.prax.to/nettv/ottlivestream/paryawarantv.stream
-#EXTINF:-1 tvg-id="nettv-324" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-05-121056-606aad74ebe13-png" group-title="Nepal",  Bhadgaun Television
-https://iptv.prax.to/nettv/iptvlive_abr/bhadgaunabr.stream
-#EXTINF:-1 tvg-id="nettv-325" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/325-png" group-title="Nepal",  Fewa TV HD
-https://iptv.prax.to/nettv/ottlivestream/netFewatv.stream
-#EXTINF:-1 tvg-id="nettv-326" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-06-105249-606beca58dbdb-png" group-title="Nepal",  Life Ok Nepal
-https://iptv.prax.to/nettv/ottlivestream/netlifeoknepal.stream
-#EXTINF:-1 tvg-id="nettv-329" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-08-09-122543-62f2016ba9da3-png" group-title="Nepal",  Zee Nepal 4K
-https://iptv.prax.to/nettv/ottlivestream/znepaltv.stream
-#EXTINF:-1 tvg-id="nettv-332" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/332-png" group-title="Spiritual",Divya Darshan HD
-https://iptv.prax.to/nettv/ottlivestream/netDibyaDarsan1500.stream
+
 #EXTINF:-1 tvg-id="nettv-360" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/360-png" group-title="News",CGTN
 https://iptv.prax.to/nettv/ott_abr/cgtnhdabr.stream
+
+#EXTINF:-1 tvg-id="nettv-227" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/227-png" group-title="Spiritual",PeaceTv Urdu
+https://iptv.prax.to/nettv/ott_abr/peacetvabr.stream
+
+#EXTINF:-1 tvg-id="nettv-228" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/228-png" group-title="Nepal",  Nepal Mandal
+https://iptv.prax.to/nettv/ottlivestream/netNepalMandal1500.stream
+
+#EXTINF:-1 tvg-id="nettv-229" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/229-png" group-title="Entertainment",Fashion TV Asia HD
+https://iptv.prax.to/nettv/ott_abr/fashiontvabr.stream
+
+#EXTINF:-1 tvg-id="nettv-238" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/238-png" group-title="Spiritual",Bodhi TV HD
+https://iptv.prax.to/nettv/iptvlive_abr/bodhitvabr.stream
+
+#EXTINF:-1 tvg-id="nettv-239" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-02-08-125925-62021851184ef-png" group-title="Nepal",  Mega TV
+https://iptv.prax.to/nettv/ottlivestream/Megafallback.stream
+
+#EXTINF:-1 tvg-id="nettv-240" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/240-png" group-title="Spiritual",Madani Channel
+https://iptv.prax.to/nettv/ott_abr/madaniabr.stream
+
+#EXTINF:-1 tvg-id="nettv-245" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/245-png" group-title="Nepal",  YES TV
+https://iptv.prax.to/nettv/ottlivestream/yestv_high.stream
+
+#EXTINF:-1 tvg-id="nettv-246" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/246-png" group-title="Nepal",  Kastamandap Television
+https://iptv.prax.to/nettv/ottlivestream/Kasthmandap
+
+#EXTINF:-1 tvg-id="nettv-257" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/257-png" group-title="Nepal",  Arena TV HD
+https://iptv.prax.to/nettv/ottlivestream/arenatv.stream
+
+#EXTINF:-1 tvg-id="nettv-267" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-06-09-174459-62a1e0bfd8748-png" group-title="Nepal",  Prime HD
+https://iptv.prax.to/nettv/ott_abr/primetvabr.stream
+
+#EXTINF:-1 tvg-id="nettv-276" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-05-121810-606aaf2695875-png" group-title="Nepal",  Tv Today Janakpur
+https://iptv.prax.to/nettv/ottlivestream/netTvTodayJkpr.stream
+
+#EXTINF:-1 tvg-id="nettv-279" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/279-png" group-title="Nepal",  Walling TV
+https://iptv.prax.to/nettv/ottlivestream/netwallingtv.stream
+
+#EXTINF:-1 tvg-id="nettv-281" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-07-15-105137-62d0f5dd4d609-png" group-title="Nepal",  Namaste Khowpa
+https://iptv.prax.to/nettv/ottlivestream/namaste.stream
+
+#EXTINF:-1 tvg-id="nettv-282" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/282-png" group-title="International",ABC Australia 
+https://iptv.prax.to/nettv/iptvlive_abr/australiaabr.stream
+
+#EXTINF:-1 tvg-id="nettv-284" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-10-21-171441-61714f25a8908-png" group-title="International",KBS Korea
+https://iptv.prax.to/nettv/ott_abr/kbsworldabr.stream
+
+#EXTINF:-1 tvg-id="nettv-291" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/291-png" group-title="Nepal",  Janakpur TV HD
+https://iptv.prax.to/nettv/ottlivestream/netJanakpurtv.stream
+
+#EXTINF:-1 tvg-id="nettv-293" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/293-png" group-title="Spiritual",Angel TV HD
+https://iptv.prax.to/nettv/ottlivestream/netANGEL1500.stream
+
+#EXTINF:-1 tvg-id="nettv-294" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/294-png" group-title="Nepal",  Buddha  TV
+https://iptv.prax.to/nettv/ottlivestream/ch1.stream
+
+#EXTINF:-1 tvg-id="nettv-322" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-01-02-214312-61d1cb943f5a7-png" group-title="Nepal",  Paryawaran TV
+https://iptv.prax.to/nettv/ottlivestream/paryawarantv.stream
+
+#EXTINF:-1 tvg-id="nettv-324" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-05-121056-606aad74ebe13-png" group-title="Nepal",  Bhadgaun Television
+https://iptv.prax.to/nettv/iptvlive_abr/bhadgaunabr.stream
+
+#EXTINF:-1 tvg-id="nettv-325" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/325-png" group-title="Nepal",  Fewa TV HD
+https://iptv.prax.to/nettv/ottlivestream/netFewatv.stream
+
+#EXTINF:-1 tvg-id="nettv-326" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2021-04-06-105249-606beca58dbdb-png" group-title="Nepal",  Life Ok Nepal
+https://iptv.prax.to/nettv/ottlivestream/netlifeoknepal.stream
+
+#EXTINF:-1 tvg-id="nettv-329" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-08-09-122543-62f2016ba9da3-png" group-title="Nepal",  Zee Nepal 4K
+https://iptv.prax.to/nettv/ottlivestream/znepaltv.stream
+
+#EXTINF:-1 tvg-id="nettv-332" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/332-png" group-title="Spiritual",Divya Darshan HD
+https://iptv.prax.to/nettv/ottlivestream/netDibyaDarsan1500.stream
+
 #EXTINF:-1 tvg-id="nettv-397" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2022-06-12-085022-62a557f20885e-png" group-title="Nepal",  Rapti Darpan HD
 https://iptv.prax.to/nettv/ottlivestream/netRAPTITV.stream
 #EXTINF:-1 tvg-id="nettv-398" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/398-png" group-title="Nepal",  Omkar Television
@@ -240,8 +281,7 @@ https://iptv.prax.to/nettv/ottlivestream/KoshiTvHD
 https://iptv.prax.to/nettv/ottlivestream/SanghuTV.stream
 #EXTINF:-1 tvg-id="nettv-1003" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2023-08-11-143139-64d5f56fe1294-png" group-title="Spiritual",Aastha Nepal
 https://iptv.prax.to/nettv/ottlivestream/AasthaNepal1500.stream
-#EXTINF:-1 tvg-id="nettv-1006" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2024-01-14-120505-65a37d1522555-png" group-title="News",Sarokar TV
-https://iptv.prax.to/nettv/ottlivestream/SAROKARTV.stream
+
 #EXTINF:-1 tvg-id="nettv-1012" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2024-01-30-162651-65b8d26fe2c2c-png" group-title="Music",Rodhi TV
 https://iptv.prax.to/nettv/ottlivestream/netRodhiTv1500.stream
 #EXTINF:-1 tvg-id="nettv-1015" tvg-logo="https://ott-resources.geniustv.geniussystems.com.np/public/images/v1/channels/2024-01-30-173633-65b8e2c588b4f-png" group-title="Nepal",  Prisma TV HD
