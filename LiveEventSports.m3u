@@ -53,8 +53,40 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Missouri%20vs%20Baylor.jpg" group-title="SAWARID سواريد - Football", Missouri 🆚 Baylor - Link 1
-https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - TSN 1 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - TSN 4 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - TSN 5 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - SKY TOP EVENT DE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - 5Sport LIVE
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Missouri%20vs%20Baylor.jpg" group-title="SAWARID سواريد - Football", Missouri 🆚 Baylor - CFB HD
+https://chatgpt.hereisman.net/playlist/63802/load-playlist
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Missouri%20vs%20Baylor.jpg" group-title="SAWARID سواريد - Football", Missouri 🆚 Baylor - SD SERVER
+http://193.47.62.59/hls/J888.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ole%20Miss%20vs%20USC.jpg" group-title="SAWARID سواريد - Football", Ole Miss 🆚 USC - ESPN DEPORTES FHD
@@ -72,19 +104,48 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Basketball 🟢🟢🟢🟢🟢🟢
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - Link 1
-https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - NBA FHD
+https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Timberwolves%20vs%20Nugget.jpg" group-title="SAWARID سواريد - Basketball", Timberwolves 🆚 Nugget - HD SERVER
-https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - NBA HD
+https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Timberwolves%20vs%20Nugget.jpg" group-title="SAWARID سواريد - Basketball", Timberwolves 🆚 Nugget - LOW QUALITY
-http://193.47.62.41/hls/SBBBAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - SD SERVER
+http://193.47.62.41/hls/OPPP.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pelicans%20vs%20Laker.jpg" group-title="SAWARID سواريد - Basketball", Pelicans 🆚 Laker - NBA FHD
+https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pelicans%20vs%20Laker.jpg" group-title="SAWARID سواريد - Basketball", Pelicans 🆚 Laker - SD SERVER
+http://193.47.62.59/hls/OPPPAAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20Heat.jpg" group-title="SAWARID سواريد - Basketball", Thunder 🆚 Heat - NBA FHD
+https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20Heat.jpg" group-title="SAWARID سواريد - Basketball", Thunder 🆚 Heat - SD SERVER
+http://193.47.62.44/hls/OPPPAA.m3u8
 
 
 # 🆕 SAWARID سواريد - Basketball 👉 Updateded Done ✅✅✅✅✅✅
+
+
+# 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+
+
+# 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - NFL 🟢🟢🟢🟢🟢🟢
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - NFL", Bengals 🆚 Raven - NFL FHD
+http://193.47.62.55/hls/NNNN.m3u8
+
+
+# 🆕 SAWARID سواريد - NFL 👉 Updateded Done ✅✅✅✅✅✅
 
 
 # 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
