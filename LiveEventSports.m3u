@@ -53,6 +53,12 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Auckland%20vs%20Adelaide%20United.jpg" group-title="SAWARID سواريد - Football", Auckland 🆚 Adelaide United - TNT SPORTS 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg" group-title="SAWARID سواريد - Football", Bengals 🆚 Raven - TSN 1 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
@@ -96,18 +102,6 @@ http://193.47.62.59/hls/J888.m3u8
 
 
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Basketball 🟢🟢🟢🟢🟢🟢
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - NBA FHD
-https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - NBA HD
-https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="SAWARID سواريد - Basketball", Kings 🆚 Net - SD SERVER
-http://193.47.62.41/hls/OPPP.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pelicans%20vs%20Laker.jpg" group-title="SAWARID سواريد - Basketball", Pelicans 🆚 Laker - NBA FHD
