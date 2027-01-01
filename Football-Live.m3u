@@ -54,6 +54,10 @@
 # 🟢🟢🟢🟢🟢🟢 SAWARID سواريد - Football 🟢🟢🟢🟢🟢🟢
 
 
+#EXTINF:-1 tvg-id="4250035" tvg-name="Millwall F.c. Vs Wolverhampton Wanderers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" tvg-language="English" group-title="SAWARID سواريد - Football", ENG | Millwall F.c. 🆚 Wolverhampton Wanderers F.c.
+https://cinearena.fun/proxy/universal.php/?url=https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/easykity/jakson/main/posters/football_3375.png" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolverhampton PARAMOUNT+ - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -71,14 +75,32 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Abha%20vs%20Al-Fateh.jpg" group-title="SAWARID سواريد - Football", Abha 🆚 Al-Fateh - Link 1
-https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Abha%20vs%20Al-Fateh.jpg" group-title="SAWARID سواريد - Football", Abha 🆚 Al-Fateh - SD SERVER
+http://193.47.62.55/hls/BSSSAA.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Wolve.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolve - PARAMOUNT+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Wolve.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolve - beIN ENGLISH FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Wolve.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolve - CBS SPORTS HD
+https://chatgpt.hereisman.net/playlist/63819/load-playlist-multi
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Wolve.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolve - HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563797_gqzm.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Wolve.jpg" group-title="SAWARID سواريد - Football", Millwall 🆚 Wolve - SD SERVER
+http://193.47.62.50/hls/BSSSAAAAAQQ.m3u8
 
 
 # 🆕 SAWARID سواريد - Football 👉 Updateded Done ✅✅✅✅✅✅
