@@ -1,6 +1,6 @@
 #EXTM3U
-# Update Time: 07:32:37AM - 01-01-2027
-# Total Channels: 5824
+# Update Time: 05:07:25PM - 01-01-2027
+# Total Channels: 5826
 # 👉 All links included in this file have been collected from publicly available sources.
 # 👉 If any content owner wishes to have their source removed, please contact us.
 # 👉 Inbox Us:  👈
@@ -11252,6 +11252,14 @@ https://live.youngstersradio.com/listen/youngsters/stream
 https://svara-stream.radioddns.net/jakarta_z999fm_aac
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png" group-title="Indonesia",INDOSIAR
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/02.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png" group-title="Indonesia",SCTV
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png" group-title="Indonesia",RCTI
 https://rplus.inisemar.my.id/rcti.m3u8
 
@@ -11268,20 +11276,12 @@ https://rplus.inisemar.my.id/gtv.m3u8
 http://qtv.my.id/vision/index.m3u8?id=4
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png" group-title="Indonesia",SCTV
-https://op-group1-densxvisionhd-1.dens.tv/h/h0217/02.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png" group-title="Indonesia",INDOSIAR
-https://op-group1-densxvisionhd-1.dens.tv/h/h0235/02.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="Indonesia",TRANS TV
-https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=6
+https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=6
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="Indonesia",TRANS 7
-https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=7
+https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=7
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png" group-title="Indonesia",ANTV
@@ -13000,8 +13000,12 @@ http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XKEJwhD.png" group-title="Indonesia",CNBC Indonesia
+http://gvisiontv2.channell.my.id/chxy/id/trans.php/.m3u8?ch=cnbc
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lU0ESEv.png" group-title="Indonesia",CNN Indonesia
-https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8
+http://gvisiontv2.channell.my.id/chxy/id/trans.php/.m3u8?ch=cnn
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Z1M2Avx.png" group-title="Indonesia",GTV
@@ -13013,7 +13017,7 @@ https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CJajHRL.png" group-title="Indonesia",Indosiar
-https://astatv.karaa.web.id/api/s/1053.m3u8
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cNj0zNL.png" group-title="Indonesia",iNews
@@ -13041,7 +13045,7 @@ http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8g6gNYB.png" group-title="Indonesia",SCTV
-https://vidsemar.pages.dev/terraluna3/204.mpd
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lTLsqu2.png" group-title="Indonesia",SindoNews TV
@@ -20802,6 +20806,10 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=6165
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Indonesia",CNBC INDONESIA
 https://live.cnnindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Indonesia",CNN INDONESIA
+https://video.detik.com/livecnn/smil:cnntv.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Indonesia",GARUDA
